@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>刘瑶的App</title>
+
+  <!-- PWA & iOS Home Screen Meta Tags -->
+  <meta name="application-name" content="刘瑶的App" />
+  <meta name="apple-mobile-web-app-title" content="刘瑶的App" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="description" content="高校教师资格证 · 5科本地离线题库刷题工具（刘瑶专属版）" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP BAR (Dynamic per view) -->
+    <header class="top-nav" id="topNavHome">
+      <button class="nav-pill-btn" onclick="App.openManage('search')">🔍 搜题</button>
+      <div class="nav-center">
+        <div class="nav-title">教师资格证 · 5科题库总入口</div>
+        <div class="nav-sub"><span class="dot-online"></span><span id="offlineStatusText">本地离线库已就绪</span></div>
+      </div>
+      <button class="nav-pill-btn" onclick="App.openManage('manage')">📥 题库</button>
+    </header>
+
+    <header class="top-nav hidden" id="topNavQuiz">
+      <button class="nav-pill-btn" onclick="App.showHome()">‹ 返回</button>
+      <div class="seg-capsule">
+        <button class="seg-btn active" id="segBtnAnswer" onclick="App.setReciteMode(false)">✍️ 答题</button>
+        <button class="seg-btn" id="segBtnRecite" onclick="App.setReciteMode(true)">👁️ 背题</button>
+      </div>
+      <button class="nav-pill-btn" onclick="App.openAnswerSheet()">🗂 答题卡</button>
+    </header>
+
+    <header class="top-nav hidden" id="topNavExam">
+      <button class="nav-pill-btn" onclick="App.exitExam()">‹ 退出</button>
+      <div class="nav-center">
+        <div class="nav-title" id="examNavTitle">全真模拟考试</div>
+        <div class="nav-sub" id="examTimerText" style="color:#c92a2a;font-weight:800;">⏱ 剩余 60:00 · 满分 100 分</div>
+      </div>
+      <button class="nav-pill-btn primary" id="examSubmitTopBtn" onclick="App.confirmSubmitExam()">交卷</button>
+    </header>
+
+    <header class="top-nav hidden" id="topNavManage">
+      <button class="nav-pill-btn" onclick="App.showHome()">‹ 返回</button>
+      <div class="seg-capsule">
+        <button class="seg-btn active" id="segTabSearch" onclick="App.switchManageTab('search')">🔍 全局搜题</button>
+        <button class="seg-btn" id="segTabManage" onclick="App.switchManageTab('manage')">📥 题库与设置</button>
+      </div>
+      <span style="width:48px;"></span>
+    </header>
+
+    <!-- VIEW 1: HOME DASHBOARD -->
+    <main class="scroll-body" id="viewHome">
+      <!-- iOS / PWA Add-to-Home-Screen Tip -->
+      <div class="install-banner hidden" id="iosInstallBanner">
+        <div>
+          <b>📲 添加到手机主屏幕：</b><br />
+          iPhone Safari 点击底部 <b>[分享 ↑]</b> → <b>[添加到主屏幕]</b>，桌面即生成<b>「刘瑶的App」</b>全屏离线图标！
+        </div>
+        <button onclick="App.dismissInstallBanner()" style="font-size:15px;color:#64748b;padding:2px 4px;">✕</button>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-head">
+          <div class="hero-title">🎓 教师资格证 · 5科题库</div>
+          <span class="owner-badge">✨ 刘瑶的App</span>
+        </div>
+        <div class="hero-sub" id="heroSubText">全部 1,764 题 · 5科切换 · 手机离线随手刷</div>
+        <div class="resume-strip" onclick="App.resumePractice()">
+          <span class="resume-text" id="resumeStripText">⏱ 从第 1 题开始顺序刷题</span>
+          <span class="resume-pill">继续刷 →</span>
+        </div>
+      </div>
+
+      <!-- Choose Subject Pills -->
+      <section class="card">
+        <div class="card-header">
+          <span class="card-title">选择科目</span>
+          <button class="link-btn" onclick="App.openManage('search')">🔍 全文秒搜</button>
+        </div>
+        <div class="pills-scroll" id="subjectPillsRow"></div>
+        <div class="stat-note" id="subjectSummaryLine">正在加载本地离线题库...</div>
+      </section>
+
+      <!-- 5 Subject Grid -->
+      <section class="card">
+        <div class="card-header">
+          <span class="card-title">📁 5 个分科题库</span>
+          <span style="font-size:12px;color:#64748b;" id="totalProgressText">已刷 0 题</span>
+        </div>
+        <div class="subj-grid" id="subjectCardsGrid"></div>
+      </section>
+
+      <!-- 6 Practice Modes -->
+      <section class="card">
+        <div class="card-title" id="practiceBoxTitle">开始刷题（当前：全部）</div>
+        <div class="mode-grid">
+          <button class="mode-btn primary" onclick="App.startPractice('seq')">📖 顺序练习</button>
+          <button class="mode-btn" onclick="App.startPractice('rand')">🎲 随机练习</button>
+          <button class="mode-btn recite" onclick="App.startPractice('recite')">👁️ 背题模式</button>
+          <button class="mode-btn wrong" id="homeWrongBtn" onclick="App.startPractice('wrong')">📕 错题(0)</button>
+          <button class="mode-btn fav" id="homeFavBtn" onclick="App.startPractice('fav')">⭐ 收藏(0)</button>
+          <button class="mode-btn" onclick="App.startMockExam()">📝 模拟考试</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- VIEW 2: QUIZ & RECITE ENGINE -->
+    <main class="scroll-body hidden" id="viewQuiz">
+      <section class="card" style="margin-top:0;">
+        <div class="q-meta-row">
+          <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+            <span class="q-badge" id="quizTypeBadge">单选题</span>
+            <span style="font-size:12px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="quizSubjectLabel">高等教育学</span>
+          </div>
+          <span class="q-counter" id="quizCounterText">1 / 100</span>
+        </div>
+        <div class="prog-track" style="margin-top:8px;">
+          <div class="prog-fill" id="quizProgressBar" style="width:1%;"></div>
+        </div>
+        <div class="q-stem" id="quizStemText"></div>
+        <div class="opt-list" id="quizOptionsList"></div>
+        <button class="full-pill-btn hidden" id="btnConfirmMulti" onclick="App.submitMultiChoice()">确认提交多选答案</button>
+
+        <div class="read-box hidden" id="quizReadOnlyBox">
+          <div style="font-size:12px;font-weight:800;color:#7e22ce;">📖 仅作阅读 · 自评掌握模式（不计入客观题错误率）</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;">
+            <button class="b-pill" style="background:#f0fdf4;color:#16a34a;border:1px solid #86efac;height:36px;" onclick="App.markReadDone(false)">✓ 已阅读掌握</button>
+            <button class="b-pill fav-active" style="height:36px;" onclick="App.markReadDone(true)">⭐ 加入重点收藏</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card hidden" id="quizFeedbackCard">
+        <div class="card-header">
+          <span style="font-size:14.5px;font-weight:800;" id="quizAnswerHeadline">💡 正确答案：B</span>
+          <span style="font-size:11.5px;font-weight:700;" id="quizJudgeStatusTag"></span>
+        </div>
+        <div style="font-size:11.5px;color:#64748b;margin-top:4px;" id="quizSourceLine"></div>
+        <div class="exp-box" id="quizExpText"></div>
+        <div class="note-box hidden" id="quizUserNoteBox"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;font-size:12px;color:#64748b;">
+          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" id="chkAutoNextInline" onchange="App.toggleAutoNext(this.checked)" />
+            答对自动下一题
+          </label>
+          <button class="nav-pill-btn" style="height:30px;" onclick="App.openNoteModal()">✎ 个人笔记</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- VIEW 3: MOCK EXAM -->
+    <main class="scroll-body hidden" id="viewExam">
+      <div class="hero-card hidden" id="examScoreBanner" style="margin-bottom:12px;padding:13px 15px;">
+        <div style="font-size:16px;font-weight:800;" id="examBannerHeadline">🏆 模拟考得分：88.0 / 100 分</div>
+        <div style="font-size:11.5px;opacity:0.9;margin-top:3px;" id="examBannerSub">错题已自动同步至智能错题本</div>
+      </div>
+
+      <section class="card" style="margin-top:0;">
+        <div class="q-meta-row">
+          <span class="q-badge" id="examTypeBadge">单选题 · 1.5分</span>
+          <span class="q-counter" id="examCounterText">1 / 55</span>
+        </div>
+        <div class="q-stem" id="examStemText"></div>
+        <div class="opt-list" id="examOptionsList"></div>
+      </section>
+
+      <section class="card hidden" id="examReviewCard">
+        <div style="font-size:14px;font-weight:800;" id="examReviewHeadline"></div>
+        <div class="exp-box" id="examReviewExp"></div>
+      </section>
+    </main>
+
+    <!-- VIEW 4: SEARCH & BANK MANAGEMENT -->
+    <main class="scroll-body hidden" id="viewManage">
+      <!-- Subpanel A: Search -->
+      <div id="subpanelSearch">
+        <section class="card" style="margin-top:0;">
+          <input type="search" id="searchInputBox" class="search-input" placeholder="输入题干/选项关键词（如：书院、艾宾浩斯、申诉）" oninput="App.onSearchInput(this.value)" />
+          <div class="stat-note" id="searchCountText">输入关键词毫秒检索本地 1,764 题，点击结果直达原题</div>
+        </section>
+        <div id="searchResultsList"></div>
+      </div>
+
+      <!-- Subpanel B: Settings, Local Import & Backup -->
+      <div id="subpanelManage" class="hidden">
+        <section class="card" style="margin-top:0;">
+          <div class="card-title">⚙️ 刷题与错题消灭设置</div>
+          <label class="switch-row">
+            <span>单选/判断答对自动跳下一题（0.4秒延迟）</span>
+            <input type="checkbox" id="chkSettingAutoNext" onchange="App.toggleAutoNext(this.checked)" />
+          </label>
+          <label class="switch-row" style="border-bottom:none;padding-bottom:2px;">
+            <span>错题连续答对 2 次自动移出错题本</span>
+            <input type="checkbox" id="chkSettingAutoRemove" onchange="App.toggleAutoRemoveWrong(this.checked)" />
+          </label>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <span class="card-title">📥 本地 IndexedDB 离线题库清单</span>
+            <span class="q-badge">已缓存就绪</span>
+          </div>
+          <div class="stat-note">支持在 iPhone / 电脑直接选择 .docx / .txt / .json 题库文件增量扫描去重入库。</div>
+          <div id="localBankListContainer" style="margin-top:10px;display:flex;flex-direction:column;gap:7px;"></div>
+
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center;">
+            <select id="importSubjectSelect" style="height:40px;border-radius:12px;border:1px solid #cbd5e1;padding:0 10px;font-size:12.5px;background:#f8fafc;"></select>
+            <label class="b-pill primary" style="flex:1;cursor:pointer;">
+              + 扫描导入新题库
+              <input type="file" id="fileImportBank" accept=".json,.docx,.txt" class="hidden" onchange="App.handleBankFileSelected(this)" />
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-title">💾 学习进度备份与恢复（防丢双保险）</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;">
+            <button class="b-pill" style="background:#ecf3fc;color:#184b85;" onclick="App.exportBackup()">📤 导出进度文件</button>
+            <label class="b-pill" style="background:#ecf3fc;color:#184b85;cursor:pointer;">
+              📥 导入进度恢复
+              <input type="file" accept=".json,application/json" class="hidden" onchange="App.restoreBackupFromFile(this)" />
+            </label>
+          </div>
+          <button class="b-pill" style="width:100%;margin-top:8px;background:#fef2f2;color:#c92a2a;" onclick="App.confirmResetProgress()">
+            🔄 清空作答进度重刷（保留收藏与笔记）
+          </button>
+        </section>
+
+        <section class="card">
+          <div class="card-title">🏆 最近全真模拟考成绩记录</div>
+          <div class="stat-note" id="recentExamsBox">暂无模拟考记录</div>
+        </section>
+      </div>
+    </main>
+
+    <!-- BOTTOM STICKY CAPSULE BARS -->
+    <footer class="bottom-bar" id="bottomBarHome">
+      <button class="b-pill" onclick="App.resumePractice()">⏱ 续刷</button>
+      <button class="b-pill wrong" onclick="App.startPractice('wrong')">✕ 错题本</button>
+      <button class="b-pill fav-idle" onclick="App.startPractice('fav')">⭐ 收藏</button>
+      <button class="b-pill primary" onclick="App.startPractice('seq')">立即刷题 →</button>
+    </footer>
+
+    <footer class="bottom-bar hidden" id="bottomBarQuiz">
+      <button class="b-pill" id="btnQuizPrev" onclick="App.prevQuestion()">← 上一题</button>
+      <button class="b-pill wrong" id="btnQuizWrong" onclick="App.toggleCurrentWrong()">✕ 错题</button>
+      <button class="b-pill fav-idle" id="btnQuizFav" onclick="App.toggleCurrentFav()">⭐ 收藏</button>
+      <button class="b-pill primary" id="btnQuizNext" onclick="App.nextQuestion()">下一题 →</button>
+    </footer>
+
+    <footer class="bottom-bar three-cols hidden" id="bottomBarExam">
+      <button class="b-pill" onclick="App.examPrev()">← 上一题</button>
+      <button class="b-pill" style="background:#ecf3fc;color:#184b85;" id="btnExamSheetCount" onclick="App.openExamSheet()">🗂 答题卡 (0/0)</button>
+      <button class="b-pill primary" onclick="App.examNext()">下一题 →</button>
+    </footer>
+
+    <!-- ANSWER SHEET DRAWER -->
+    <div class="overlay hidden" id="answerSheetOverlay" onclick="if(event.target===this)App.closeAnswerSheet()">
+      <div class="sheet-panel">
+        <div class="card-header">
+          <span class="card-title" id="sheetTitleText">🗂 答题卡快速定位</span>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <button class="link-btn" style="color:#c92a2a;" id="sheetResetBtn" onclick="App.resetCurrentGroup()">重刷本组</button>
+            <button class="nav-pill-btn" style="height:28px;" onclick="App.closeAnswerSheet()">关闭 ✕</button>
+          </div>
+        </div>
+        <div class="stat-note" id="sheetLegendText"></div>
+        <div class="sheet-grid" id="sheetCellsGrid"></div>
+      </div>
+    </div>
+
+    <!-- PERSONAL NOTE MODAL -->
+    <div class="overlay modal-center hidden" id="noteModalOverlay" onclick="if(event.target===this)App.closeNoteModal()">
+      <div class="modal-card">
+        <div class="card-title">✎ 编辑个人学习笔记</div>
+        <textarea id="noteTextarea" rows="4" placeholder="输入本题易错点或记忆口诀（纯本地保存）..." style="width:100%;margin-top:10px;border:1.5px solid #cbd5e1;border-radius:12px;padding:10px;font-size:13.5px;outline:none;"></textarea>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;">
+          <button class="b-pill" onclick="App.closeNoteModal()">取消</button>
+          <button class="b-pill primary" onclick="App.saveNoteFromModal()">保存笔记</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast hidden" id="toastEl"></div>
+  </div>
+
+  <script src="./data/seed.js"></script>
+  <script src="./js/scanner.js"></script>
+  <script src="./js/db.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

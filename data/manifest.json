@@ -1,0 +1,102 @@
+{
+  "title": "高校教师资格证 · 5科本地题库",
+  "scanned_at": "2026-12-11T10:07:48",
+  "source_directory": "E:\\Downloads\\redtealog\\picture\\题库",
+  "total_raw_questions": 2071,
+  "total_questions": 1764,
+  "total_answered": 1395,
+  "total_unanswered": 369,
+  "subjects": [
+    {
+      "id": "edu_psychology",
+      "name": "教育心理学",
+      "short_name": "教育心理学",
+      "icon": "🧠",
+      "source_file": "教育心理学总的题库.docx",
+      "raw_parsed_count": 180,
+      "deduplicated_count": 94,
+      "answered_count": 94,
+      "unanswered_count": 0,
+      "objective_answered_count": 94,
+      "by_type": {
+        "单选题": 62,
+        "多选题": 32
+      },
+      "data_file": "subjects/edu_psychology.json"
+    },
+    {
+      "id": "career_ethics",
+      "name": "职业道德修养",
+      "short_name": "职业道德",
+      "icon": "🤝",
+      "source_file": "职业道德修养总题库.docx",
+      "raw_parsed_count": 798,
+      "deduplicated_count": 739,
+      "answered_count": 528,
+      "unanswered_count": 211,
+      "objective_answered_count": 528,
+      "by_type": {
+        "单选题": 230,
+        "多选题": 142,
+        "判断题": 272,
+        "案例/材料分析题": 95
+      },
+      "data_file": "subjects/career_ethics.json"
+    },
+    {
+      "id": "higher_education",
+      "name": "高等教育学",
+      "short_name": "高等教育学",
+      "icon": "📚",
+      "source_file": "高等教育学总的题库.docx",
+      "raw_parsed_count": 682,
+      "deduplicated_count": 615,
+      "answered_count": 483,
+      "unanswered_count": 132,
+      "objective_answered_count": 477,
+      "by_type": {
+        "单选题": 203,
+        "多选题": 128,
+        "判断题": 234,
+        "案例/材料分析题": 50
+      },
+      "data_file": "subjects/higher_education.json"
+    },
+    {
+      "id": "law_intro",
+      "name": "高教法规概论",
+      "short_name": "高教法规概论",
+      "icon": "⚖️",
+      "source_file": "高教法规概论总题库.docx",
+      "raw_parsed_count": 211,
+      "deduplicated_count": 174,
+      "answered_count": 148,
+      "unanswered_count": 26,
+      "objective_answered_count": 146,
+      "by_type": {
+        "单选题": 57,
+        "多选题": 38,
+        "案例/材料分析题": 19,
+        "判断题": 60
+      },
+      "data_file": "subjects/law_intro.json"
+    },
+    {
+      "id": "higher_edu_law",
+      "name": "高等教育法规",
+      "short_name": "高等教育法规",
+      "icon": "📜",
+      "source_file": "2022年江西省高校教师资格证之高等教育法规通关测试题库含答案.docx",
+      "raw_parsed_count": 200,
+      "deduplicated_count": 142,
+      "answered_count": 142,
+      "unanswered_count": 0,
+      "objective_answered_count": 142,
+      "by_type": {
+        "单选题": 86,
+        "多选题": 56
+      },
+      "data_file": "subjects/higher_edu_law.json"
+    }
+  ]
+}
