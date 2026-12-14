@@ -37,7 +37,7 @@
         <button class="seg-btn active" id="segBtnAnswer" onclick="App.setReciteMode(false)">✍️ 答题</button>
         <button class="seg-btn" id="segBtnRecite" onclick="App.setReciteMode(true)">👁️ 背题</button>
       </div>
-      <button class="nav-pill-btn" onclick="App.openAnswerSheet()">🗂 答题卡</button>
+      <button class="nav-pill-btn picker" onclick="App.openAnswerSheet()">🔢 选题</button>
     </header>
 
     <header class="top-nav hidden" id="topNavExam">
@@ -102,7 +102,10 @@
 
       <!-- 6 Practice Modes -->
       <section class="card">
-        <div class="card-title" id="practiceBoxTitle">开始刷题（当前：全部）</div>
+        <div class="card-header">
+          <div class="card-title" id="practiceBoxTitle">开始刷题（当前：全部）</div>
+          <button class="picker-trigger-btn" onclick="App.openHomePicker()">🔢 选题面板</button>
+        </div>
         <div class="mode-grid">
           <button class="mode-btn primary" onclick="App.startPractice('seq')">📖 顺序练习</button>
           <button class="mode-btn" onclick="App.startPractice('rand')">🎲 随机练习</button>
@@ -122,7 +125,7 @@
             <span class="q-badge" id="quizTypeBadge">单选题</span>
             <span style="font-size:12px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="quizSubjectLabel">高等教育学</span>
           </div>
-          <span class="q-counter" id="quizCounterText">1 / 100</span>
+          <button class="q-counter-pill" id="quizCounterText" onclick="App.openAnswerSheet()">1 / 100 ▾</button>
         </div>
         <div class="prog-track" style="margin-top:8px;">
           <div class="prog-fill" id="quizProgressBar" style="width:1%;"></div>
@@ -260,21 +263,25 @@
 
     <footer class="bottom-bar three-cols hidden" id="bottomBarExam">
       <button class="b-pill" onclick="App.examPrev()">← 上一题</button>
-      <button class="b-pill" style="background:#ecf3fc;color:#184b85;" id="btnExamSheetCount" onclick="App.openExamSheet()">🗂 答题卡 (0/0)</button>
+      <button class="b-pill" style="background:#ecf3fc;color:#184b85;" id="btnExamSheetCount" onclick="App.openExamSheet()">🔢 选题卡 (0/0)</button>
       <button class="b-pill primary" onclick="App.examNext()">下一题 →</button>
     </footer>
 
-    <!-- ANSWER SHEET DRAWER -->
+    <!-- QUESTION PICKER / ANSWER SHEET DRAWER -->
     <div class="overlay hidden" id="answerSheetOverlay" onclick="if(event.target===this)App.closeAnswerSheet()">
       <div class="sheet-panel">
+        <div class="sheet-handle"></div>
         <div class="card-header">
-          <span class="card-title" id="sheetTitleText">🗂 答题卡快速定位</span>
-          <div style="display:flex;gap:10px;align-items:center;">
-            <button class="link-btn" style="color:#c92a2a;" id="sheetResetBtn" onclick="App.resetCurrentGroup()">重刷本组</button>
-            <button class="nav-pill-btn" style="height:28px;" onclick="App.closeAnswerSheet()">关闭 ✕</button>
+          <span class="card-title" id="sheetTitleText" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">🔢 题号选题面板</span>
+          <div style="display:flex;gap:8px;align-items:center;flex-shrink:0;">
+            <button class="sheet-reset-pill" id="sheetResetBtn" onclick="App.resetCurrentGroup()">重刷本组</button>
+            <button class="sheet-close-circle" onclick="App.closeAnswerSheet()" aria-label="关闭">✕</button>
           </div>
         </div>
-        <div class="stat-note" id="sheetLegendText"></div>
+        <div class="sheet-legend" id="sheetLegendText"></div>
+        <div class="sheet-filters" id="sheetFilterBar"></div>
+        <div class="sheet-ranges hidden" id="sheetRangeBar"></div>
+        <div class="sheet-empty hidden" id="sheetEmptyHint"></div>
         <div class="sheet-grid" id="sheetCellsGrid"></div>
       </div>
     </div>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'liuyao-quiz-pwa-v2.1.0';
+const CACHE_NAME = 'liuyao-quiz-pwa-v2.2.0';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

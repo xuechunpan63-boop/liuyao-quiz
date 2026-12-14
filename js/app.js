@@ -23,8 +23,12 @@ window.App = (function () {
   let examStartMs = 0;
   let examTimerId = null;
 
-  // Sheet context ('quiz' | 'exam')
+  // Sheet context ('home' | 'quiz' | 'exam')
   let sheetContext = 'quiz';
+  let pickerList = [];
+  let pickerCurrentIdx = -1;
+  let pickerFilter = 'all'; // 'all' | 'blank' | 'err' | 'ok'
+  let pickerChunk = 0;
   let searchDebounce = null;
   let toastTimer = null;
 
@@ -274,7 +278,7 @@ window.App = (function () {
 
     document.getElementById('quizSubjectLabel').textContent =
       q.subject_name + (q.chapter ? ` · ${q.chapter}` : '');
-    document.getElementById('quizCounterText').textContent = `${quizIdx + 1} / ${quizList.length}`;
+    document.getElementById('quizCounterText').textContent = `${quizIdx + 1} / ${quizList.length} ▾`;
     document.getElementById('quizProgressBar').style.width =
       `${Math.max(1, ((quizIdx + 1) * 100) / quizList.length)}%`;
     document.getElementById('quizStemText').textContent = `${quizIdx + 1}. ${q.stem}`;
@@ -498,39 +502,177 @@ window.App = (function () {
     renderQuizQuestion();
   }
 
-  // Answer Sheet
-  function openAnswerSheet() {
-    sheetContext = 'quiz';
-    const overlay = document.getElementById('answerSheetOverlay');
-    document.getElementById('sheetTitleText').textContent = '🗂 答题卡快速定位';
+  // Circular-Disc Question Picker Panel (Home & Quiz & Exam)
+  function getPickerQuestionState(q) {
+    if (sheetContext === 'quiz') {
+      const sa = sessionAttempts.get(q.id);
+      const st = sa ? (sa.ok ? 1 : 0) : q.isCorrect;
+      return st === 1 ? 1 : st === 0 ? 0 : -1;
+    }
+    return q.isCorrect === 1 ? 1 : q.isCorrect === 0 ? 0 : -1;
+  }
+
+  async function openHomePicker() {
+    const cur = getSelectedSubjectOverview();
+    const list = await QuizDB.queryQuestions({ subjectId: selectedSubjectId, mode: 'seq' });
+    if (!list.length) {
+      showToast('当前科目暂无题目');
+      return;
+    }
+    sheetContext = 'home';
+    pickerList = list;
+    const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId);
+    pickerCurrentIdx = saved >= 0 && saved < list.length ? saved : -1;
+    pickerFilter = 'all';
+    pickerChunk = pickerCurrentIdx >= 0 ? Math.floor(pickerCurrentIdx / 100) : 0;
+
+    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${cur.short_name}`;
     document.getElementById('sheetResetBtn').classList.remove('hidden');
+    renderCircularPickerPanel(true);
+    document.getElementById('answerSheetOverlay').classList.remove('hidden');
+  }
 
-    let okCnt = 0, errCnt = 0, readCnt = 0;
-    const cellsHtml = quizList
-      .map((q, i) => {
-        const sa = sessionAttempts.get(q.id);
-        const st = sa ? (sa.ok ? 1 : 0) : q.isCorrect;
-        let cls = 'sheet-cell';
-        if (i === quizIdx) cls += ' cur';
-        else if (q.read_only) { cls += ' read'; readCnt++; }
-        else if (st === 1) { cls += ' ok'; okCnt++; }
-        else if (st === 0) { cls += ' err'; errCnt++; }
-        else { /* unanswered */ }
+  function openAnswerSheet() {
+    if (!quizList.length) return;
+    const cur = getSelectedSubjectOverview();
+    sheetContext = 'quiz';
+    pickerList = quizList;
+    pickerCurrentIdx = quizIdx;
+    pickerFilter = 'all';
+    pickerChunk = Math.floor(quizIdx / 100);
 
-        if (i === quizIdx) {
-          if (q.read_only) readCnt++;
-          else if (st === 1) okCnt++;
-          else if (st === 0) errCnt++;
-        }
-        return `<button class="${cls}" onclick="App.jumpFromSheet(${i})">${i + 1}${q.isFavorite ? '★' : ''}</button>`;
-      })
+    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${cur.short_name}`;
+    document.getElementById('sheetResetBtn').classList.remove('hidden');
+    renderCircularPickerPanel(true);
+    document.getElementById('answerSheetOverlay').classList.remove('hidden');
+  }
+
+  function renderCircularPickerPanel(autoScrollToCurrent) {
+    const total = pickerList.length;
+    let okCnt = 0, errCnt = 0, blankCnt = 0;
+    const states = new Array(total);
+
+    for (let i = 0; i < total; i++) {
+      const st = getPickerQuestionState(pickerList[i]);
+      states[i] = st;
+      if (st === 1) okCnt++;
+      else if (st === 0) errCnt++;
+      else blankCnt++;
+    }
+
+    // Legend with true circular disc icons
+    const curLegend = pickerCurrentIdx >= 0 && pickerCurrentIdx < total
+      ? `<span class="legend-item"><span class="legend-disc cur"></span>当前 #${pickerCurrentIdx + 1}</span>`
+      : '';
+    document.getElementById('sheetLegendText').innerHTML =
+      `<span class="legend-item"><span class="legend-disc ok"></span>正确 ${okCnt}</span>` +
+      `<span class="legend-item"><span class="legend-disc err"></span>错误 ${errCnt}</span>` +
+      `<span class="legend-item"><span class="legend-disc blank"></span>未做 ${blankCnt}</span>` +
+      curLegend;
+
+    // 4 Filter chips
+    const filterBar = document.getElementById('sheetFilterBar');
+    filterBar.classList.remove('hidden');
+    const filterDefs = [
+      { key: 'all', label: `全部 ${total}` },
+      { key: 'blank', label: `未做 ${blankCnt}` },
+      { key: 'err', label: `错误 ${errCnt}` },
+      { key: 'ok', label: `正确 ${okCnt}` }
+    ];
+    filterBar.innerHTML = filterDefs
+      .map(
+        (f) =>
+          `<button class="sheet-filter-chip ${pickerFilter === f.key ? 'active' : ''}" onclick="App.setPickerFilter('${f.key}')">${f.label}</button>`
+      )
       .join('');
 
-    const unans = Math.max(0, quizList.length - okCnt - errCnt - readCnt);
-    document.getElementById('sheetLegendText').textContent =
-      `🟢 答对 ${okCnt}   🔴 答错 ${errCnt}   ⚪ 未答 ${unans}   🟣 阅读 ${readCnt}   (★收藏)`;
-    document.getElementById('sheetCellsGrid').innerHTML = cellsHtml;
-    overlay.classList.remove('hidden');
+    // 100-question Range quick jump bar
+    const rangeBar = document.getElementById('sheetRangeBar');
+    const chunkSize = 100;
+    if (total > chunkSize && pickerFilter === 'all') {
+      rangeBar.classList.remove('hidden');
+      const chunks = Math.ceil(total / chunkSize);
+      const rHtml = [];
+      for (let c = 0; c < chunks; c++) {
+        const startN = c * chunkSize + 1;
+        const endN = Math.min(total, (c + 1) * chunkSize);
+        rHtml.push(
+          `<button class="sheet-range-chip ${pickerChunk === c ? 'active' : ''}" onclick="App.scrollPickerRange(${c})">${startN}-${endN}</button>`
+        );
+      }
+      rangeBar.innerHTML = rHtml.join('');
+    } else {
+      rangeBar.classList.add('hidden');
+    }
+
+    // Build visible circular discs
+    const cellsHtml = [];
+    for (let i = 0; i < total; i++) {
+      const st = states[i];
+      if (
+        pickerFilter === 'all' ||
+        (pickerFilter === 'blank' && st === -1) ||
+        (pickerFilter === 'err' && st === 0) ||
+        (pickerFilter === 'ok' && st === 1)
+      ) {
+        const num = i + 1;
+        let cls = 'sheet-cell';
+        if (num >= 1000) cls += ' four-digits';
+        if (st === 1) cls += ' ok';
+        else if (st === 0) cls += ' err';
+        else cls += ' blank';
+        if (i === pickerCurrentIdx) cls += ' cur';
+        cellsHtml.push(
+          `<button class="${cls}" data-qidx="${i}" onclick="App.jumpFromSheet(${i})">${num}</button>`
+        );
+      }
+    }
+
+    const emptyEl = document.getElementById('sheetEmptyHint');
+    const gridEl = document.getElementById('sheetCellsGrid');
+    if (!cellsHtml.length) {
+      gridEl.classList.add('hidden');
+      emptyEl.classList.remove('hidden');
+      emptyEl.textContent =
+        pickerFilter === 'err'
+          ? '🎉 太棒了，当前没有做错的题目！'
+          : pickerFilter === 'ok'
+          ? '当前还没有已做对的题目，点击任意空白圆饼开始刷题吧！'
+          : '🎉 当前题目已全部刷完！';
+    } else {
+      emptyEl.classList.add('hidden');
+      gridEl.classList.remove('hidden');
+      gridEl.innerHTML = cellsHtml.join('');
+
+      if (autoScrollToCurrent && pickerCurrentIdx > 6) {
+        requestAnimationFrame(() => {
+          const curBtn = gridEl.querySelector(`.sheet-cell[data-qidx="${pickerCurrentIdx}"]`);
+          if (curBtn) curBtn.scrollIntoView({ block: 'center' });
+        });
+      } else if (!autoScrollToCurrent) {
+        gridEl.scrollTop = 0;
+      }
+    }
+  }
+
+  function setPickerFilter(filterKey) {
+    if (pickerFilter === filterKey) return;
+    pickerFilter = filterKey;
+    renderCircularPickerPanel(false);
+  }
+
+  function scrollPickerRange(chunkIdx) {
+    pickerChunk = chunkIdx;
+    const rangeBar = document.getElementById('sheetRangeBar');
+    Array.from(rangeBar.children).forEach((btn, idx) => {
+      btn.classList.toggle('active', idx === chunkIdx);
+    });
+    const targetIdx = chunkIdx * 100;
+    const gridEl = document.getElementById('sheetCellsGrid');
+    const targetBtn = gridEl.querySelector(`.sheet-cell[data-qidx="${targetIdx}"]`);
+    if (targetBtn) {
+      targetBtn.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   function closeAnswerSheet() {
@@ -542,6 +684,15 @@ window.App = (function () {
     if (sheetContext === 'exam') {
       examIdx = idx;
       renderExamQuestion();
+    } else if (sheetContext === 'home') {
+      quizMode = 'seq';
+      isReciteMode = false;
+      quizList = pickerList;
+      quizIdx = idx;
+      multiDraft.clear();
+      sessionAttempts.clear();
+      switchViewLayout('quiz');
+      renderQuizQuestion();
     } else {
       quizIdx = idx;
       multiDraft.clear();
@@ -550,16 +701,22 @@ window.App = (function () {
   }
 
   async function resetCurrentGroup() {
-    if (!confirm('确认清空本组已作答状态以便重新开刷吗？（收藏与个人笔记保留）')) return;
+    if (!confirm('确认清空当前科目/题组的已作答标记，恢复为空白未做圆饼吗？（收藏与个人笔记保留）')) return;
     await QuizDB.resetPracticeProgress(selectedSubjectId);
     sessionAttempts.clear();
-    quizList.forEach((q) => {
-      q.isCorrect = -1;
-      q.lastChoice = '';
-    });
-    closeAnswerSheet();
-    renderQuizQuestion();
-    showToast('已重置本组作答进度');
+    if (sheetContext === 'home') {
+      closeAnswerSheet();
+      await refreshHomeDashboard();
+      showToast('已清空当前范围作答状态');
+    } else {
+      quizList.forEach((q) => {
+        q.isCorrect = -1;
+        q.lastChoice = '';
+      });
+      closeAnswerSheet();
+      renderQuizQuestion();
+      showToast('已重置本组作答进度');
+    }
   }
 
   // Personal Note Modal
@@ -642,7 +799,7 @@ window.App = (function () {
     let ansCnt = 0;
     examChoices.forEach((set) => { if (set.size) ansCnt++; });
     document.getElementById('btnExamSheetCount').textContent =
-      `🗂 答题卡 (${ansCnt}/${examPaper.questions.length})`;
+      `🔢 选题卡 (${ansCnt}/${examPaper.questions.length})`;
 
     const uChoice = getExamFormattedChoice(q.id);
     renderOptionsList('examOptionsList', q, uChoice, examSubmitted, true);
@@ -704,26 +861,47 @@ window.App = (function () {
   function openExamSheet() {
     sheetContext = 'exam';
     document.getElementById('sheetTitleText').textContent = examSubmitted
-      ? '🗂 成绩答题卡（点击题号复盘）'
-      : '🗂 模拟考答题卡（点击跳题）';
+      ? '🔢 成绩选题卡（点击圆饼复盘）'
+      : '🔢 模拟考选题卡（点击圆饼跳题）';
     document.getElementById('sheetResetBtn').classList.add('hidden');
+    document.getElementById('sheetFilterBar').classList.add('hidden');
+    document.getElementById('sheetRangeBar').classList.add('hidden');
+    document.getElementById('sheetEmptyHint').classList.add('hidden');
+    document.getElementById('sheetCellsGrid').classList.remove('hidden');
 
-    let ansCnt = 0;
+    let ansCnt = 0, okCnt = 0, errCnt = 0, blankCnt = 0;
     const html = examPaper.questions
       .map((q, i) => {
         const ch = getExamFormattedChoice(q.id);
         if (ch) ansCnt++;
         let cls = 'sheet-cell';
+        if (i + 1 >= 1000) cls += ' four-digits';
+        if (examSubmitted) {
+          if (!ch) {
+            cls += ' blank';
+            blankCnt++;
+          } else if (QuizDB.matchesAnswer(q, ch)) {
+            cls += ' ok';
+            okCnt++;
+          } else {
+            cls += ' err';
+            errCnt++;
+          }
+        } else if (ch) {
+          cls += ' ans';
+        } else {
+          cls += ' blank';
+        }
         if (i === examIdx) cls += ' cur';
-        else if (examSubmitted) cls += QuizDB.matchesAnswer(q, ch) ? ' ok' : ' err';
-        else if (ch) cls += ' ans';
         return `<button class="${cls}" onclick="App.jumpFromSheet(${i})">${i + 1}</button>`;
       })
       .join('');
 
-    document.getElementById('sheetLegendText').textContent = examSubmitted
-      ? '🟢 答对   🔴 答错/未答   🔵 当前查看'
-      : `已作答 ${ansCnt} 题 · 未作答 ${examPaper.questions.length - ansCnt} 题`;
+    document.getElementById('sheetLegendText').innerHTML = examSubmitted
+      ? `<span class="legend-item"><span class="legend-disc ok"></span>正确 ${okCnt}</span>` +
+        `<span class="legend-item"><span class="legend-disc err"></span>错误 ${errCnt}</span>` +
+        `<span class="legend-item"><span class="legend-disc blank"></span>未做 ${blankCnt}</span>`
+      : `已作答 <b>${ansCnt}</b> 题 · 未作答 <b>${examPaper.questions.length - ansCnt}</b> 题（交卷后显示淡绿/红色圆饼）`;
     document.getElementById('sheetCellsGrid').innerHTML = html;
     document.getElementById('answerSheetOverlay').classList.remove('hidden');
   }
@@ -1019,7 +1197,10 @@ window.App = (function () {
     nextQuestion,
     toggleCurrentWrong,
     toggleCurrentFav,
+    openHomePicker,
     openAnswerSheet,
+    setPickerFilter,
+    scrollPickerRange,
     closeAnswerSheet,
     jumpFromSheet,
     resetCurrentGroup,
