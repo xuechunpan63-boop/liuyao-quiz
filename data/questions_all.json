@@ -16508,7 +16508,7 @@
     "index": 437,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "高等学校只有思想政治理论课才具有育人功能。（否）",
+    "stem": "高等学校只有思想政治理论课才具有育人功能。（  ）",
     "options": [
       {
         "label": "A",
@@ -16519,9 +16519,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16544,9 +16544,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16569,9 +16569,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16583,7 +16583,7 @@
     "index": 440,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "在我国，人民教师是社会主义物质文明与精神文明的建设者和传播者。（否）",
+    "stem": "在我国，人民教师是社会主义物质文明与精神文明的建设者和传播者。（  ）",
     "options": [
       {
         "label": "A",
@@ -16594,9 +16594,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16608,7 +16608,7 @@
     "index": 441,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "高校教师要通过具体的实践活动将教师规范外化为道德行为，进而内化为自己的道德品质。（否  ）",
+    "stem": "高校教师要通过具体的实践活动将教师规范外化为道德行为，进而内化为自己的道德品质。（  ）",
     "options": [
       {
         "label": "A",
@@ -16619,9 +16619,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16644,9 +16644,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16658,7 +16658,7 @@
     "index": 443,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "高校教师职业道德建设工作中，需要批与自我批评相结合的“自律”和“自省”两种手段。（否）",
+    "stem": "高校教师职业道德建设工作中，需要批与自我批评相结合的“自律”和“自省”两种手段。（  ）",
     "options": [
       {
         "label": "A",
@@ -16669,9 +16669,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16694,9 +16694,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16708,7 +16708,7 @@
     "index": 445,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "以学生为本和以教师为本是相互对立的关系。（否）",
+    "stem": "以学生为本和以教师为本是相互对立的关系。（  ）",
     "options": [
       {
         "label": "A",
@@ -16719,9 +16719,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16733,7 +16733,7 @@
     "index": 446,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师是办学的主体，办学要以学生为本。（否）",
+    "stem": "教师是办学的主体，办学要以学生为本。（  ）",
     "options": [
       {
         "label": "A",
@@ -16744,9 +16744,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16769,9 +16769,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16794,9 +16794,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16819,9 +16819,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16844,9 +16844,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16869,9 +16869,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16883,7 +16883,7 @@
     "index": 452,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "构成教师人格魅力的前提条件是高尚的灵魂。（否）",
+    "stem": "构成教师人格魅力的前提条件是高尚的灵魂。（  ）",
     "options": [
       {
         "label": "A",
@@ -16894,9 +16894,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16919,9 +16919,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16933,7 +16933,7 @@
     "index": 454,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "渊博的知识是教师魅力的基础条件。（否）",
+    "stem": "渊博的知识是教师魅力的基础条件。（  ）",
     "options": [
       {
         "label": "A",
@@ -16944,9 +16944,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16969,9 +16969,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -16983,7 +16983,7 @@
     "index": 456,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "做好高校教师职业道德建设工作，应该坚持做到“德治”与“刑治”相结合。（否）",
+    "stem": "做好高校教师职业道德建设工作，应该坚持做到“德治”与“刑治”相结合。（  ）",
     "options": [
       {
         "label": "A",
@@ -16994,9 +16994,9 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "第七章试题及答案"
@@ -17006,19 +17006,10 @@
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 457,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "否  2. 是  3. 是  4. 否  5. 否  6. 是（  ）7. 否（  ）8. 是  9. 否  10. 否11. 是  12. 是  13. 是  14. 是  15. 是  16. 否  17. 是  18. 否  19. 是  20. 否",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
+    "type": "case",
+    "type_label": "案例/材料分析题",
+    "stem": "案例一：校园里的“焦裕禄”\n张筑生，北京大学数学教授，2002年2月因病去世。他具有很高的学术天分和创造才能，却甘于从事最基础的教学和教材编写工作；他身体有残疾，12年前得了严重的鼻咽癌，却以惊人的毅力战胜自我，带领中国数学奥林匹克竞赛选手，连拿五届总分第一；他忘记自我，诲人不倦。张筑生没能留下什么豪言壮语。他一生钟爱教育事业，心里只有工作、学生。他似乎不 懂得争成果，争头衔。像他这样德高望重的老师他却至死都没评上博导，然而，熟悉他的人们授予了他最高、最响亮的头衔——真正的教授。\n1995年，张筑生受命担任中国数学奥林匹克国家队主教练，一干就是五年。这又是一份无法“出学术成果”的苦差，甚至无法记入“教学工作量”。院里每年核算教学工作量，张筑生都要差一点；虽然每次都由领导“特别照顾”，顺利过关，但对张筑生来说还是有点委屈。“为了搞这个奥赛，他连命都搭进去了。我做过一次教练，再也不想做第二次，累死人了。外人根本不了解这份差事的艰苦程度。”作为一名在数学研究领域天分很高、同行服膺、学生敬佩的高水平的教授，张老师却默默地编写“不算科研成果”的基础教材，担任“不计工作量”的中国数学奥林匹克国家队主教练，为海淀区教师开设的“数学教师研讨班”授课，“前几年分文不取，后来才拿点授课费”。张老师是不折不扣的教学型教授，而伴随他在这条路上走下去的，是奉献，是辛劳，是不计名利，是对事业的无限热爱和执着追求。\n2003年2月17日，《光明日报》在头版头条的显著位置以《张筑生，了不起的教授》为题报道了张筑生同志的先进事迹。报道迅速在社会上引起了强烈反响，张筑生被誉为“校园里的焦裕禄”、“知识界的一面镜子”。3月初，北京大学党委和校行政决定在全校教职工特别是教师中开展学习张筑生同志先进事迹的活动，学习他那种情倾学生、忘记自我、诲人不倦的教书育人精神，学习他那种淡泊名利、不求索取、甘为人梯的奉献精神，学习他那种信念坚定、坚忍不拔、孜孜以求的奋斗精神，学习他那种耐得住寂寞、踏踏实实的治学精神,为实现学校的发展目标而努力奋斗。\n资料来源：百度百科",
+    "options": [],
     "answer": "",
     "has_answer": false,
     "read_only": true,
@@ -17033,7 +17024,7 @@
     "index": 458,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "案例一：校园里的“焦裕禄”\n张筑生，北京大学数学教授，2002年2月因病去世。他具有很高的学术天分和创造才能，却甘于从事最基础的教学和教材编写工作；他身体有残疾，12年前得了严重的鼻咽癌，却以惊人的毅力战胜自我，带领中国数学奥林匹克竞赛选手，连拿五届总分第一；他忘记自我，诲人不倦。张筑生没能留下什么豪言壮语。他一生钟爱教育事业，心里只有工作、学生。他似乎不 懂得争成果，争头衔。像他这样德高望重的老师他却至死都没评上博导，然而，熟悉他的人们授予了他最高、最响亮的头衔——真正的教授。\n1995年，张筑生受命担任中国数学奥林匹克国家队主教练，一干就是五年。这又是一份无法“出学术成果”的苦差，甚至无法记入“教学工作量”。院里每年核算教学工作量，张筑生都要差一点；虽然每次都由领导“特别照顾”，顺利过关，但对张筑生来说还是有点委屈。“为了搞这个奥赛，他连命都搭进去了。我做过一次教练，再也不想做第二次，累死人了。外人根本不了解这份差事的艰苦程度。”作为一名在数学研究领域天分很高、同行服膺、学生敬佩的高水平的教授，张老师却默默地编写“不算科研成果”的基础教材，担任“不计工作量”的中国数学奥林匹克国家队主教练，为海淀区教师开设的“数学教师研讨班”授课，“前几年分文不取，后来才拿点授课费”。张老师是不折不扣的教学型教授，而伴随他在这条路上走下去的，是奉献，是辛劳，是不计名利，是对事业的无限热爱和执着追求。\n2003年2月17日，《光明日报》在头版头条的显著位置以《张筑生，了不起的教授》为题报道了张筑生同志的先进事迹。报道迅速在社会上引起了强烈反响，张筑生被誉为“校园里的焦裕禄”、“知识界的一面镜子”。3月初，北京大学党委和校行政决定在全校教职工特别是教师中开展学习张筑生同志先进事迹的活动，学习他那种情倾学生、忘记自我、诲人不倦的教书育人精神，学习他那种淡泊名利、不求索取、甘为人梯的奉献精神，学习他那种信念坚定、坚忍不拔、孜孜以求的奋斗精神，学习他那种耐得住寂寞、踏踏实实的治学精神,为实现学校的发展目标而努力奋斗。\n资料来源：百度百科",
+    "stem": "张筑生具有教师人格魅力的原因是（   ）abc\na渊博而扎实的知识基础  b崇高的职业道德   c关心爱护学生   d丰硕的科研成果\n2在张筑生身上体现出的崇高职业道德是（   ）abcd\na甘于奉献  b献身教育  c然爱学生  d淡泊名利",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17049,7 +17040,7 @@
     "index": 459,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "张筑生具有教师人格魅力的原因是（   ）abc\na渊博而扎实的知识基础  b崇高的职业道德   c关心爱护学生   d丰硕的科研成果\n2在张筑生身上体现出的崇高职业道德是（   ）abcd\na甘于奉献  b献身教育  c然爱学生  d淡泊名利",
+    "stem": "张筑生先进事迹中值得我们学习与弘扬的精神是（   ）abcd\na教书育人精神  b奉献精神  c奋斗精神  d治学精神",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17065,7 +17056,7 @@
     "index": 460,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "张筑生先进事迹中值得我们学习与弘扬的精神是（   ）abcd\na教书育人精神  b奉献精神  c奋斗精神  d治学精神",
+    "stem": "本个案对当前高等教育的启示是（  ）ab\na要改革高校教师考核制度  b要从体制方面去改革导致名教授不从事基础教学的不合理状况  c学科建设是高等教育发展的动力  d教学型的教师是没有前途的",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17081,7 +17072,7 @@
     "index": 461,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "本个案对当前高等教育的启示是（  ）ab\na要改革高校教师考核制度  b要从体制方面去改革导致名教授不从事基础教学的不合理状况  c学科建设是高等教育发展的动力  d教学型的教师是没有前途的",
+    "stem": "案例二：大学生最厌恶的教师失德行为\n在采访的30名学生中，大多是本科生，他们表示对学术造假很反感，但因为和老师接触较少，多是从媒体等渠道听说类似事件。而他们接触到更多的，是老师不专注教学。\n记者在未名湖边遇到两个大三的女孩，一个是北大的，另一个来自北京另一所高校。她们对老师“不专注教学”，北大女生有些抱怨却又似乎不敢多言：“这个问题怎么说呢，现在这种现象挺普遍的。让她(指外校同伴)跟你说吧，反正类似情况我们学校也有”。\n她们带着记者找了个地方坐下，外校女生打开话闸：“其实大家都觉得我们班的学生运气特别好，因为刚进大学时给我们上课的是一个很有名的教授。但是不到一学年，我们就开始怀疑这是否真的是好运气。”\n说到这个运气，她自己觉得有点好笑，“这个老师在学术上的确有所造诣，他上过《百家讲坛》，之后不断有各种机构邀请他去讲课。他经常在外地巡讲，常常把我们的课推迟或者干脆取消。而且他给我们上课的课件很久没更新了，一些时事的内容都是好早以前的了。我们还发现，那课件根本就不是他自己做的，他对整个课件的构造很生疏，还老念错字。”当记者问到，对于这样的情况学生和校方怎么看待时，她无奈地说：“嗨，还能怎么样啊，其他老师也看不惯我们的课老被耽误，除了偶而抱怨几句，也没有别的办法。至于学校怎么处理，我们也不得而知，至少现在这样的情况一直存在。”\n“现在学术造假的问题我感觉挺严重的”，一位学外语的研究生毫不犹豫地选择了这个选项，“上网老能看见某某教授涉嫌学术造假，北大英语系前两年不还出了一个副教授黄宗英抄袭事件吗？”\n“其实，我就遇到过这样的事情。”他考虑了许久，才犹豫着说起自己的亲身经历，“那是我读本科的时候，有一天我的老师找到我们班5个人，对我们说：‘系里有个老师要翻译一部作品而且要的很急，但是他最近没有时间，你们几个帮下他的忙吧。’那部作品一共12章，于是我们每人负责翻译两章多，弄完了交给那个老师，他加上了一个自己翻译的序言，属上了自己的名字就直接拿去发表了。也没给我们报酬。”\n研究生遇到的类似情形似乎更多。接受采访的10个研究生不约而同地埋怨，“帮导师做课题是常事，成果和酬劳是老师的，辛苦常常是我们的。”学生虽然觉得不妥当，但也没有办法，“本科阶段学生跟老师关系挺疏离的，上了课就走人；研究生不同，1个导师一般就带几个学生，关系很紧密，必须跟他们搞好关系。”\n“我最讨厌以权谋私的老师!”一名男生在做完问卷后，愤慨地埋怨，“在北大，一些行政人员就有这样的情况。有一次上课，我们一个老师还说呢，学校的一处施工就有问题。当然，这对我们这些学生来说，直接影响好像不是很大。”\n“北大我不好多说，不过我上本科的那个学校，就很不得了。”他讲起了本科时期的一段经历。\n“我那会儿英语有一学期给挂了，到毕业之前还可以补考一次，考不过就拿不到学位证了。当时，我一个同学的英语更烂，四级能考出20多分。那次补考我还是没过，但英语特烂的那同学居然过了。后来他特不好意思地向我招了，原来是他给主任送了红包。我提出了成绩复议申请的，我妈还打电话给那个主任，他把我妈电话直接就给挂了，说什么补考不能复议。最后没办法，还是掏了500元钱通过了。那所大学比北大穷多了，老师就只好从学生身上开源呗。”\n资料来源：新浪教育",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17097,7 +17088,7 @@
     "index": 462,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "案例二：大学生最厌恶的教师失德行为\n在采访的30名学生中，大多是本科生，他们表示对学术造假很反感，但因为和老师接触较少，多是从媒体等渠道听说类似事件。而他们接触到更多的，是老师不专注教学。\n记者在未名湖边遇到两个大三的女孩，一个是北大的，另一个来自北京另一所高校。她们对老师“不专注教学”，北大女生有些抱怨却又似乎不敢多言：“这个问题怎么说呢，现在这种现象挺普遍的。让她(指外校同伴)跟你说吧，反正类似情况我们学校也有”。\n她们带着记者找了个地方坐下，外校女生打开话闸：“其实大家都觉得我们班的学生运气特别好，因为刚进大学时给我们上课的是一个很有名的教授。但是不到一学年，我们就开始怀疑这是否真的是好运气。”\n说到这个运气，她自己觉得有点好笑，“这个老师在学术上的确有所造诣，他上过《百家讲坛》，之后不断有各种机构邀请他去讲课。他经常在外地巡讲，常常把我们的课推迟或者干脆取消。而且他给我们上课的课件很久没更新了，一些时事的内容都是好早以前的了。我们还发现，那课件根本就不是他自己做的，他对整个课件的构造很生疏，还老念错字。”当记者问到，对于这样的情况学生和校方怎么看待时，她无奈地说：“嗨，还能怎么样啊，其他老师也看不惯我们的课老被耽误，除了偶而抱怨几句，也没有别的办法。至于学校怎么处理，我们也不得而知，至少现在这样的情况一直存在。”\n“现在学术造假的问题我感觉挺严重的”，一位学外语的研究生毫不犹豫地选择了这个选项，“上网老能看见某某教授涉嫌学术造假，北大英语系前两年不还出了一个副教授黄宗英抄袭事件吗？”\n“其实，我就遇到过这样的事情。”他考虑了许久，才犹豫着说起自己的亲身经历，“那是我读本科的时候，有一天我的老师找到我们班5个人，对我们说：‘系里有个老师要翻译一部作品而且要的很急，但是他最近没有时间，你们几个帮下他的忙吧。’那部作品一共12章，于是我们每人负责翻译两章多，弄完了交给那个老师，他加上了一个自己翻译的序言，属上了自己的名字就直接拿去发表了。也没给我们报酬。”\n研究生遇到的类似情形似乎更多。接受采访的10个研究生不约而同地埋怨，“帮导师做课题是常事，成果和酬劳是老师的，辛苦常常是我们的。”学生虽然觉得不妥当，但也没有办法，“本科阶段学生跟老师关系挺疏离的，上了课就走人；研究生不同，1个导师一般就带几个学生，关系很紧密，必须跟他们搞好关系。”\n“我最讨厌以权谋私的老师!”一名男生在做完问卷后，愤慨地埋怨，“在北大，一些行政人员就有这样的情况。有一次上课，我们一个老师还说呢，学校的一处施工就有问题。当然，这对我们这些学生来说，直接影响好像不是很大。”\n“北大我不好多说，不过我上本科的那个学校，就很不得了。”他讲起了本科时期的一段经历。\n“我那会儿英语有一学期给挂了，到毕业之前还可以补考一次，考不过就拿不到学位证了。当时，我一个同学的英语更烂，四级能考出20多分。那次补考我还是没过，但英语特烂的那同学居然过了。后来他特不好意思地向我招了，原来是他给主任送了红包。我提出了成绩复议申请的，我妈还打电话给那个主任，他把我妈电话直接就给挂了，说什么补考不能复议。最后没办法，还是掏了500元钱通过了。那所大学比北大穷多了，老师就只好从学生身上开源呗。”\n资料来源：新浪教育",
+    "stem": "本个案中的教师失德行为是（   ）  abc\na以权谋私  b不专注教学  c学术腐败   d喜欢给学生“穿小鞋”",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17113,7 +17104,7 @@
     "index": 463,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "本个案中的教师失德行为是（   ）  abc\na以权谋私  b不专注教学  c学术腐败   d喜欢给学生“穿小鞋”",
+    "stem": "高校教师应如何对待教学（   ）  ab\na以教学为中心  b把教学放在第一位  c上课应付了事   d主要精力用于科研和外出讲学",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17129,7 +17120,7 @@
     "index": 464,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "高校教师应如何对待教学（   ）  ab\na以教学为中心  b把教学放在第一位  c上课应付了事   d主要精力用于科研和外出讲学",
+    "stem": "出现本个案中的教师失德行为的主要原因有（   ）  abcd\na市场经济下社会原有的道德观念受到冲击  b少数教师人生观价值观发生偏移   c功利主义拜金主义等落后思想的影响   d全球化的影响",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17145,7 +17136,7 @@
     "index": 465,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "出现本个案中的教师失德行为的主要原因有（   ）  abcd\na市场经济下社会原有的道德观念受到冲击  b少数教师人生观价值观发生偏移   c功利主义拜金主义等落后思想的影响   d全球化的影响",
+    "stem": "治理本个案中的教师失德行为的方法有（   ）abc\na德主刑辅，做到德治与法治相结合  b正确开展批评与自我批评，做到“自律”与“他律”相结合  c奖惩恰当，做到“褒扬”与“惩处”相结合  d实事求是，理论与实践相结合",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17161,7 +17152,7 @@
     "index": 466,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "治理本个案中的教师失德行为的方法有（   ）abc\na德主刑辅，做到德治与法治相结合  b正确开展批评与自我批评，做到“自律”与“他律”相结合  c奖惩恰当，做到“褒扬”与“惩处”相结合  d实事求是，理论与实践相结合",
+    "stem": "案例一：\n1.abc   2.abcd   3.abcd   4.ab\n案例二：\n1.abc   2.ab   3.abcd   4.abc",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -17175,22 +17166,6 @@
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 467,
-    "type": "case",
-    "type_label": "案例/材料分析题",
-    "stem": "案例一：\n1.abc   2.abcd   3.abcd   4.ab\n案例二：\n1.abc   2.ab   3.abcd   4.abc",
-    "options": [],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "第七章试题及答案"
-  },
-  {
-    "id": "career_ethics_0468",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 468,
     "type": "single",
     "type_label": "单选题",
     "stem": "教育要发展，教师是关键，在教师的整体素质中，（）是核心。",
@@ -17220,10 +17195,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0469",
+    "id": "career_ethics_0468",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 469,
+    "index": 468,
     "type": "single",
     "type_label": "单选题",
     "stem": "高尚的职业道德是（）的基本保证。",
@@ -17253,10 +17228,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0470",
+    "id": "career_ethics_0469",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 470,
+    "index": 469,
     "type": "single",
     "type_label": "单选题",
     "stem": "一个教师的（  ）是决定其教育方法、教育途径、教育风格、教育效果的决定性因素。",
@@ -17286,10 +17261,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0471",
+    "id": "career_ethics_0470",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 471,
+    "index": 470,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德建设除了吸收传统师德精华，借鉴国外师德建设的优秀经验与新内容以外，还要注重自身的（  ）发展。",
@@ -17319,10 +17294,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0472",
+    "id": "career_ethics_0471",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 472,
+    "index": 471,
     "type": "single",
     "type_label": "单选题",
     "stem": "在进行高校教师职业道德建设的过程中，学校应当加强制度建设，首先转变教师的（）观念。",
@@ -17352,10 +17327,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0473",
+    "id": "career_ethics_0472",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 473,
+    "index": 472,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师的（）是教师长期的教育实践而形成和发展的。",
@@ -17385,10 +17360,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0474",
+    "id": "career_ethics_0473",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 474,
+    "index": 473,
     "type": "single",
     "type_label": "单选题",
     "stem": "构成教师人格魅力的前提条件是（）。",
@@ -17418,10 +17393,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0475",
+    "id": "career_ethics_0474",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 475,
+    "index": 474,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师道德修养不仅是一个理论问题，而且也是（）的问题。",
@@ -17451,10 +17426,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0476",
+    "id": "career_ethics_0475",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 476,
+    "index": 475,
     "type": "single",
     "type_label": "单选题",
     "stem": "正确开展批评和自我批评，做到（）相结合。",
@@ -17484,10 +17459,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0477",
+    "id": "career_ethics_0476",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 477,
+    "index": 476,
     "type": "single",
     "type_label": "单选题",
     "stem": "参加（），投身教育教学工作中，坚持理论与实践相结合的原则，是教师道德修养的根本方法。",
@@ -17517,10 +17492,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0478",
+    "id": "career_ethics_0477",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 478,
+    "index": 477,
     "type": "single",
     "type_label": "单选题",
     "stem": "以学生为本就是以育人为本，在实际的教育过程中，学校要转变原有的陈旧观念，把“管”学生的观念转变为（）的观念。",
@@ -17550,10 +17525,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0479",
+    "id": "career_ethics_0478",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 479,
+    "index": 478,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期的高校师德建设将会越来越注重（）。",
@@ -17583,10 +17558,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0480",
+    "id": "career_ethics_0479",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 480,
+    "index": 479,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期高校师德建设将会成为（）。",
@@ -17616,10 +17591,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0481",
+    "id": "career_ethics_0480",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 481,
+    "index": 480,
     "type": "single",
     "type_label": "单选题",
     "stem": "学习先进教师的优秀品质，主要有两个途径：一是多读教育界名人的传记和模范教师的先进事迹；二是（）。",
@@ -17649,10 +17624,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0482",
+    "id": "career_ethics_0481",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 482,
+    "index": 481,
     "type": "single",
     "type_label": "单选题",
     "stem": "学校应该创造性地开展诸如“师德建设主题活动月”等活动，突出（）在教育教学中的地位和作用。",
@@ -17682,10 +17657,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0483",
+    "id": "career_ethics_0482",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 483,
+    "index": 482,
     "type": "single",
     "type_label": "单选题",
     "stem": "要想提高教师的职业道德素质，就必须努力提高教师的（）。",
@@ -17715,10 +17690,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0484",
+    "id": "career_ethics_0483",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 484,
+    "index": 483,
     "type": "single",
     "type_label": "单选题",
     "stem": "健全师德（）是新时期师德建设的新走向。",
@@ -17748,10 +17723,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0485",
+    "id": "career_ethics_0484",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 485,
+    "index": 484,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期加强高校师德建设应注意处理好道德继承与（）的关系。",
@@ -17781,10 +17756,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0486",
+    "id": "career_ethics_0485",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 486,
+    "index": 485,
     "type": "single",
     "type_label": "单选题",
     "stem": "推进高校师德建设应注意调动教师的（）。",
@@ -17814,10 +17789,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0487",
+    "id": "career_ethics_0486",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 487,
+    "index": 486,
     "type": "single",
     "type_label": "单选题",
     "stem": "结合高校教师的工作实际，搞好“德治”的同时，更是不能忽略（  ）的强制约束作用。",
@@ -17847,10 +17822,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0488",
+    "id": "career_ethics_0487",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 488,
+    "index": 487,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "广大教师要以高度负责的态度，（）以良好的思想、道德、品质和人格给大学生以潜移默化的影响。",
@@ -17880,10 +17855,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0489",
+    "id": "career_ethics_0488",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 489,
+    "index": 488,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师的人格魅力是对教师独特的（）的总称",
@@ -17913,10 +17888,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0490",
+    "id": "career_ethics_0489",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 490,
+    "index": 489,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "一个教师的观念是决定其———的决定性因素。",
@@ -17946,10 +17921,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0491",
+    "id": "career_ethics_0490",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 491,
+    "index": 490,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "新时期教师劳动的知识性、专业性、艺术性、（）特点决定构成教师素质的特殊性。",
@@ -17979,10 +17954,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0492",
+    "id": "career_ethics_0491",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 492,
+    "index": 491,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师素质本质特点是指教师自身的质量，主要包括教师的（）。",
@@ -18012,10 +17987,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0493",
+    "id": "career_ethics_0492",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 493,
+    "index": 492,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "身为人民教师应坚决抵制（）等市场经济带来的负面影响。",
@@ -18045,10 +18020,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0494",
+    "id": "career_ethics_0493",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 494,
+    "index": 493,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "“德治”就是教育引导广大高校教师在（）上给大学生做出模范表率作用。",
@@ -18078,10 +18053,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0495",
+    "id": "career_ethics_0494",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 495,
+    "index": 494,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "以学生为本就是以育人为本，学校要从学生的需求出发，尊重学生的（）等差异，在结合自身实际情况的基础上开展多样化、个性化的教学。",
@@ -18111,10 +18086,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0496",
+    "id": "career_ethics_0495",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 496,
+    "index": 495,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "人民群众对高校教师的期望值很高，认为高校教师是一个特殊的群体，是（  ）的化身。",
@@ -18144,10 +18119,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0497",
+    "id": "career_ethics_0496",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 497,
+    "index": 496,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "构建科学合理的高校师德考评制度，能为进一步加强和改进师德建设（）。",
@@ -18177,10 +18152,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0498",
+    "id": "career_ethics_0497",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 498,
+    "index": 497,
     "type": "judge",
     "type_label": "判断题",
     "stem": "创新是加强高校师德建设的永恒主题。",
@@ -18202,10 +18177,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0499",
+    "id": "career_ethics_0498",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 499,
+    "index": 498,
     "type": "judge",
     "type_label": "判断题",
     "stem": "一个人的思想意识决定着一个人的道德倾向。",
@@ -18227,10 +18202,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0500",
+    "id": "career_ethics_0499",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 500,
+    "index": 499,
     "type": "judge",
     "type_label": "判断题",
     "stem": "在道德修养领域，批评与自我批评是促进个人发展进步的内在动力和外在推动力，是教师道德修养的主要方法。",
@@ -18252,10 +18227,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0501",
+    "id": "career_ethics_0500",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 501,
+    "index": 500,
     "type": "judge",
     "type_label": "判断题",
     "stem": "必要的“褒扬”对教师良好职业道德形成具有约束作用。",
@@ -18277,13 +18252,38 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
+    "id": "career_ethics_0501",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 501,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教育以学生为本，是学校的天职所在；而以教师为本，是实现以学生为本的必要保证。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
+  },
+  {
     "id": "career_ethics_0502",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 502,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教育以学生为本，是学校的天职所在；而以教师为本，是实现以学生为本的必要保证。",
+    "stem": "“德智体美，德育为先”，大学始终应该把德育放在首位，突出育人的中心任务，同时把基础课与专业课作为教学的中心内容来抓。",
     "options": [
       {
         "label": "A",
@@ -18308,31 +18308,6 @@
     "index": 503,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "“德智体美，德育为先”，大学始终应该把德育放在首位，突出育人的中心任务，同时把基础课与专业课作为教学的中心内容来抓。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
-  },
-  {
-    "id": "career_ethics_0504",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 504,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "任何道德规范如果不付诸行动，照样能实现其真正的作用。",
     "options": [
       {
@@ -18352,10 +18327,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0505",
+    "id": "career_ethics_0504",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 505,
+    "index": 504,
     "type": "judge",
     "type_label": "判断题",
     "stem": "新时期高等教育肩负培养人才、创新科技、服务社会三大职能。",
@@ -18377,10 +18352,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0506",
+    "id": "career_ethics_0505",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 506,
+    "index": 505,
     "type": "judge",
     "type_label": "判断题",
     "stem": "新时期高等教育的发展，高校教师职业道德的建设必须处理好教学和管理的关系。",
@@ -18402,13 +18377,38 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
+    "id": "career_ethics_0506",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 506,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "大力发展教育事业，是发挥我国人力资源优势、建设创新型国家、加快推进社会主义现代化的必然选择。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
+  },
+  {
     "id": "career_ethics_0507",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 507,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "大力发展教育事业，是发挥我国人力资源优势、建设创新型国家、加快推进社会主义现代化的必然选择。",
+    "stem": "良好的教师形象本身对学生就有一定的示范作用，使学生耳濡目染，受到潜移默化的影响。",
     "options": [
       {
         "label": "A",
@@ -18433,31 +18433,6 @@
     "index": 508,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "良好的教师形象本身对学生就有一定的示范作用，使学生耳濡目染，受到潜移默化的影响。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
-  },
-  {
-    "id": "career_ethics_0509",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 509,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "高校教师是应以科研为中心，把科研放在第一位。",
     "options": [
       {
@@ -18477,13 +18452,38 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
+    "id": "career_ethics_0509",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 509,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "推进高校师德建设应注意调动教师的主动性。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
+  },
+  {
     "id": "career_ethics_0510",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 510,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "推进高校师德建设应注意调动教师的主动性。",
+    "stem": "职业道德是教师教书育人的必备素质。",
     "options": [
       {
         "label": "A",
@@ -18508,7 +18508,7 @@
     "index": 511,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "职业道德是教师教书育人的必备素质。",
+    "stem": "高等学校各门课程都具有育人功能，所有教师都负有育人职责。",
     "options": [
       {
         "label": "A",
@@ -18533,7 +18533,7 @@
     "index": 512,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "高等学校各门课程都具有育人功能，所有教师都负有育人职责。",
+    "stem": "在教师的道德修养的过程中，从教师道德认识、情感、意志、信念到教师的道德行为和习惯，自始至终都是在社会实践中和教育教学完成的。",
     "options": [
       {
         "label": "A",
@@ -18558,7 +18558,7 @@
     "index": 513,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "在教师的道德修养的过程中，从教师道德认识、情感、意志、信念到教师的道德行为和习惯，自始至终都是在社会实践中和教育教学完成的。",
+    "stem": "构成教师人格魅力的前提条件是思想观念。",
     "options": [
       {
         "label": "A",
@@ -18569,7 +18569,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -18583,7 +18583,7 @@
     "index": 514,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "构成教师人格魅力的前提条件是思想观念。",
+    "stem": "素质教育是道德教育的阻碍因素之一。",
     "options": [
       {
         "label": "A",
@@ -18608,7 +18608,7 @@
     "index": 515,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "素质教育是道德教育的阻碍因素之一。",
+    "stem": "要想提高教师的职业道德素质，教师自己不能放弃传统的优秀师德，应该积极地学习传统的教育理论。",
     "options": [
       {
         "label": "A",
@@ -18619,7 +18619,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "错",
+    "answer": "对",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -18633,7 +18633,7 @@
     "index": 516,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "要想提高教师的职业道德素质，教师自己不能放弃传统的优秀师德，应该积极地学习传统的教育理论。",
+    "stem": "社会的发展与进步要求教师进行道德修养。",
     "options": [
       {
         "label": "A",
@@ -18656,31 +18656,6 @@
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 517,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "社会的发展与进步要求教师进行道德修养。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
-  },
-  {
-    "id": "career_ethics_0518",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 518,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "一位全国先进工作者，全国师德标兵曾谈到，“爱自己的孩子是本能，爱别人的孩子是神圣。”“师爱是严慈相济的爱、只讲付出不计回报的爱、无私广泛而没有血缘关系的爱。”（材料来源：《全国优秀教师事迹材料》）请你根据材料回答下列问题：\n⑴、新时期加强高校师德建设应注意处理好以（   与    ）的关系。BC\nA、道德继承  B、学生为本    C、教师为本      D、道德意识\n⑵、以学生为本就是以育人为本，学校要从学生的需求出发，尊重学生的（）等差异，在结合自身实际情况的基础上开展多样化、个性化的教学。BCD\nA、意念        B、个性        C、智能        D、文化水平\n⑶、以学生为本就是以育人为本，在实际的教育过程中，学校要转变原有的陈旧观念，把“管”学生的观念转变为（）的观念。C\nA、监督学生     B、评价学生     C、服务学生       D、顺其自然\n⑷、教育以（）是学校的天职所在；而以（），是实现以（）的必要保证。\n依此题内容，正确答案为（）B\nA、教师为本、学生为本、学生为本  B、学生为本、教师为本、学生为本\nC、学生为本、学生为本、教师为本  D、学生为本、学生为本、学生为本",
@@ -18693,10 +18668,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0519",
+    "id": "career_ethics_0518",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 519,
+    "index": 518,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "某高校孙老师先是因为住房问题与单位领导发生口角，后又在职称评定时，因未过三分之二多数票而被否决。孙老师非常气愤，认为是院领导有意整她，故到院办大吵打闹。因倍感委屈，上课时控制不住自己而声泪俱下，无法继续上课，中途回办公室休息。后又因心情不好，在家休息，只好请别的老师带课。后又在教师的集体活动中，不顾场合，只要看见院领导就想发脾气，宣泄心中的不快。请你根据材料回答下列问题：\n（1）、新时期加强高校师德建设，教师应该正确对待（），冷静地处理与领导的关系。ABC\nA、领导       B、荣誉        C、自己         D、职权\n（2）、新时期高等教育肩负三大职能：（）ABD\nA、培养人才   B、创新科技    C、监督学生     D、服务社会\n（3）、推进高校师德建设应注意调动教师的主动性，具体做到（）BCD\nA、“德治”与“法治”相结合    B、为教师创设宽松的工作环境\nC、情感投入，增强凝聚力       D、提高教师经济地位和政治地位\n（4）新时期的高校师德建设越来越人性化，越来越注重（），这也是现代教师职业道德发展的必然趋势。A\nA、人文关怀     B、各种能力     C、实践结果       D、传授知识",
@@ -18709,10 +18684,10 @@
     "source_paper": "《高校教师职业道德修养》第七章考试模拟试题及答案"
   },
   {
-    "id": "career_ethics_0520",
+    "id": "career_ethics_0519",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 520,
+    "index": 519,
     "type": "single",
     "type_label": "单选题",
     "stem": "在师德建设的实践中应坚持（  ）的方针。",
@@ -18742,10 +18717,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0521",
+    "id": "career_ethics_0520",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 521,
+    "index": 520,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期，教师在与学生的关系上，要以（  ）的心态重塑教育者的形象。",
@@ -18775,10 +18750,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0522",
+    "id": "career_ethics_0521",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 522,
+    "index": 521,
     "type": "single",
     "type_label": "单选题",
     "stem": "教育在国家、民族生存中具有（  ）的地位和作用",
@@ -18808,10 +18783,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0523",
+    "id": "career_ethics_0522",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 523,
+    "index": 522,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师出现职业倦怠现象的首要原因是（  ）。",
@@ -18841,10 +18816,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0524",
+    "id": "career_ethics_0523",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 524,
+    "index": 523,
     "type": "single",
     "type_label": "单选题",
     "stem": "高质量的教育必须有高质量的教师，培养高知识结构的人才必定要有高素质的导师，而这一切取决于健康的（  ）。",
@@ -18874,10 +18849,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0525",
+    "id": "career_ethics_0524",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 525,
+    "index": 524,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师中出现人生理想趋向实际、价值标准注重实用、个人幸福追求实在、行为选择偏重实惠的想法归根究底是因为（  ）。",
@@ -18907,10 +18882,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0526",
+    "id": "career_ethics_0525",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 526,
+    "index": 525,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师工作的核心是（  ）。",
@@ -18940,10 +18915,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0527",
+    "id": "career_ethics_0526",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 527,
+    "index": 526,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是新时期师德建设的趋势。",
@@ -18973,10 +18948,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0528",
+    "id": "career_ethics_0527",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 528,
+    "index": 527,
     "type": "single",
     "type_label": "单选题",
     "stem": "健全师德监督网络，要实行学校监督、舆论监督和（  ）相结合。",
@@ -19006,10 +18981,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0529",
+    "id": "career_ethics_0528",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 529,
+    "index": 528,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是高校人事制度改革的基础。",
@@ -19039,10 +19014,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0530",
+    "id": "career_ethics_0529",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 530,
+    "index": 529,
     "type": "single",
     "type_label": "单选题",
     "stem": "以下关于人文关怀的阐述错误的是（  ）。",
@@ -19072,10 +19047,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0531",
+    "id": "career_ethics_0530",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 531,
+    "index": 530,
     "type": "single",
     "type_label": "单选题",
     "stem": "知识人最大的特点是（  ）。",
@@ -19105,10 +19080,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0532",
+    "id": "career_ethics_0531",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 532,
+    "index": 531,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期，教师角色的转变给高校教师内心带来极大的冲突，以下表述错误的是（  ）。",
@@ -19138,10 +19113,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0533",
+    "id": "career_ethics_0532",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 533,
+    "index": 532,
     "type": "single",
     "type_label": "单选题",
     "stem": "中国人力资源开发网调查显示，教师的职业倦怠程度（  ）。",
@@ -19171,10 +19146,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0534",
+    "id": "career_ethics_0533",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 534,
+    "index": 533,
     "type": "single",
     "type_label": "单选题",
     "stem": "对高校教师进行差异性人文关怀，有利于（  ）。",
@@ -19204,10 +19179,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0535",
+    "id": "career_ethics_0534",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 535,
+    "index": 534,
     "type": "single",
     "type_label": "单选题",
     "stem": "近年来，部分高校教师队伍中出现了许多令人不耻的现象，出现诸多教师职业道德问题的内因是（  ）。",
@@ -19237,10 +19212,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0536",
+    "id": "career_ethics_0535",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 536,
+    "index": 535,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是学校内部管理体制的重心，也是人事制度改革的核心。",
@@ -19270,10 +19245,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0537",
+    "id": "career_ethics_0536",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 537,
+    "index": 536,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德建设的关键途径是（  ）。",
@@ -19303,10 +19278,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0538",
+    "id": "career_ethics_0537",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 538,
+    "index": 537,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "党的十七大报告提出：加强和改进思想政治工作，注重（  ）和（  ）。",
@@ -19336,10 +19311,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0539",
+    "id": "career_ethics_0538",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 539,
+    "index": 538,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "新型的师生关系包括（  ）等。",
@@ -19373,10 +19348,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0540",
+    "id": "career_ethics_0539",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 540,
+    "index": 539,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "制约师德水平整体提高的决定因素是（  ）。",
@@ -19406,10 +19381,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0541",
+    "id": "career_ethics_0540",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 541,
+    "index": 540,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师职业道德建设的制度化一般包括几个层次，它们是（  ）。",
@@ -19443,10 +19418,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0542",
+    "id": "career_ethics_0541",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 542,
+    "index": 541,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教育具有的（  ）、（  ）、（  ）的地位和作用。",
@@ -19476,10 +19451,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0543",
+    "id": "career_ethics_0542",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 543,
+    "index": 542,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校师德制度建设应立足三个层面，它们是（  ）。",
@@ -19509,10 +19484,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0544",
+    "id": "career_ethics_0543",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 544,
+    "index": 543,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "在干部队伍建设中，高校要求全体领导干部要有“四心”，是指（  ）。",
@@ -19546,10 +19521,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0545",
+    "id": "career_ethics_0544",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 545,
+    "index": 544,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校师德建设的内在机制包括（  ）。",
@@ -19587,13 +19562,38 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
+    "id": "career_ethics_0545",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 545,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "人的思想品德是在社会实践基础上，在主客体因素相互作用、相互协调和主体内在的思想矛盾转化的过程中产生、发展和变化的。（）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章 试题"
+  },
+  {
     "id": "career_ethics_0546",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 546,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "人的思想品德是在社会实践基础上，在主客体因素相互作用、相互协调和主体内在的思想矛盾转化的过程中产生、发展和变化的。（）",
+    "stem": "师德是教师的灵魂。（ ）",
     "options": [
       {
         "label": "A",
@@ -19618,31 +19618,6 @@
     "index": 547,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "师德是教师的灵魂。（ ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0548",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 548,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "人文关怀就是为教师排忧解难，对教师关怀备至。（  ）",
     "options": [
       {
@@ -19662,13 +19637,38 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
+    "id": "career_ethics_0548",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 548,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "提高高校教师的道德水平，教师个人需要自我激励，社会、学校的激励机制同样不能少。（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章 试题"
+  },
+  {
     "id": "career_ethics_0549",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 549,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "提高高校教师的道德水平，教师个人需要自我激励，社会、学校的激励机制同样不能少。（ ）",
+    "stem": "高校教师既要当经师，又要当人师。（ ）",
     "options": [
       {
         "label": "A",
@@ -19693,7 +19693,7 @@
     "index": 550,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "高校教师既要当经师，又要当人师。（ ）",
+    "stem": "教师职业道德建设主要着眼于传道、授业、解惑等领域。（  ）",
     "options": [
       {
         "label": "A",
@@ -19704,7 +19704,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -19718,7 +19718,7 @@
     "index": 551,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德建设主要着眼于传道、授业、解惑等领域。（  ）",
+    "stem": "目前，高校教师职业倦怠现象逐渐缓解。（  ）",
     "options": [
       {
         "label": "A",
@@ -19743,31 +19743,6 @@
     "index": 552,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "目前，高校教师职业倦怠现象逐渐缓解。（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0553",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 553,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "加强师德建设，首先就是要从转变学校领导干部作风抓起。（ ）",
     "options": [
       {
@@ -19787,10 +19762,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0554",
+    "id": "career_ethics_0553",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 554,
+    "index": 553,
     "type": "judge",
     "type_label": "判断题",
     "stem": "《中华国人民共和国教师法》规定：教师的平均工资水平应当高于国家公务员的平均工资水平，并逐步提高。（  ）",
@@ -19812,10 +19787,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0555",
+    "id": "career_ethics_0554",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 555,
+    "index": 554,
     "type": "judge",
     "type_label": "判断题",
     "stem": "教师的职业道德水平，在很大程度上表现为他们对所从事的教育工作的热爱和追求，体现为他们对自己职业的自豪感和责任感。（ ）",
@@ -19837,10 +19812,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0556",
+    "id": "career_ethics_0555",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 556,
+    "index": 555,
     "type": "judge",
     "type_label": "判断题",
     "stem": "师德评议包括自我评议、社会评议、同行评议和学生评议四者结合。（  ）",
@@ -19862,13 +19837,38 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
+    "id": "career_ethics_0556",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 556,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "提高师德水平，基础是教师，制度是关键，领导是重点。（ ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章 试题"
+  },
+  {
     "id": "career_ethics_0557",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 557,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "提高师德水平，基础是教师，制度是关键，领导是重点。（ ）",
+    "stem": "长期以来，我国高校师德建设缺乏明确的制度规范，内容变化莫测，主观随意性大。（ ）",
     "options": [
       {
         "label": "A",
@@ -19893,7 +19893,7 @@
     "index": 558,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "长期以来，我国高校师德建设缺乏明确的制度规范，内容变化莫测，主观随意性大。（ ）",
+    "stem": "新时期，在与学生的关系上，高校教师应不断强化“尊师”的形象。（  ）",
     "options": [
       {
         "label": "A",
@@ -19904,7 +19904,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -19918,7 +19918,7 @@
     "index": 559,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "新时期，在与学生的关系上，高校教师应不断强化“尊师”的形象。（  ）",
+    "stem": "一名优秀的教师，其最大的影响力就是他独特的、具有感召力的人格魅力，其核心是高超的教学能力。（  ）",
     "options": [
       {
         "label": "A",
@@ -19943,7 +19943,7 @@
     "index": 560,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "一名优秀的教师，其最大的影响力就是他独特的、具有感召力的人格魅力，其核心是高超的教学能力。（  ）",
+    "stem": "对高校教师的人文关怀，应该体现差异性。（ ）",
     "options": [
       {
         "label": "A",
@@ -19954,7 +19954,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "错",
+    "answer": "对",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -19968,7 +19968,7 @@
     "index": 561,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "对高校教师的人文关怀，应该体现差异性。（ ）",
+    "stem": "当前高校师资管理制度缺乏以人为本的精神。（ ）",
     "options": [
       {
         "label": "A",
@@ -19993,7 +19993,7 @@
     "index": 562,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "当前高校师资管理制度缺乏以人为本的精神。（ ）",
+    "stem": "科研是硬道理，教学、育人是软任务。（  ）",
     "options": [
       {
         "label": "A",
@@ -20004,7 +20004,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -20018,7 +20018,7 @@
     "index": 563,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "科研是硬道理，教学、育人是软任务。（  ）",
+    "stem": "学校内部分配制度改革能否顺利进行，关键是是否能得到领导者的认同。（  ）",
     "options": [
       {
         "label": "A",
@@ -20043,31 +20043,6 @@
     "index": 564,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "学校内部分配制度改革能否顺利进行，关键是是否能得到领导者的认同。（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0565",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 565,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "在高校师德建设中，教师是学生的参照物，领导是教师的参照物。（ ）",
     "options": [
       {
@@ -20087,13 +20062,29 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
+    "id": "career_ethics_0565",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 565,
+    "type": "case",
+    "type_label": "案例/材料分析题",
+    "stem": "（一）2010年5月，福建省省委教育工委、省教育厅出台《关于进一步加强和改进我省高等学校教师职业道德建设的意见》，提出有以下情况之一的，在教师资格认定、职务评聘和晋升、表彰奖励工作中实行师德“一票否决”。 一是因违法违纪行为受到纪律处分的；二是在教育教学工作中散布违反党的路线方针政策、党的基本理论、国家法律法规等错误言论，对学生确立正确理想信念和政治信仰造成不良影响的；三是以非法方式表达诉求，故意不完成教育教学任务、扰乱正常教育教学秩序，损害学生利益的；四是组织、诱导学生参加非法组织、“黄、赌、毒”和迷信活动的；五是无故旷教或无故拒不接受学校分配的教学、科研及其他工作，影响恶劣的；六是教学工作敷衍塞责，违反教学纪律，屡教不改，造成严重教学事故、实验事故和社会实践事故的；七是在科研工作中弄虚作假、抄袭剽窃，侵占他人成果的；八是对学生安全工作不负责任，或侮辱、体罚学生，影响恶劣的；九是以教谋私，以考试分数等谋财、谋物、谋色，影响恶劣的；十是在招生、考试、评估考核、职称评聘中弄虚作假、营私舞弊的；以及其他严重违反教师职业道德，影响恶劣的。",
+    "options": [],
+    "answer": "",
+    "has_answer": false,
+    "read_only": true,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章 试题"
+  },
+  {
     "id": "career_ethics_0566",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 566,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "（一）2010年5月，福建省省委教育工委、省教育厅出台《关于进一步加强和改进我省高等学校教师职业道德建设的意见》，提出有以下情况之一的，在教师资格认定、职务评聘和晋升、表彰奖励工作中实行师德“一票否决”。 一是因违法违纪行为受到纪律处分的；二是在教育教学工作中散布违反党的路线方针政策、党的基本理论、国家法律法规等错误言论，对学生确立正确理想信念和政治信仰造成不良影响的；三是以非法方式表达诉求，故意不完成教育教学任务、扰乱正常教育教学秩序，损害学生利益的；四是组织、诱导学生参加非法组织、“黄、赌、毒”和迷信活动的；五是无故旷教或无故拒不接受学校分配的教学、科研及其他工作，影响恶劣的；六是教学工作敷衍塞责，违反教学纪律，屡教不改，造成严重教学事故、实验事故和社会实践事故的；七是在科研工作中弄虚作假、抄袭剽窃，侵占他人成果的；八是对学生安全工作不负责任，或侮辱、体罚学生，影响恶劣的；九是以教谋私，以考试分数等谋财、谋物、谋色，影响恶劣的；十是在招生、考试、评估考核、职称评聘中弄虚作假、营私舞弊的；以及其他严重违反教师职业道德，影响恶劣的。",
+    "stem": "制度在师德建设中的作用有    。ACDE\nA. 确定作用B. 评价作用 C.强制作用 D.秩序保障作用 E.稳定作用",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20109,7 +20100,7 @@
     "index": 567,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "制度在师德建设中的作用有    。ACDE\nA. 确定作用B. 评价作用 C.强制作用 D.秩序保障作用 E.稳定作用",
+    "stem": "以上十条涵盖教师在哪些方面的表现。      ABCDE\nA.理想信念B.工作态度C.教书育人D.为人师表  E.学术道德",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20125,7 +20116,7 @@
     "index": 568,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "以上十条涵盖教师在哪些方面的表现。      ABCDE\nA.理想信念B.工作态度C.教书育人D.为人师表  E.学术道德",
+    "stem": "通过对以上师德“一票否决”的十条内容分析，你认为以下哪些可列入高校教师职业道德规范的基本要求。         ABCDE\nA. 爱国守法，依法执教    B. 爱岗敬业，恪尽职守\nC. 关爱学生，教书育人    D. 为人师表，淡泊名利\nE.严谨笃学，终身学习",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20141,7 +20132,7 @@
     "index": 569,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "通过对以上师德“一票否决”的十条内容分析，你认为以下哪些可列入高校教师职业道德规范的基本要求。         ABCDE\nA. 爱国守法，依法执教    B. 爱岗敬业，恪尽职守\nC. 关爱学生，教书育人    D. 为人师表，淡泊名利\nE.严谨笃学，终身学习",
+    "stem": "建立师德“一票否决”的惩处机制的目的在于       。AB\nA.不断增强教师的危机感    B.加强师德修养的紧迫感\nC.给教师下马威            D.给教师诸多方面的限制",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20157,7 +20148,7 @@
     "index": 570,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "建立师德“一票否决”的惩处机制的目的在于       。AB\nA.不断增强教师的危机感    B.加强师德修养的紧迫感\nC.给教师下马威            D.给教师诸多方面的限制",
+    "stem": "（二）据《广东省高校教师身心健康与主观幸福感问题的调查报告》显示, 高校教师在职业枯竭中,去人性化和认知枯竭状况处于中等水平,不是很严重；而情绪衰竭和低个人成就感比较严重。\n《广东高校教师师德现状的调查与思考》显示,在为何选择当高校教师方面,选择“它的稳定性和自由性”的占55.4%。调查结果同时反映,一些教师对“教师应是全社会的表率” 的提法,持不赞成的态度(“较不赞成”占17.5%,“不赞成”占13.7% ) ,一些教师把“按劳取酬、等价交换”作为自己的价值取向(占3.9% ) ,多数教师不赞成过于强调教师的奉献精神。对当前的师德状况,人们最不满意的涉及几个方面，一是“过分看重个人利益，热衷创收，精力分散”(占43.2%)；二是“教学上无心钻研业务，只求不过不失”(占14% )；三是“科研上急功近利，剽窃他人成果”(占24.3% )；四是“只完成教学时数，对学生不管不问”(占14% )。\n——资料摘自《广东工业大学学报》2010年第2期一文",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20173,7 +20164,7 @@
     "index": 571,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "（二）据《广东省高校教师身心健康与主观幸福感问题的调查报告》显示, 高校教师在职业枯竭中,去人性化和认知枯竭状况处于中等水平,不是很严重；而情绪衰竭和低个人成就感比较严重。\n《广东高校教师师德现状的调查与思考》显示,在为何选择当高校教师方面,选择“它的稳定性和自由性”的占55.4%。调查结果同时反映,一些教师对“教师应是全社会的表率” 的提法,持不赞成的态度(“较不赞成”占17.5%,“不赞成”占13.7% ) ,一些教师把“按劳取酬、等价交换”作为自己的价值取向(占3.9% ) ,多数教师不赞成过于强调教师的奉献精神。对当前的师德状况,人们最不满意的涉及几个方面，一是“过分看重个人利益，热衷创收，精力分散”(占43.2%)；二是“教学上无心钻研业务，只求不过不失”(占14% )；三是“科研上急功近利，剽窃他人成果”(占24.3% )；四是“只完成教学时数，对学生不管不问”(占14% )。\n——资料摘自《广东工业大学学报》2010年第2期一文",
+    "stem": "以上调查反映社会转型期高校教师的状况，体现了    。AD\nA. 教师心理压力增大      B. 师资管理者思想观念滞后\nC.教师社会地位不高       D. 部分教师对教师职业特性的认识尚有偏差",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20189,7 +20180,7 @@
     "index": 572,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "以上调查反映社会转型期高校教师的状况，体现了    。AD\nA. 教师心理压力增大      B. 师资管理者思想观念滞后\nC.教师社会地位不高       D. 部分教师对教师职业特性的认识尚有偏差",
+    "stem": "“高校教师在职业枯竭中,去人性化和认知枯竭状况处于中等水平,不是很严重；而情绪衰竭和低个人成就感比较严重”，试分析出现以上情况的原因。ABCD\nA.高等教育的大环境与过去有很大不同，使得高校教师经常感到在应对社会发展步伐和学生活跃思维上力不从心    B.科研与教学任务繁重使得高校教师的压力越来越大    C.高校对教师的评价机制不完善    D.高校师资管理存在问题",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20205,7 +20196,7 @@
     "index": 573,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "“高校教师在职业枯竭中,去人性化和认知枯竭状况处于中等水平,不是很严重；而情绪衰竭和低个人成就感比较严重”，试分析出现以上情况的原因。ABCD\nA.高等教育的大环境与过去有很大不同，使得高校教师经常感到在应对社会发展步伐和学生活跃思维上力不从心    B.科研与教学任务繁重使得高校教师的压力越来越大    C.高校对教师的评价机制不完善    D.高校师资管理存在问题",
+    "stem": "“在为何选择当高校教师方面,选择“它的稳定性和自由性”的占55.4%”，此项调查显示，从这样的角度看，         。ABC\nA.师德并不是选择教师职业的内在动力 B.投身于教育事业的热情势必打了折扣\nC.影响了教师的师德    D.教师的上进心不强",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20221,7 +20212,7 @@
     "index": 574,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "“在为何选择当高校教师方面,选择“它的稳定性和自由性”的占55.4%”，此项调查显示，从这样的角度看，         。ABC\nA.师德并不是选择教师职业的内在动力 B.投身于教育事业的热情势必打了折扣\nC.影响了教师的师德    D.教师的上进心不强",
+    "stem": "综合以上调研材料显示，高校教师非常需要       。   C\nA.增加收入   B.提高地位     C.人文关怀   D.进修学习",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20237,7 +20228,7 @@
     "index": 575,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "综合以上调研材料显示，高校教师非常需要       。   C\nA.增加收入   B.提高地位     C.人文关怀   D.进修学习",
+    "stem": "（一）1. ACDE   2.ABCDE  3.ABCDE 4.AB\n（二）1. AD 2.ABCD 3. ABC 4. C",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -20251,22 +20242,6 @@
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 576,
-    "type": "case",
-    "type_label": "案例/材料分析题",
-    "stem": "（一）1. ACDE   2.ABCDE  3.ABCDE 4.AB\n（二）1. AD 2.ABCD 3. ABC 4. C",
-    "options": [],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0577",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 577,
     "type": "single",
     "type_label": "单选题",
     "stem": "新时期，教师在与学生的关系上，要以（  ）的心态重塑教育者的形象。",
@@ -20296,10 +20271,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0578",
+    "id": "career_ethics_0577",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 578,
+    "index": 577,
     "type": "single",
     "type_label": "单选题",
     "stem": "高质量的教育必须有高质量的教师，培养高知识结构的人才必定要有高素质的导师，而这一切取决于健康的（  ）。",
@@ -20329,10 +20304,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0579",
+    "id": "career_ethics_0578",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 579,
+    "index": 578,
     "type": "single",
     "type_label": "单选题",
     "stem": "健全师德监督网络，要实行学校监督、舆论监督和（  ）相结合。",
@@ -20362,43 +20337,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0580",
+    "id": "career_ethics_0579",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 580,
-    "type": "single",
-    "type_label": "单选题",
-    "stem": "是学校内部管理体制的重心，也是人事制度改革的核心。",
-    "options": [
-      {
-        "label": "A",
-        "text": "职称制度改革"
-      },
-      {
-        "label": "B",
-        "text": "分配制度改革"
-      },
-      {
-        "label": "C",
-        "text": "机构编制改革"
-      },
-      {
-        "label": "D",
-        "text": "用人制度改革 B."
-      }
-    ],
-    "answer": "B",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0581",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 581,
+    "index": 579,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校（  ）的思想品德往往是教风、学风和校风好坏的源头。",
@@ -20428,10 +20370,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0582",
+    "id": "career_ethics_0580",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 582,
+    "index": 580,
     "type": "single",
     "type_label": "单选题",
     "stem": "目前，我国在教师职业道德建设的制度化方面的已有一定的成果，以下不属于这类成果的是（  ）。",
@@ -20461,10 +20403,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0583",
+    "id": "career_ethics_0581",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 583,
+    "index": 581,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "大学里的“大师”的基本标准有（  ）。",
@@ -20494,10 +20436,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0584",
+    "id": "career_ethics_0582",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 584,
+    "index": 582,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "提高师德教育的时效性，应把握的主要环节有（  ）。",
@@ -20527,10 +20469,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0585",
+    "id": "career_ethics_0583",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 585,
+    "index": 583,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "党的十七大报告提出：加强和改进思想政治工作，注重（  ）和（  ）。",
@@ -20560,10 +20502,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0586",
+    "id": "career_ethics_0584",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 586,
+    "index": 584,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "新型的师生关系包括（  ）等。",
@@ -20597,211 +20539,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0587",
+    "id": "career_ethics_0585",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 587,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "教师职业道德建设的制度化一般包括几个层次，它们是（  ）。",
-    "options": [
-      {
-        "label": "A",
-        "text": "法的范畴的国家法律、行政法规、地方性法规和政府规章"
-      },
-      {
-        "label": "B",
-        "text": "由国家制定的、切实可行的政策"
-      },
-      {
-        "label": "C",
-        "text": "高校的有关管理规章"
-      },
-      {
-        "label": "D",
-        "text": "教师行业协会的章程和公约"
-      },
-      {
-        "label": "E",
-        "text": "教师聘任合同"
-      },
-      {
-        "label": "D",
-        "text": "E"
-      }
-    ],
-    "answer": "ABCDE",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0588",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 588,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "教育具有的（  ）、（  ）、（  ）的地位和作用。",
-    "options": [
-      {
-        "label": "A",
-        "text": "基础性"
-      },
-      {
-        "label": "B",
-        "text": "全局性"
-      },
-      {
-        "label": "C",
-        "text": "先导性"
-      },
-      {
-        "label": "D",
-        "text": "全民性"
-      },
-      {
-        "label": "B",
-        "text": "C"
-      }
-    ],
-    "answer": "ABC",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0589",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 589,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "高校师德制度建设应立足三个层面，它们是（  ）。",
-    "options": [
-      {
-        "label": "A",
-        "text": "现行法律法规中的职业道德规范要求"
-      },
-      {
-        "label": "B",
-        "text": "中华民族传统的师德规范要求"
-      },
-      {
-        "label": "C",
-        "text": "国外高校师德规范要求"
-      },
-      {
-        "label": "D",
-        "text": "校规校纪中的教师职业道德要求"
-      },
-      {
-        "label": "B",
-        "text": "D"
-      }
-    ],
-    "answer": "ABD",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0590",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 590,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "在干部队伍建设中，高校要求全体领导干部要有“四心”，是指（  ）。",
-    "options": [
-      {
-        "label": "A",
-        "text": "爱心"
-      },
-      {
-        "label": "B",
-        "text": "谋心"
-      },
-      {
-        "label": "C",
-        "text": "雄心"
-      },
-      {
-        "label": "D",
-        "text": "忠心"
-      },
-      {
-        "label": "E",
-        "text": "放心"
-      },
-      {
-        "label": "D",
-        "text": "E"
-      }
-    ],
-    "answer": "BCDE",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0591",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 591,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "高校师德建设的内在机制包括（  ）。",
-    "options": [
-      {
-        "label": "A",
-        "text": "建立正确的导向机制"
-      },
-      {
-        "label": "B",
-        "text": "建立人性化的激励机制"
-      },
-      {
-        "label": "C",
-        "text": "建立严格的监督机制"
-      },
-      {
-        "label": "D",
-        "text": "建立科学的评价机制"
-      },
-      {
-        "label": "E",
-        "text": "建立有力的奖惩机制"
-      },
-      {
-        "label": "F",
-        "text": "建立公平的用人机制"
-      },
-      {
-        "label": "D",
-        "text": "E"
-      }
-    ],
-    "answer": "ABCDE",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章 试题"
-  },
-  {
-    "id": "career_ethics_0592",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 592,
+    "index": 585,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "制度在师德建设中的作用有    。\nA. 确定作用B. 评价作用 C.强制作用 D.秩序保障作用 E.稳定作用\nA.C.D.E",
@@ -20814,10 +20555,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0593",
+    "id": "career_ethics_0586",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 593,
+    "index": 586,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "以上十条涵盖教师在哪些方面的表现。\nA.理想信念B.工作态度C.教书育人D.为人师表  E.学术道德\nABCDE",
@@ -20830,10 +20571,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0594",
+    "id": "career_ethics_0587",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 594,
+    "index": 587,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "通过对以上师德“一票否决”的十条内容分析，你认为以下哪些可列入高校教师职业道德规范的基本要求。\nA. 爱国守法，依法执教    B. 爱岗敬业，恪尽职守\nC. 关爱学生，教书育人    D. 为人师表，淡泊名利\nE.严谨笃学，终身学习                              ABCDE",
@@ -20846,10 +20587,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0595",
+    "id": "career_ethics_0588",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 595,
+    "index": 588,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "以上调查反映社会转型期高校教师的状况，体现了    。\nA. 教师心理压力增大      B. 师资管理者思想观念滞后\nC.教师社会地位不高       D. 部分教师对教师职业特性的认识尚有偏差\nA.D",
@@ -20862,10 +20603,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0596",
+    "id": "career_ethics_0589",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 596,
+    "index": 589,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "“高校教师在职业枯竭中,去人性化和认知枯竭状况处于中等水平,不是很严重；而情绪衰竭和低个人成就感比较严重”，试分析出现以上情况的原因。\nA.高等教育的大环境与过去有很大不同，使得高校教师经常感到在应对社会发展步伐和学生活跃思维上力不从心\nB.科研与教学任务繁重使得高校教师的压力越来越大\nC.高校对教师的评价机制不完善\nD.高校师资管理存在问题\nABCD",
@@ -20878,10 +20619,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0597",
+    "id": "career_ethics_0590",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 597,
+    "index": 590,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "“在为何选择当高校教师方面,选择“它的稳定性和自由性”的占55.4%”，此项调查显示，从这样的角度看，         。\nA.师德并不是选择教师职业的内在动力\nB.投身于教育事业的热情势必打了折扣\nC.影响了教师的师德\nD.教师的上进心不强\nABC",
@@ -20894,10 +20635,10 @@
     "source_paper": "《高校教师职业道德修养》第六章 试题"
   },
   {
-    "id": "career_ethics_0598",
+    "id": "career_ethics_0591",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 598,
+    "index": 591,
     "type": "single",
     "type_label": "单选题",
     "stem": "中国共产党第一次提出思想政治工作要“注重人文关怀和心理疏导”是在（  ）",
@@ -20927,10 +20668,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0599",
+    "id": "career_ethics_0592",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 599,
+    "index": 592,
     "type": "single",
     "type_label": "单选题",
     "stem": "我国在（  ）规定每年9月10日这教师节",
@@ -20960,10 +20701,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0600",
+    "id": "career_ethics_0593",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 600,
+    "index": 593,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师的灵魂是（  ）",
@@ -20993,10 +20734,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0601",
+    "id": "career_ethics_0594",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 601,
+    "index": 594,
     "type": "single",
     "type_label": "单选题",
     "stem": "“其身正，不令而行；其身不正，虽令不从”。这句话出自",
@@ -21026,10 +20767,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0602",
+    "id": "career_ethics_0595",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 602,
+    "index": 595,
     "type": "single",
     "type_label": "单选题",
     "stem": "把教师的职业概括为“传道、授业、解惑”的人是（  ）",
@@ -21059,10 +20800,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0603",
+    "id": "career_ethics_0596",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 603,
+    "index": 596,
     "type": "single",
     "type_label": "单选题",
     "stem": "“四有”新人的目标的首要目标是（  ）",
@@ -21092,10 +20833,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0604",
+    "id": "career_ethics_0597",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 604,
+    "index": 597,
     "type": "single",
     "type_label": "单选题",
     "stem": "加强教师职业道德建设最基础性的工作是（  ）",
@@ -21125,10 +20866,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0605",
+    "id": "career_ethics_0598",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 605,
+    "index": 598,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师工作的核心是（  ）",
@@ -21158,10 +20899,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0606",
+    "id": "career_ethics_0599",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 606,
+    "index": 599,
     "type": "single",
     "type_label": "单选题",
     "stem": "在教师职业道德建设的制度中，具有最高法律效力的是（  ）",
@@ -21191,10 +20932,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0607",
+    "id": "career_ethics_0600",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 607,
+    "index": 600,
     "type": "single",
     "type_label": "单选题",
     "stem": "《中华人民共和国教师法》通过的时间是（  ）",
@@ -21224,10 +20965,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0608",
+    "id": "career_ethics_0601",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 608,
+    "index": 601,
     "type": "single",
     "type_label": "单选题",
     "stem": "《中华人民共和国高等教育法》通过的时间是（  ）",
@@ -21257,10 +20998,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0609",
+    "id": "career_ethics_0602",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 609,
+    "index": 602,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德建设的关键途径是（  ）",
@@ -21290,10 +21031,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0610",
+    "id": "career_ethics_0603",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 610,
+    "index": 603,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德评议最重要的环节是（  ）",
@@ -21323,10 +21064,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0611",
+    "id": "career_ethics_0604",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 611,
+    "index": 604,
     "type": "single",
     "type_label": "单选题",
     "stem": "从自然人转化为社会人的根本途径是（  ）",
@@ -21356,10 +21097,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0612",
+    "id": "career_ethics_0605",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 612,
+    "index": 605,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德的核心是（  ）",
@@ -21389,10 +21130,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0613",
+    "id": "career_ethics_0606",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 613,
+    "index": 606,
     "type": "single",
     "type_label": "单选题",
     "stem": "提出“把师德规范的重要内容具体化规范化，使之成为全体教师普遍认同的行为准则”的文件是（  ）",
@@ -21422,10 +21163,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0614",
+    "id": "career_ethics_0607",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 614,
+    "index": 607,
     "type": "single",
     "type_label": "单选题",
     "stem": "20世纪60年代正式制定并通过《教育职业伦理准则》的国家是（  ）",
@@ -21455,10 +21196,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0615",
+    "id": "career_ethics_0608",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 615,
+    "index": 608,
     "type": "single",
     "type_label": "单选题",
     "stem": "师德属于（  ）的范畴",
@@ -21488,10 +21229,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0616",
+    "id": "career_ethics_0609",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 616,
+    "index": 609,
     "type": "single",
     "type_label": "单选题",
     "stem": "我国规定教师职业属性的法律是（  ）",
@@ -21521,10 +21262,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0617",
+    "id": "career_ethics_0610",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 617,
+    "index": 610,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校师德制度建设立足的第一个层面必须是（  ）",
@@ -21554,10 +21295,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0618",
+    "id": "career_ethics_0611",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 618,
+    "index": 611,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师职业道德建设的人文生态环境包括（  ）",
@@ -21587,10 +21328,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0619",
+    "id": "career_ethics_0612",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 619,
+    "index": 612,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "制度在师德建设中的作用包括（  ）",
@@ -21620,10 +21361,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0620",
+    "id": "career_ethics_0613",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 620,
+    "index": 613,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "提高师德教育的实效性，必须把握好师德教育的（  ）",
@@ -21653,10 +21394,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0621",
+    "id": "career_ethics_0614",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 621,
+    "index": 614,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "对教师职业道德的形成产生影响的客观环境指（  ）",
@@ -21686,10 +21427,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0622",
+    "id": "career_ethics_0615",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 622,
+    "index": 615,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师职业道德建设机制的基本要求是（  ）",
@@ -21719,10 +21460,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0623",
+    "id": "career_ethics_0616",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 623,
+    "index": 616,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教育在社会发展中的地位和功能体现在（  ）方面",
@@ -21752,10 +21493,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0624",
+    "id": "career_ethics_0617",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 624,
+    "index": 617,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "师德制度建设的内在机制包括（  ）",
@@ -21789,10 +21530,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0625",
+    "id": "career_ethics_0618",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 625,
+    "index": 618,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校人事制度改革的目标是建立（  ）的人事管理新体制",
@@ -21822,10 +21563,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0626",
+    "id": "career_ethics_0619",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 626,
+    "index": 619,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校的用人原则是（  ）",
@@ -21863,10 +21604,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0627",
+    "id": "career_ethics_0620",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 627,
+    "index": 620,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校新型的师生关系应当是（  ）",
@@ -21900,13 +21641,188 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
+    "id": "career_ethics_0621",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 621,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教师职业道德建设是高等教育创新发展的重要内容（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0622",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 622,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "人的道德品质是天赋的（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0623",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 623,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "老师是社会道德的载体（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0624",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 624,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "“人文关怀”就是对人的生命的关怀（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0625",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 625,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "人的思想道德根本上是人的社会实践的产物（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0626",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 626,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教师职业道德是社会职业道德的构件（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
+    "id": "career_ethics_0627",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 627,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "敬业乐业是教师职业道德的首要规范（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
     "id": "career_ethics_0628",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 628,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德建设是高等教育创新发展的重要内容（  ）",
+    "stem": "“人文关怀”是对人的物质生命的关怀和精神生命的关怀的统一（  ）",
     "options": [
       {
         "label": "A",
@@ -21931,32 +21847,7 @@
     "index": 629,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "人的道德品质是天赋的（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0630",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 630,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "老师是社会道德的载体（  ）",
+    "stem": "每个教师既是人文关怀的主体也是人文关怀的客体（  ）",
     "options": [
       {
         "label": "A",
@@ -21975,13 +21866,38 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
+    "id": "career_ethics_0630",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 630,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "“知识人”最大的特点就是追求物质上的满足（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "《高校教师职业道德修养》第六章试题"
+  },
+  {
     "id": "career_ethics_0631",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 631,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "“人文关怀”就是对人的生命的关怀（  ）",
+    "stem": "良好的师生关系是教师工作的核心（  ）",
     "options": [
       {
         "label": "A",
@@ -22006,7 +21922,7 @@
     "index": 632,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "人的思想道德根本上是人的社会实践的产物（  ）",
+    "stem": "教师职业本质上是一种服务性的工作（  ）",
     "options": [
       {
         "label": "A",
@@ -22031,7 +21947,7 @@
     "index": 633,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德是社会职业道德的构件（  ）",
+    "stem": "教师是学校的主体力量，也是学校的主导力量（  ）",
     "options": [
       {
         "label": "A",
@@ -22056,7 +21972,7 @@
     "index": 634,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "敬业乐业是教师职业道德的首要规范（  ）",
+    "stem": "加强教师职业道德建设最基础性的工作是制度（  ）",
     "options": [
       {
         "label": "A",
@@ -22067,7 +21983,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -22081,7 +21997,7 @@
     "index": 635,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "“人文关怀”是对人的物质生命的关怀和精神生命的关怀的统一（  ）",
+    "stem": "提高师德水平，基础要教师，制度是关键，领导是重点（  ）",
     "options": [
       {
         "label": "A",
@@ -22106,7 +22022,7 @@
     "index": 636,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "每个教师既是人文关怀的主体也是人文关怀的客体（  ）",
+    "stem": "师生人格平等是新型师生关系的根本要求（  ）",
     "options": [
       {
         "label": "A",
@@ -22131,181 +22047,6 @@
     "index": 637,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "“知识人”最大的特点就是追求物质上的满足（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0638",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 638,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "良好的师生关系是教师工作的核心（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0639",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 639,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师职业本质上是一种服务性的工作（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0640",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 640,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师是学校的主体力量，也是学校的主导力量（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0641",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 641,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "加强教师职业道德建设最基础性的工作是制度（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0642",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 642,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "提高师德水平，基础要教师，制度是关键，领导是重点（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0643",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 643,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "师生人格平等是新型师生关系的根本要求（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "《高校教师职业道德修养》第六章试题"
-  },
-  {
-    "id": "career_ethics_0644",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 644,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "“为人师表”是对教师职业道德最集中的概括（  ）",
     "options": [
       {
@@ -22325,10 +22066,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0645",
+    "id": "career_ethics_0638",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 645,
+    "index": 638,
     "type": "judge",
     "type_label": "判断题",
     "stem": "教师职业道德的形成和发展是教师个人努力的结果（  ）",
@@ -22350,10 +22091,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0646",
+    "id": "career_ethics_0639",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 646,
+    "index": 639,
     "type": "judge",
     "type_label": "判断题",
     "stem": "教师职业道德修养完全依靠教师个人内心信念的作用（  ） 201990年，我国规定每年9月10日为“教师节”（  ）",
@@ -22375,10 +22116,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0647",
+    "id": "career_ethics_0640",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 647,
+    "index": 640,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "（一）“以人为本”，首先要以真实的单个的人为本，否则就不是真正的以人为本；“人文关怀”，同样首先要关怀真实的具体的单个的人，否则就无所谓人文关怀。\n请根据这个原理对下列问题进行分析并作出选择：\n1矛盾的共性与个性的关系是（  AB ）\nA共性寓于个性之中  B共性反映个性   C共性就是个性   D共性与个性无关\n2人的需要有（ABCD   ）\nA生存的物质需要    B发展的物质需要    C生存的精神需要    D发展的精神需要\n3以人为本即以人的（AC  ）为本\nA生命    B利益    C需要    D职业\n4人的主动性和积极性来源于（AB   ）\nA社会给予的生存和发展的物质需要的满足    B社会给予的生存和发展的精神需要的满足    C社会给予的表扬和奖励    D社会给予的批评和惩罚",
@@ -22391,10 +22132,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0648",
+    "id": "career_ethics_0641",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 648,
+    "index": 641,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "（二）2009年9月7日，温家宝总理在北京市第三十五中调研时指出：“一个国家有没有前途，很大程度上取决于这个国家重视不重视教育；一个国家重视不重视教育，首先要看老师的社会地位。”\n请根据温总理的讲话精神对下列问题进行分析并作出选择：\n1国家与教育的关系是（  AB  ）\nA国家是教育赖以发展的前提B教育是国家强盛的条件C没有国家就没有教育D没有教育就没有国家\n2教育与社会的关系是（ABD  ）\nA教育越发展社会就越发达    B社会越进步教育就发达    C社会与教育两者互不相干    D教育与社会互为条件\n3教育与教师的关系是（  AC  ）\nA教育与教师之间是辩证统一的关系B教育是由教师构成的C教育事业与教师地位成正比例关系D教育是由教师支撑的\n4国家与教师的关系是（  AD  ）\nA国家昌盛，教师地位高B国家衰落，老师地位高C国家昌盛，教师地位低D国家衰落，老师地位低",
@@ -22407,10 +22148,10 @@
     "source_paper": "《高校教师职业道德修养》第六章试题"
   },
   {
-    "id": "career_ethics_0649",
+    "id": "career_ethics_0642",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 649,
+    "index": 642,
     "type": "single",
     "type_label": "单选题",
     "stem": "提高师德教育的实效性，应该把握的主要环节",
@@ -22440,10 +22181,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0650",
+    "id": "career_ethics_0643",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 650,
+    "index": 643,
     "type": "single",
     "type_label": "单选题",
     "stem": "人文关怀是一个平等互动的过程，每个人都可以成为关怀的",
@@ -22473,10 +22214,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0651",
+    "id": "career_ethics_0644",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 651,
+    "index": 644,
     "type": "single",
     "type_label": "单选题",
     "stem": "争取建立新型的师生关系是",
@@ -22506,10 +22247,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0652",
+    "id": "career_ethics_0645",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 652,
+    "index": 645,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师面对利害道德主体应该作到的事情就是",
@@ -22539,10 +22280,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0653",
+    "id": "career_ethics_0646",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 653,
+    "index": 646,
     "type": "single",
     "type_label": "单选题",
     "stem": "中国人有句俗语说，“师生如父子”，这句话的真正内涵是",
@@ -22572,10 +22313,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0654",
+    "id": "career_ethics_0647",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 654,
+    "index": 647,
     "type": "single",
     "type_label": "单选题",
     "stem": "认为人都有恻隐之心、羞恶之心、恭敬之心、是非之心，这是",
@@ -22605,10 +22346,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0655",
+    "id": "career_ethics_0648",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 655,
+    "index": 648,
     "type": "single",
     "type_label": "单选题",
     "stem": "良心可以以直觉、顿悟、预感等方式起作用，这是良心的",
@@ -22638,10 +22379,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0656",
+    "id": "career_ethics_0649",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 656,
+    "index": 649,
     "type": "single",
     "type_label": "单选题",
     "stem": "“教书”和“育人”的关系是",
@@ -22671,10 +22412,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0657",
+    "id": "career_ethics_0650",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 657,
+    "index": 650,
     "type": "single",
     "type_label": "单选题",
     "stem": "制度在师德建设中的作用",
@@ -22704,10 +22445,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0658",
+    "id": "career_ethics_0651",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 658,
+    "index": 651,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师作为权利和义务主体的资格，这是",
@@ -22737,10 +22478,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0659",
+    "id": "career_ethics_0652",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 659,
+    "index": 652,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师教育学生的感情基础",
@@ -22770,10 +22511,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0660",
+    "id": "career_ethics_0653",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 660,
+    "index": 653,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师犹如露珠，滋润着吐艳的花朵，犹如泥土，无私地奉献养分。这形象地说明了为人师表所具有",
@@ -22803,10 +22544,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0661",
+    "id": "career_ethics_0654",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 661,
+    "index": 654,
     "type": "single",
     "type_label": "单选题",
     "stem": "以下不属于教师个性品质健康性的提法是",
@@ -22836,10 +22577,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0662",
+    "id": "career_ethics_0655",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 662,
+    "index": 655,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师依靠发自内心的信念对自己教育行为的选择和调节。指的是",
@@ -22869,10 +22610,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0663",
+    "id": "career_ethics_0656",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 663,
+    "index": 656,
     "type": "single",
     "type_label": "单选题",
     "stem": "言行一致，表里如一说明了为人师表",
@@ -22902,10 +22643,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0664",
+    "id": "career_ethics_0657",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 664,
+    "index": 657,
     "type": "single",
     "type_label": "单选题",
     "stem": "体现了教师追求真理、探索真理、捍卫真理的科学精神的优秀品质是",
@@ -22935,10 +22676,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0665",
+    "id": "career_ethics_0658",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 665,
+    "index": 658,
     "type": "single",
     "type_label": "单选题",
     "stem": "调整教师与物欲诱惑之间关系的道德规范是",
@@ -22968,10 +22709,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0666",
+    "id": "career_ethics_0659",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 666,
+    "index": 659,
     "type": "single",
     "type_label": "单选题",
     "stem": "指教师要乐于从事教育事业，勤奋地进行工作。体现了教师职业道德具有原则",
@@ -23001,10 +22742,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0667",
+    "id": "career_ethics_0660",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 667,
+    "index": 660,
     "type": "single",
     "type_label": "单选题",
     "stem": "人们自觉或不自觉地在他们阶级地位所依据的实际关系中吸取自己的道德观念，这说明了道德具有",
@@ -23034,10 +22775,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0668",
+    "id": "career_ethics_0661",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 668,
+    "index": 661,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "道德义务与非道德义务相比，具有一些明显的特质，主要表现在三个方面，即",
@@ -23067,10 +22808,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0669",
+    "id": "career_ethics_0662",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 669,
+    "index": 662,
     "type": "multiple",
     "type_label": "不定项选择",
     "stem": "对学生爱之深、恨之切，说明教育爱缺乏",
@@ -23100,10 +22841,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0670",
+    "id": "career_ethics_0663",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 670,
+    "index": 663,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "下面有关教育的论述，正确的是",
@@ -23133,10 +22874,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0671",
+    "id": "career_ethics_0664",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 671,
+    "index": 664,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师仁慈的意义大体上可以概括为",
@@ -23166,10 +22907,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0672",
+    "id": "career_ethics_0665",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 672,
+    "index": 665,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "教师仁慈的特点包括",
@@ -23199,10 +22940,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0673",
+    "id": "career_ethics_0666",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 673,
+    "index": 666,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "下列哪些是1993年通过的《中华人民共和国教师法》规定的教师的义务",
@@ -23232,10 +22973,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0674",
+    "id": "career_ethics_0667",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 674,
+    "index": 667,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "决定义务的主观因素主要有两个方面，即",
@@ -23265,10 +23006,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0675",
+    "id": "career_ethics_0668",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 675,
+    "index": 668,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "从心理结构上说，良心有三种主要的构成成份，即",
@@ -23298,10 +23039,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0676",
+    "id": "career_ethics_0669",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 676,
+    "index": 669,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "良心的三大主要特质是",
@@ -23331,10 +23072,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0677",
+    "id": "career_ethics_0670",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 677,
+    "index": 670,
     "type": "multiple",
     "type_label": "不定项选择",
     "stem": "教师在批评做错事的学生时，训斥、谩骂、挖苦、歧视等行为属于教育中非人道性现象",
@@ -23364,13 +23105,188 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
+    "id": "career_ethics_0671",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 671,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "人的思想品德是在社会认识基础上，在主客体因素相互作用、相互协调和主体内在的思想矛盾转化的过程中产生、发展和变化的（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0672",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 672,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "在干部队伍建设中，高校要求有忠心、谋心、雄心和放心等“四心”领导干部（）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0673",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 673,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "所谓师表美就是教师的外在形象之美（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0674",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 674,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "依法治教的主体就是各级行政机关（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0675",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 675,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "由于职业的规定性，教师的道德人格与一般道德人格有显著的不同（）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0676",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 676,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教师可以在\"教书\"实践中贯彻落实教育法律法规和其它相关的方针和政策（）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
+    "id": "career_ethics_0677",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 677,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "伦理学与心理学对人格的解释是一样的（  ）",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养试卷"
+  },
+  {
     "id": "career_ethics_0678",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 678,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "人的思想品德是在社会认识基础上，在主客体因素相互作用、相互协调和主体内在的思想矛盾转化的过程中产生、发展和变化的（  ）",
+    "stem": "教师刻苦学习，钻研业务就是唯书、唯上，多读少思（  ）",
     "options": [
       {
         "label": "A",
@@ -23395,7 +23311,7 @@
     "index": 679,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "在干部队伍建设中，高校要求有忠心、谋心、雄心和放心等“四心”领导干部（）",
+    "stem": "教师对优生的偏爱是自然的，无可非议的（  ）",
     "options": [
       {
         "label": "A",
@@ -23406,7 +23322,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -23420,7 +23336,7 @@
     "index": 680,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "所谓师表美就是教师的外在形象之美（  ）",
+    "stem": "教育对社会发展的作用，是通过促进生产力发展来实现（  ）",
     "options": [
       {
         "label": "A",
@@ -23445,7 +23361,7 @@
     "index": 681,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "依法治教的主体就是各级行政机关（  ）",
+    "stem": "从理论上讲，教师是“太阳底下最光辉的职业”，但在新时期教师职业还远没有达到“受人羡慕和尊重”（）",
     "options": [
       {
         "label": "A",
@@ -23456,7 +23372,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "错",
+    "answer": "对",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -23470,7 +23386,7 @@
     "index": 682,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "由于职业的规定性，教师的道德人格与一般道德人格有显著的不同（）",
+    "stem": "加强师德建设，必须注重人文关怀，人文关怀就是人的全面发展（）",
     "options": [
       {
         "label": "A",
@@ -23495,181 +23411,6 @@
     "index": 683,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师可以在\"教书\"实践中贯彻落实教育法律法规和其它相关的方针和政策（）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0684",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 684,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "伦理学与心理学对人格的解释是一样的（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0685",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 685,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师刻苦学习，钻研业务就是唯书、唯上，多读少思（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0686",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 686,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师对优生的偏爱是自然的，无可非议的（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0687",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 687,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教育对社会发展的作用，是通过促进生产力发展来实现（  ）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0688",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 688,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "从理论上讲，教师是“太阳底下最光辉的职业”，但在新时期教师职业还远没有达到“受人羡慕和尊重”（）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0689",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 689,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "加强师德建设，必须注重人文关怀，人文关怀就是人的全面发展（）",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养试卷"
-  },
-  {
-    "id": "career_ethics_0690",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 690,
-    "type": "judge",
-    "type_label": "判断题",
     "stem": "每个人既可以是人文关怀的主体，也可以成为关怀的实体（  ）",
     "options": [
       {
@@ -23689,10 +23430,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0691",
+    "id": "career_ethics_0684",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 691,
+    "index": 684,
     "type": "judge",
     "type_label": "判断题",
     "stem": "高校教师应具备社会代言人、知识传播者和学生成才引路人的三大角色（）",
@@ -23714,10 +23455,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0692",
+    "id": "career_ethics_0685",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 692,
+    "index": 685,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "您的学生常常会因故而迟到，学生的叙述中也会包含许多信息，下面的案例中就因为自行车弄坏了，有四种不同的表述方式，请您运用倾听技术逐一分析，便具有针对性进行教育。\n（１）“自行车相撞了”。\n（２）“我撞了他的车”。\n（３）“他撞了我的车”。\n（４）“真晦气，自行车撞了”。",
@@ -23730,10 +23471,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0693",
+    "id": "career_ethics_0686",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 693,
+    "index": 686,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "“没有惩罚的教育是不完整的教育”。\n（１）该观点是否正确？\n（２）现在的教师们为何害怕批评学生？\n（３）面对学生犯错如何处理？\n（４）批评惩罚的核心使什么？",
@@ -23746,10 +23487,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0694",
+    "id": "career_ethics_0687",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 694,
+    "index": 687,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "（1）该同学对事物能客观描述，可以进行公正公开分析教育；（2）该同学本着态度负责，进行自我批评、自我归因，容易产生自卑心理，对此要注意方式方法，已鼓励为主；（3）该同学归因有问题，并且具有攻击性，对此要注意场合，易冷处理，批评的话要赞扬地说；（4）该同学属于宿命论者，认命倒霉，对此类同学，要多肯定多鼓励。",
@@ -23762,10 +23503,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0695",
+    "id": "career_ethics_0688",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 695,
+    "index": 688,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "（1）此句话是对的。对学生只有表扬没有批评不仅是错误的，而且是危险的。我们在提倡表扬、奖励、赏识的同时，不应该忽视“惩罚”在教育中的积极作用。（2）惩罚是个双刃剑，是一种危险的、高难度的教育技巧，弄不好会伤害人。（3）学生是在犯错误中长大的，面对学生犯错教师不必惊慌失措，而应该视其为成长的良机。（4）无批评教育等于让学生在危险面前信马由缰，惩罚的核心是让学生对自己的过失负责。",
@@ -23778,10 +23519,10 @@
     "source_paper": "高校教师职业道德修养试卷"
   },
   {
-    "id": "career_ethics_0696",
+    "id": "career_ethics_0689",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 696,
+    "index": 689,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是中国传统师德的核心内容，是区别于其他传统职业道德的本质特征。",
@@ -23811,10 +23552,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0697",
+    "id": "career_ethics_0690",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 697,
+    "index": 690,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）认为“教不倦，仁也”是教师最宝贵的品格和最崇高的精神境界。",
@@ -23844,10 +23585,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0698",
+    "id": "career_ethics_0691",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 698,
+    "index": 691,
     "type": "single",
     "type_label": "单选题",
     "stem": "21世纪的教育是素质教育，21世纪的人才应是（  ）。",
@@ -23877,10 +23618,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0699",
+    "id": "career_ethics_0692",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 699,
+    "index": 692,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）提出“没有无教育的教学”的观点说明了师德对学生的潜在影响。",
@@ -23910,10 +23651,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0700",
+    "id": "career_ethics_0693",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 700,
+    "index": 693,
     "type": "single",
     "type_label": "单选题",
     "stem": "随着高校教育水平的提高，（  ）成了促进教学水平提高的最有效途径。",
@@ -23943,10 +23684,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0701",
+    "id": "career_ethics_0694",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 701,
+    "index": 694,
     "type": "single",
     "type_label": "单选题",
     "stem": "从高等教育发展角度，高校教师的（  ）是我国高等教育健康发展的生命线。",
@@ -23976,10 +23717,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0702",
+    "id": "career_ethics_0695",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 702,
+    "index": 695,
     "type": "single",
     "type_label": "单选题",
     "stem": "在新的形势下，高校教师职业道德建设必须加强（  ）。",
@@ -24009,10 +23750,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0703",
+    "id": "career_ethics_0696",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 703,
+    "index": 696,
     "type": "single",
     "type_label": "单选题",
     "stem": "高等学校师德建设进行内容与方法的创新，建立一种（  ）的职业道德教育体系。",
@@ -24042,10 +23783,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0704",
+    "id": "career_ethics_0697",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 704,
+    "index": 697,
     "type": "single",
     "type_label": "单选题",
     "stem": "高等教育的健康发展，最核心的是高校教师（  ）。",
@@ -24075,10 +23816,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0705",
+    "id": "career_ethics_0698",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 705,
+    "index": 698,
     "type": "single",
     "type_label": "单选题",
     "stem": "学生的价值观是在老师的“（  ）”中逐步形成的。",
@@ -24108,10 +23849,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0706",
+    "id": "career_ethics_0699",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 706,
+    "index": 699,
     "type": "single",
     "type_label": "单选题",
     "stem": "古希腊哲学家（  ）是西方第一个对教师提出道德要求的人。",
@@ -24141,10 +23882,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0707",
+    "id": "career_ethics_0700",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 707,
+    "index": 700,
     "type": "single",
     "type_label": "单选题",
     "stem": "学生的“（  ）”心理决定了教师职业劳动的示范性特点。",
@@ -24174,10 +23915,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0708",
+    "id": "career_ethics_0701",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 708,
+    "index": 701,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是我国教师职业道德的基本原则。",
@@ -24207,10 +23948,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0709",
+    "id": "career_ethics_0702",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 709,
+    "index": 702,
     "type": "single",
     "type_label": "单选题",
     "stem": "（  ）是使通常被认为难以协调的高校教师关系得到解决的重要条件。",
@@ -24240,10 +23981,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0710",
+    "id": "career_ethics_0703",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 710,
+    "index": 703,
     "type": "single",
     "type_label": "单选题",
     "stem": "教师道德内化能够完成教师道德由他律到（  ）的升华。",
@@ -24273,10 +24014,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0711",
+    "id": "career_ethics_0704",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 711,
+    "index": 704,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师职业道德是高校教师在从事教学、科研和管理等教育活动中所形成的较为稳定的道德观念和（  ）。",
@@ -24306,10 +24047,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0712",
+    "id": "career_ethics_0705",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 712,
+    "index": 705,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校职业道德规定了教师处理个人利益与集体利益、（  ）的道德原则。",
@@ -24339,10 +24080,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0713",
+    "id": "career_ethics_0706",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 713,
+    "index": 706,
     "type": "single",
     "type_label": "单选题",
     "stem": "高校教师职业道德不仅在学校内部起着影响作用，而且通过（  ）各种途径和方式的传输，成为教师道德的辐射源。",
@@ -24372,10 +24113,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0714",
+    "id": "career_ethics_0707",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 714,
+    "index": 707,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校教师职业道德的基本功能有：（  ）ABC（  ）。",
@@ -24405,10 +24146,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0715",
+    "id": "career_ethics_0708",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 715,
+    "index": 708,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校教师职业道德的特点有（  ）ABC  。",
@@ -24438,10 +24179,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0716",
+    "id": "career_ethics_0709",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 716,
+    "index": 709,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "中国传统师德的显著特点是（  ）ABCD（  ）。",
@@ -24471,10 +24212,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0717",
+    "id": "career_ethics_0710",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 717,
+    "index": 710,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "用来规范高校教师与高校学生之间的关系的道德规范主要有（  ）AD（  ）。",
@@ -24504,10 +24245,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0718",
+    "id": "career_ethics_0711",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 718,
+    "index": 711,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "高校教师对学生进行教育活动所使用的工具和手段就是自身的（  ）ABC（  ）。",
@@ -24537,10 +24278,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0719",
+    "id": "career_ethics_0712",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 719,
+    "index": 712,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "在我国学术界，学术腐败现象主要表现为（  ）ABCD（  ）。",
@@ -24570,10 +24311,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0720",
+    "id": "career_ethics_0713",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 720,
+    "index": 713,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "中国传统师德的形成主要是以儒家思想为核心，儒家认为师者应发扬（  ）（  ）的精神。",
@@ -24603,10 +24344,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0721",
+    "id": "career_ethics_0714",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 721,
+    "index": 714,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "在高等教育规模化趋势下，要做到质量与效益的协调发展，最关键的是要建立一支具备（  ）  的教师队伍。",
@@ -24636,10 +24377,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0722",
+    "id": "career_ethics_0715",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 722,
+    "index": 715,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "“仪态端庄”是教师的行为规范中的（  ）CD  。",
@@ -24669,10 +24410,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0723",
+    "id": "career_ethics_0716",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 723,
+    "index": 716,
     "type": "multiple",
     "type_label": "多选题",
     "stem": "20世纪是资本主义与社会主义共存的时代。这一时期的师德论述有哪些（  ）ACD 。",
@@ -24702,10 +24443,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0724",
+    "id": "career_ethics_0717",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 724,
+    "index": 717,
     "type": "judge",
     "type_label": "判断题",
     "stem": "孔子没有提出“以身作则”的思想。",
@@ -24727,13 +24468,188 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
+    "id": "career_ethics_0718",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 718,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "无论是中国还是西方的教师道德传统都强调教师的自我修养，强调内部的道德养成。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0719",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 719,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "对于传统师德也应该取其精华，弃其糟粕。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0720",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 720,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "师德的师范作用，是由教师职业劳动的示范作用决定的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0721",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 721,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "市场经济对高校教师职业道德既有积极作用，又有消极作用。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0722",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 722,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教师职业道德只能调节教师和学生的关系。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0723",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 723,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "正确处理高校教师与同行之间关系的道德规范，其立足点首先在于对高校教师进行政治教育。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
+    "id": "career_ethics_0724",
+    "subject_id": "career_ethics",
+    "subject_name": "职业道德修养",
+    "index": 724,
+    "type": "judge",
+    "type_label": "判断题",
+    "stem": "教师职业道德建设在教师队伍建设中具有首要和基础作用。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确（√）"
+      },
+      {
+        "label": "B",
+        "text": "错误（×）"
+      }
+    ],
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "",
+    "chapter": "",
+    "source_paper": "高校教师职业道德修养第二章试题"
+  },
+  {
     "id": "career_ethics_0725",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 725,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "无论是中国还是西方的教师道德传统都强调教师的自我修养，强调内部的道德养成。",
+    "stem": "教师职业面向不特定的学生，所以教师职业道德也没有适用的针对性。",
     "options": [
       {
         "label": "A",
@@ -24758,7 +24674,7 @@
     "index": 726,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "对于传统师德也应该取其精华，弃其糟粕。",
+    "stem": "教师职业道德的要求仅仅限于教师行业，因此相对于其他行业来说内容比较单一。",
     "options": [
       {
         "label": "A",
@@ -24769,7 +24685,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -24783,7 +24699,7 @@
     "index": 727,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "师德的师范作用，是由教师职业劳动的示范作用决定的。",
+    "stem": "随着新经济时代的到来，教师职业道德对教师工作的促进作用已经逐渐被淡化了。",
     "options": [
       {
         "label": "A",
@@ -24794,7 +24710,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -24808,7 +24724,7 @@
     "index": 728,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "市场经济对高校教师职业道德既有积极作用，又有消极作用。",
+    "stem": "教师道德属于较高层次的社会主义职业道德，它对学生的作用甚至会影响一生，作用功效长。",
     "options": [
       {
         "label": "A",
@@ -24833,7 +24749,7 @@
     "index": 729,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德只能调节教师和学生的关系。",
+    "stem": "教师作为一种备受社会敬重的职业，其道德行为直接对全社会产生示范作用。",
     "options": [
       {
         "label": "A",
@@ -24844,7 +24760,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "错",
+    "answer": "对",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -24858,7 +24774,7 @@
     "index": 730,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "正确处理高校教师与同行之间关系的道德规范，其立足点首先在于对高校教师进行政治教育。",
+    "stem": "博学多才要求教师掌握一切先进的科学文化知识。",
     "options": [
       {
         "label": "A",
@@ -24883,7 +24799,7 @@
     "index": 731,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德建设在教师队伍建设中具有首要和基础作用。",
+    "stem": "教师是教学的主人，学校的主人。办学应以教师为中心。",
     "options": [
       {
         "label": "A",
@@ -24894,7 +24810,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "对",
+    "answer": "错",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -24908,7 +24824,7 @@
     "index": 732,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业面向不特定的学生，所以教师职业道德也没有适用的针对性。",
+    "stem": "教师职业道德对塑造良好的社会风气作用很大，而社会精神文化因素对教师职业道德的影响则非常微弱。",
     "options": [
       {
         "label": "A",
@@ -24933,7 +24849,7 @@
     "index": 733,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "教师职业道德的要求仅仅限于教师行业，因此相对于其他行业来说内容比较单一。",
+    "stem": "教师职业道德的功能可以直接或间接地以各种方式体现在社会生活的各个方面上，这就是它对社会文明的示范功能。",
     "options": [
       {
         "label": "A",
@@ -24944,7 +24860,7 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "错",
+    "answer": "对",
     "has_answer": true,
     "read_only": false,
     "explanation": "",
@@ -24958,7 +24874,7 @@
     "index": 734,
     "type": "judge",
     "type_label": "判断题",
-    "stem": "随着新经济时代的到来，教师职业道德对教师工作的促进作用已经逐渐被淡化了。",
+    "stem": "新时期继承中国传统教育思想已经没有必要了。",
     "options": [
       {
         "label": "A",
@@ -24981,181 +24897,6 @@
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
     "index": 735,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师道德属于较高层次的社会主义职业道德，它对学生的作用甚至会影响一生，作用功效长。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0736",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 736,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师作为一种备受社会敬重的职业，其道德行为直接对全社会产生示范作用。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0737",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 737,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "博学多才要求教师掌握一切先进的科学文化知识。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0738",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 738,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师是教学的主人，学校的主人。办学应以教师为中心。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0739",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 739,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师职业道德对塑造良好的社会风气作用很大，而社会精神文化因素对教师职业道德的影响则非常微弱。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0740",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 740,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "教师职业道德的功能可以直接或间接地以各种方式体现在社会生活的各个方面上，这就是它对社会文明的示范功能。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "对",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0741",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 741,
-    "type": "judge",
-    "type_label": "判断题",
-    "stem": "新时期继承中国传统教育思想已经没有必要了。",
-    "options": [
-      {
-        "label": "A",
-        "text": "正确（√）"
-      },
-      {
-        "label": "B",
-        "text": "错误（×）"
-      }
-    ],
-    "answer": "错",
-    "has_answer": true,
-    "read_only": false,
-    "explanation": "",
-    "chapter": "",
-    "source_paper": "高校教师职业道德修养第二章试题"
-  },
-  {
-    "id": "career_ethics_0742",
-    "subject_id": "career_ethics",
-    "subject_name": "职业道德修养",
-    "index": 742,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "2007年8月1日是八一南昌起义八十周年，在长长的起义英雄谱中，人们往往容易遗忘一位年逾五旬的起义参加者——他就是被毛泽东视为恩师的徐特立。徐特立是毛泽东在湖南师范上学时的老师，他的学而不厌、诲人不倦、艰苦朴素、谦虚勤奋的作风给全校师生留下深刻的印象。1927年大革命失败时，许多人离开了共产党，白色恐怖笼罩着整个长沙城。就在这个危急关头，徐特立毅然地加入了中国共产党。入党后，他即刻奔赴南昌。参加了震惊中外的“八一”南昌起义，任革命委员会委员，旋任贺龙领导的国民革命军第二十军第三师党代表。因此，毛泽东同志很尊敬徐老。1937年1月，当徐老六十岁生日时，毛泽东同志写信祝贺，信中说：“徐老先生，你是我二十年前的先生，你现在仍然是我的先生，你将来必定还是我的先生。”高度赞扬徐老的”革命第一、工作第一、他人第一”的崇高品质，称赞徐老“心里想的就是口里说的与手里做的”，“所有这些方面我都是佩服你的，愿意继续地学习你的，也愿意全党同志学习你。”1947年徐特立七十寿辰时，毛泽东又送去了“坚强的老战士”的亲笔题词。\n结合以上案例回答问题：\n（1）结合上述案例简述高校教师职业道德的内涵\n（2）结合上述案例说明高校职业道德具有哪些特点\n（3）简述高校教师职业道德的功能\n（4）结合实际谈一谈你将如何提高自己的职业道德修养？",
@@ -25168,10 +24909,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0743",
+    "id": "career_ethics_0736",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 743,
+    "index": 736,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "苏步青教授为中国数学教育和教育事业作出了卓越贡献，从教50多年来，桃李满天下，早在30年代，苏步青在日本获理学博士，与同学陈建功相约，自愿来到新建的浙江大学数学系任教。当时系里只有4个教师，10多个学生，图书资料奇缺，实验设备全无，经费无着落。他名为副教授，连续几个月没有拿到一分钱。但他毫不动摇，他与陈建功没人开四节课，外加辅导、改作业、编教材、搞科研。他利用暑假到日本去找资料，一个假期找回20万字。靠这种自觉地事业心和意志力，为社会培养人才。德国著名数学家布拉须凯称苏步青是“东方第一个几何学家”，欧美、日本的数学家称他和同事们为“浙大学派”。的确，自1931年到1952年间，苏步青培养了近100名学生，在国内10多所著名高校中任正副系主任的就有25位，有5人被选为中国科学院院士，连解放后培养的3名院士，共有8名院士学生。在复旦数学研究所，苏步青更有谷超豪、胡和生和李大潜高足，形成了三代四位院士共事的罕见可喜现象。解放后，他更是孜孜不倦，献身社会主义教育事业。\n结合以上案例回答问题：\n（1）简述高校教师职业道德的基本构成\n（2）结合上述案例就教师应具有的道德修养来看，你从苏步青的事迹中得到了什么启示\n（3）论述高校教师职业道德建设与高等教育发展的相互关系\n（4）结合实际谈一谈提高教师职业道德素质的意义",
@@ -25184,10 +24925,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0744",
+    "id": "career_ethics_0737",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 744,
+    "index": 737,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "(1)高校教师职业道德是高校教师在从事教学、科研和管理等教育活动中所形成的较为稳定的道德观念和行为规范，它是调节教师与他人、集体和社会相互关系的行为准则，也是社会对教师行为善恶优劣的评价标准。\n(2)a、标准要求高\nb、示范领域广\nc、作用功效长\n(3) a、改良社会道德风气的辐射作用\nb、对提高大学生道德素质的示范作用\nc、对完善自身道德人格的提升作用\nd、对推进教师工作的促进作用\n(4)结合实际所谈的内容只要符合高校教师职业道德的内涵、功能、构成即可。",
@@ -25200,10 +24941,10 @@
     "source_paper": "高校教师职业道德修养第二章试题"
   },
   {
-    "id": "career_ethics_0745",
+    "id": "career_ethics_0738",
     "subject_id": "career_ethics",
     "subject_name": "职业道德修养",
-    "index": 745,
+    "index": 738,
     "type": "case",
     "type_label": "案例/材料分析题",
     "stem": "（1）教师与学生关系中的道德规范\n教师与同行关系中的道德规范\n教师在教学活动中的道德规范\n教师在科学研究中的道德规范\n（2）教师的劳动同社会的进步、经济发展、国家兴盛紧密相连。人民教师的职业道德体现着广大人民群众的根本利益，反映着整个社会教师的利益，它对促进教师完成教书育人工作，陶冶学生的情操，推动社会精神文明有着重要作用。\n（3）高等教育发展的综合化趋势与教师职业道德建设的应变\n高等教育发展的国际化趋势与教师职业道德建设的开放\n高校教育发展的规模化趋势与教师职业道德建设的强化\n(4)结合实际只要符合高校教师职业道德的内涵、功能、构成即可。",
@@ -31007,7 +30748,7 @@
     "index": 198,
     "type": "case",
     "type_label": "案例/材料分析题",
-    "stem": "美国心理学家罗森塔尔等人于1968年做过一个著名实验。他们到一所小学，在一至六年级各选三个班的儿童进行煞有介事的“预测未来发展的测验”，然后实验者将认为有“优异发展可能”的学生名单通知教师。其实，这个名单并不是根据测验结果确定的，而是随机抽取的。8个月后，再次测验的结果发现，名单上的学生的成绩普遍提高，教师也给了他们良好的品行评语。这个实验取得了奇迹般的效果，称为“罗森塔尔效应”，习惯上也称为“皮格马利翁效应”（皮格马利翁是古希腊神话中塞浦路斯国王，他对一尊少女塑像产生爱慕之情，他的热望最终使这尊雕像变为一个真人，两人相爱结合）。这个实验对高校处理师生关系也同样具有启发意义。",
+    "stem": "美国心理学家罗森塔尔等人于1968年做过一个著名实验。他们到一所小学，在一至六年级各选三个班的儿童进行煞有介事的“预测未来发展的测验”，然后实验者将认为有“优异发展可能”的学生名单通知教师。其实，这个名单并不是根据测验结果确定的，而是随机抽取的。8个月后，再次测验的结果发现，名单上的学生的成绩普遍提高，教师也给了他们良好的品行评语。这个实验取得了奇迹般的效果，称为“罗森塔尔效应”，习惯上也称为“皮格马利翁效应”（皮格马利翁是古希腊神话中塞浦路斯国王，他对一尊少女塑像产生爱慕之情，他的热望最终使这尊雕像变为一个真人，两人相爱结合）。这个实验对高校处理师生关系也同样具有启发意义。\n不定项选择\n（1）教师对学生积极情感，具有  A    教师自身行为的功能。\nA 调节   B规范   C引导   D约束\n（2）学生对教师的  B   在教育上也具有重要的意义。\nA 信任   B积极情感   C尊重   D暗示\n（3）这说明通过教师对  B   的潜移默化的影响，可以使学生取得教师所期望的进步。\nA 教学过程   B 学生心理   C自身行为   D教学行为\n（4）良好师生关系的建立，教师对学生的  AD   起着重要的作用\nA 态度    B理解    C关心   D行为",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -31021,9 +30762,9 @@
     "subject_id": "higher_education",
     "subject_name": "高等教育学",
     "index": 199,
-    "type": "multiple",
-    "type_label": "多选题",
-    "stem": "一位教师在解释选择某种教学方法的依据时，认为既然“教学有法，但无定法”，所以应该可以自由选择教学方法。根据你对教学方法如何选择回答下列问题。",
+    "type": "case",
+    "type_label": "案例/材料分析题",
+    "stem": "一位教师在解释选择某种教学方法的依据时，认为既然“教学有法，但无定法”，所以应该可以自由选择教学方法。根据你对教学方法如何选择回答下列问题。\n不定项选择\n（1）教学方法的选择受教学对象的   CD     的制约。\nA学习态度   B认知状态    C年龄特征   D原有知识水平\n（2）教学方法的选择要取决于教学目标的  AD      。\nA需要   B规定   C设计    D要求\n（3）内容决定形式。高等学校课程多、门类复杂、教材多样，对于   AB    ，要采用不同的教学方法。\nA不同的学科   B不同的课程   C教学环境   D教学媒体\n（4）教学方法是由教师来选择的。教师自身的素质，特别是教师的  ABC     等，对教学方法的选择也具有重要的影响。\nA业务素质水平   B性格特征   C职业道德水平   D教学行为",
     "options": [],
     "answer": "",
     "has_answer": false,
@@ -43800,7 +43541,7 @@
         "text": "省级人民政府"
       },
       {
-        "label": "D",
+        "label": "C",
         "text": "地方人民政府"
       },
       {

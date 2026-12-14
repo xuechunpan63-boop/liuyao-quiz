@@ -1,11 +1,11 @@
 {
   "title": "高校教师资格证 · 5科本地题库",
-  "scanned_at": "2026-12-14T20:43:26",
+  "scanned_at": "2026-12-14T20:54:04",
   "source_directory": "E:\\Downloads\\redtealog\\picture\\题库",
-  "total_raw_questions": 2098,
-  "total_questions": 1802,
-  "total_answered": 1541,
-  "total_unanswered": 261,
+  "total_raw_questions": 2097,
+  "total_questions": 1795,
+  "total_answered": 1555,
+  "total_unanswered": 240,
   "subjects": [
     {
       "id": "edu_psychology",
@@ -30,15 +30,15 @@
       "short_name": "职业道德",
       "icon": "🤝",
       "source_file": "职业道德修养总题库.docx",
-      "raw_parsed_count": 797,
-      "deduplicated_count": 745,
-      "answered_count": 632,
-      "unanswered_count": 113,
-      "objective_answered_count": 630,
+      "raw_parsed_count": 796,
+      "deduplicated_count": 738,
+      "answered_count": 646,
+      "unanswered_count": 92,
+      "objective_answered_count": 644,
       "by_type": {
-        "单选题": 279,
-        "多选题": 143,
-        "判断题": 241,
+        "单选题": 278,
+        "多选题": 138,
+        "判断题": 240,
         "案例/材料分析题": 79,
         "不定项选择": 3
       },
@@ -57,9 +57,9 @@
       "objective_answered_count": 495,
       "by_type": {
         "单选题": 215,
-        "多选题": 130,
+        "多选题": 129,
         "判断题": 234,
-        "案例/材料分析题": 49
+        "案例/材料分析题": 50
       },
       "data_file": "subjects/higher_education.json"
     },
