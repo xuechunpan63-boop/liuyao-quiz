@@ -210,7 +210,7 @@ window.LocalScanner = (function () {
   function extractInlineAns(text, q) {
     let s = text;
     if (q.type === 'single' || q.type === 'multiple') {
-      const trail = s.match(/(?:[。.?？)）\]】]|_{2,}|\s{2,})\s*([A-Fa-f]{1,6})\s*$/);
+      const trail = s.match(/(?:[。.?？:：)）\]】]|_{2,}|\s{2,})\s*([A-Fa-fＡ-Ｆ](?:[\s、,，.．]*[A-Fa-fＡ-Ｆ]){0,5})\s*$/);
       if (trail) {
         const cand = normalizeLetters(trail[1]);
         if (cand) {

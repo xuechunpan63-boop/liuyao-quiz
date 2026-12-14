@@ -6,6 +6,7 @@
 window.QuizDB = (function () {
   const DB_NAME = 'LiuYaoQuizOfflineDB';
   const DB_VERSION = 1;
+  const DATA_REVISION = 'qb_v2_20261214';
   const PREF_PREFIX = 'liuyao_quiz_pref_';
   const LS_PROG_KEY = 'liuyao_quiz_progress_v1';
   const LS_EXAMS_KEY = 'liuyao_quiz_exams_v1';
@@ -176,7 +177,10 @@ window.QuizDB = (function () {
           memExams = dbExams;
         }
 
-        if (dbQs && dbQs.length >= memQuestions.length) {
+        const savedRev = localStorage.getItem(PREF_PREFIX + 'data_rev');
+        const isCurrentRev = savedRev === DATA_REVISION;
+
+        if (isCurrentRev && dbQs && dbQs.length >= memQuestions.length) {
           if (dbQs.length > memQuestions.length) changed = true;
           memQuestions = dbQs;
           if (dbSubjs && dbSubjs.length) {
@@ -187,9 +191,12 @@ window.QuizDB = (function () {
           const txWrite = db.transaction(['subjects', 'questions'], 'readwrite');
           const sStore = txWrite.objectStore('subjects');
           const qStore = txWrite.objectStore('questions');
+          sStore.clear();
+          qStore.clear();
           memSubjects.forEach((s) => sStore.put(s));
           memQuestions.forEach((q) => qStore.put(q));
           await txPromise(txWrite);
+          try { localStorage.setItem(PREF_PREFIX + 'data_rev', DATA_REVISION); } catch (_) {}
         }
         if (changed && window.App && window.App.showHome) {
           window.dispatchEvent(new CustomEvent('quizdb-hydrated'));
