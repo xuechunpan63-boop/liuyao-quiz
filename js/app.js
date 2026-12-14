@@ -31,8 +31,10 @@ window.App = (function () {
   let pickerChunk = 0;
   let searchDebounce = null;
   let toastTimer = null;
+  let splashTimer = null;
 
   async function init() {
+    scheduleSplashAutoDismiss();
     registerServiceWorker();
     checkIosInstallBanner();
     setupTouchSwipe();
@@ -80,6 +82,26 @@ window.App = (function () {
   function dismissInstallBanner() {
     localStorage.setItem('liuyao_hide_install_tip', '1');
     document.getElementById('iosInstallBanner').classList.add('hidden');
+  }
+
+  function scheduleSplashAutoDismiss() {
+    const el = document.getElementById('splashOverlay');
+    if (!el) return;
+    // Allow tap anywhere after heart pops (1.2s) to enter immediately
+    setTimeout(() => {
+      if (el && !el.classList.contains('hidden')) {
+        el.addEventListener('click', dismissSplash, { once: true });
+      }
+    }, 1250);
+    splashTimer = setTimeout(dismissSplash, 2560);
+  }
+
+  function dismissSplash() {
+    clearTimeout(splashTimer);
+    const el = document.getElementById('splashOverlay');
+    if (!el || el.classList.contains('fade-out')) return;
+    el.classList.add('fade-out');
+    setTimeout(() => el.classList.add('hidden'), 380);
   }
 
   function showToast(msg) {
@@ -1224,6 +1246,7 @@ window.App = (function () {
     exportBackup,
     restoreBackupFromFile,
     confirmResetProgress,
-    dismissInstallBanner
+    dismissInstallBanner,
+    dismissSplash
   };
 })();

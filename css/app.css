@@ -961,3 +961,187 @@ mark.hl {
   white-space: nowrap;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
 }
+
+/* Splash Blessing Screen ("逢考必过，加油" + Elastic Heart) */
+.splash-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 260;
+  background: linear-gradient(180deg, #f5f9ff 0%, #ffffff 50%, #fff5f7 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.36s ease, visibility 0.36s ease;
+}
+
+.splash-overlay.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.splash-skip-btn {
+  position: absolute;
+  top: calc(16px + env(safe-area-inset-top, 0px));
+  right: 16px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 700;
+  opacity: 0.78;
+}
+
+.splash-center-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.splash-chars-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-char {
+  display: inline-block;
+  font-size: 31px;
+  font-weight: 900;
+  color: #184b85;
+  margin: 0 2px;
+  opacity: 0;
+  transform: translateY(26px) scale(0.35);
+  animation: splashCharPop 0.38s cubic-bezier(0.34, 1.82, 0.64, 1) forwards;
+  animation-delay: calc(90ms + var(--i) * 105ms);
+}
+
+.sp-char.comma {
+  font-size: 26px;
+  margin: 0;
+}
+
+.sp-char.cheer {
+  color: #e11d48;
+}
+
+@keyframes splashCharPop {
+  0% {
+    opacity: 0;
+    transform: translateY(26px) scale(0.35) rotate(-8deg);
+  }
+  65% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+.splash-underline {
+  width: 168px;
+  height: 3.5px;
+  border-radius: 99px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #93c5fd 0%, #2260a8 50%, #ff4d6d 100%);
+  opacity: 0;
+  transform: scaleX(0);
+  animation: splashLineExpand 0.32s ease-out 0.94s forwards;
+}
+
+@keyframes splashLineExpand {
+  to {
+    opacity: 0.85;
+    transform: scaleX(1);
+  }
+}
+
+.splash-heart-stage {
+  position: relative;
+  width: 120px;
+  height: 96px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-heart-svg {
+  opacity: 0;
+  transform: scale(0);
+  animation:
+    splashHeartElastic 0.82s ease-out 1.14s forwards,
+    splashHeartBeat 0.32s ease-in-out 2.02s 1;
+}
+
+@keyframes splashHeartElastic {
+  0%   { opacity: 0; transform: scale(0) rotate(-12deg); }
+  14%  { opacity: 1; }
+  26%  { opacity: 1; transform: scale(1.36) rotate(9deg); }
+  46%  { opacity: 1; transform: scale(0.84) rotate(-5deg); }
+  64%  { opacity: 1; transform: scale(1.14) rotate(2.5deg); }
+  80%  { opacity: 1; transform: scale(0.95) rotate(-1deg); }
+  91%  { opacity: 1; transform: scale(1.04) rotate(0.5deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes splashHeartBeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.11); }
+}
+
+.splash-halo {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 59, 107, 0.16);
+  border: 2px solid rgba(255, 77, 109, 0.5);
+  opacity: 0;
+  animation: splashHaloPulse 0.68s ease-out 1.14s forwards;
+}
+
+@keyframes splashHaloPulse {
+  0%   { opacity: 0.85; transform: scale(0.4); }
+  100% { opacity: 0; transform: scale(1.85); }
+}
+
+.sp-dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  opacity: 0;
+}
+.sp-dot.d1 { background: #ff4d6d; --tx: 42px;  --ty: 19px;  animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+.sp-dot.d2 { background: #ffb703; --tx: 12px;  --ty: 44px;  animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+.sp-dot.d3 { background: #fb7185; --tx: -38px; --ty: 26px;  animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+.sp-dot.d4 { background: #38bdf8; --tx: -42px; --ty: -19px; animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+.sp-dot.d5 { background: #f43f5e; --tx: -4px;  --ty: -45px; animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+.sp-dot.d6 { background: #fbbf24; --tx: 38px;  --ty: -26px; animation: splashDotBurst 0.68s ease-out 1.15s forwards; }
+
+@keyframes splashDotBurst {
+  0%   { opacity: 0; transform: translate(0, 0) scale(0.2); }
+  35%  { opacity: 1; transform: translate(calc(var(--tx) * 0.65), calc(var(--ty) * 0.65)) scale(1.15); }
+  100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.3); }
+}
+
+.splash-footer {
+  position: absolute;
+  bottom: calc(26px + env(safe-area-inset-bottom, 0px));
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-muted);
+  opacity: 0;
+  animation: splashFooterFade 0.5s ease 0.12s forwards;
+}
+
+@keyframes splashFooterFade {
+  to { opacity: 0.75; }
+}
