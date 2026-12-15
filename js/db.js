@@ -209,6 +209,20 @@ window.QuizDB = (function () {
     })();
   }
 
+  function normalizeTypeFilter(questionType) {
+    if (questionType === 'judge' || questionType === 'multiple' || questionType === 'single') {
+      return questionType;
+    }
+    return 'all';
+  }
+
+  function getTypeDisplayName(questionType) {
+    if (questionType === 'judge') return '判断题';
+    if (questionType === 'multiple') return '多选题';
+    if (questionType === 'single') return '单选题';
+    return '所有题型';
+  }
+
   async function getAllSubjectsAndStats() {
     await ensureSeeded();
     const statMap = new Map();
@@ -221,7 +235,11 @@ window.QuizDB = (function () {
         practicedCount: 0,
         correctCount: 0,
         wrongBookCount: 0,
-        favoriteCount: 0
+        favoriteCount: 0,
+        judgeCount: 0,
+        multipleCount: 0,
+        singleCount: 0,
+        caseCount: 0
       });
     });
 
@@ -231,6 +249,11 @@ window.QuizDB = (function () {
       st.totalCount++;
       if (q.has_answer) st.answeredCount++;
       else st.unansweredCount++;
+
+      if (q.type === 'judge') st.judgeCount++;
+      else if (q.type === 'multiple') st.multipleCount++;
+      else if (q.type === 'single') st.singleCount++;
+      else st.caseCount++;
 
       const p = memProgress.get(q.id);
       if (p) {
@@ -242,6 +265,46 @@ window.QuizDB = (function () {
     });
 
     return Array.from(statMap.values());
+  }
+
+  async function getFilteredScopeStats(subjectId = 'all', questionType = 'all') {
+    await ensureSeeded();
+    const normType = normalizeTypeFilter(questionType);
+    const out = {
+      totalCount: 0,
+      answeredCount: 0,
+      unansweredCount: 0,
+      practicedCount: 0,
+      correctCount: 0,
+      wrongBookCount: 0,
+      favoriteCount: 0,
+      judgeCount: 0,
+      multipleCount: 0,
+      singleCount: 0,
+      caseCount: 0
+    };
+
+    memQuestions.forEach((q) => {
+      if (subjectId && subjectId !== 'all' && q.subject_id !== subjectId) return;
+      if (q.type === 'judge') out.judgeCount++;
+      else if (q.type === 'multiple') out.multipleCount++;
+      else if (q.type === 'single') out.singleCount++;
+      else out.caseCount++;
+
+      if (normType !== 'all' && q.type !== normType) return;
+      out.totalCount++;
+      if (q.has_answer) out.answeredCount++;
+      else out.unansweredCount++;
+
+      const p = memProgress.get(q.id);
+      if (p) {
+        if (p.attempt_count > 0) out.practicedCount++;
+        if (p.is_correct === 1) out.correctCount++;
+        if (p.in_wrong_book) out.wrongBookCount++;
+        if (p.is_favorite) out.favoriteCount++;
+      }
+    });
+    return out;
   }
 
   function mergeQuestionWithProgress(q) {
@@ -259,10 +322,11 @@ window.QuizDB = (function () {
     };
   }
 
-  async function queryQuestions({ subjectId = 'all', mode = 'seq', keyword = '', limit = 0 } = {}) {
+  async function queryQuestions({ subjectId = 'all', questionType = 'all', mode = 'seq', keyword = '', limit = 0 } = {}) {
     await ensureSeeded();
+    const normType = normalizeTypeFilter(questionType);
     let list = memQuestions
-      .filter((q) => !subjectId || subjectId === 'all' || q.subject_id === subjectId)
+      .filter((q) => (!subjectId || subjectId === 'all' || q.subject_id === subjectId) && (normType === 'all' || q.type === normType))
       .map(mergeQuestionWithProgress);
 
     if (mode === 'wrong') {
@@ -377,10 +441,19 @@ window.QuizDB = (function () {
     await saveProgressRecord(q);
   }
 
-  async function resetPracticeProgress(subjectId = 'all') {
+  async function resetPracticeProgress(subjectId = 'all', questionType = 'all') {
+    const normType = normalizeTypeFilter(questionType);
     let allowedIds = null;
-    if (subjectId && subjectId !== 'all') {
-      allowedIds = new Set(memQuestions.filter((q) => q.subject_id === subjectId).map((q) => q.id));
+    if ((subjectId && subjectId !== 'all') || normType !== 'all') {
+      allowedIds = new Set(
+        memQuestions
+          .filter(
+            (q) =>
+              (!subjectId || subjectId === 'all' || q.subject_id === subjectId) &&
+              (normType === 'all' || q.type === normType)
+          )
+          .map((q) => q.id)
+      );
     }
     memProgress.forEach((p, qid) => {
       if (!allowedIds || allowedIds.has(qid)) {
@@ -567,27 +640,60 @@ window.QuizDB = (function () {
     return data.progress.length;
   }
 
-  function saveResumeCheckpoint(subjectId, subjectTitle, index, total) {
-    const obj = { subjectId, subjectTitle, index, total };
+  function saveResumeCheckpoint(subjectId, questionTypeOrTitle, titleOrIndex, indexOrTotal, maybeTotal) {
+    let normSubj = subjectId || 'all';
+    let normType = 'all';
+    let subjectTitle = '全部';
+    let index = 0;
+    let total = 0;
+
+    if (typeof maybeTotal === 'number') {
+      normType = normalizeTypeFilter(questionTypeOrTitle);
+      subjectTitle = titleOrIndex;
+      index = indexOrTotal;
+      total = maybeTotal;
+    } else {
+      subjectTitle = questionTypeOrTitle;
+      index = titleOrIndex;
+      total = indexOrTotal;
+    }
+
+    const obj = { subjectId: normSubj, questionType: normType, subjectTitle, index, total };
     try {
       localStorage.setItem(PREF_PREFIX + 'resume', JSON.stringify(obj));
-      localStorage.setItem(PREF_PREFIX + 'idx_' + subjectId, String(index));
+      localStorage.setItem(`${PREF_PREFIX}idx_${normSubj}_${normType}`, String(index));
+      if (normType === 'all') {
+        localStorage.setItem(PREF_PREFIX + 'idx_' + normSubj, String(index));
+      }
     } catch (_) {}
   }
 
   function getResumeCheckpoint() {
     try {
       const s = localStorage.getItem(PREF_PREFIX + 'resume');
-      return s ? JSON.parse(s) : null;
+      if (!s) return null;
+      const parsed = JSON.parse(s);
+      if (parsed && !parsed.questionType) parsed.questionType = 'all';
+      return parsed;
     } catch (_) {
       return null;
     }
   }
 
-  function getSavedSubjectIndex(subjectId) {
+  function getSavedSubjectIndex(subjectId, questionType = 'all') {
+    const normSubj = subjectId || 'all';
+    const normType = normalizeTypeFilter(questionType);
     try {
-      const v = parseInt(localStorage.getItem(PREF_PREFIX + 'idx_' + subjectId) || '0', 10);
-      return Number.isFinite(v) && v >= 0 ? v : 0;
+      const scopedRaw = localStorage.getItem(`${PREF_PREFIX}idx_${normSubj}_${normType}`);
+      if (scopedRaw !== null) {
+        const v = parseInt(scopedRaw, 10);
+        return Number.isFinite(v) && v >= 0 ? v : 0;
+      }
+      if (normType === 'all') {
+        const v = parseInt(localStorage.getItem(PREF_PREFIX + 'idx_' + normSubj) || '0', 10);
+        return Number.isFinite(v) && v >= 0 ? v : 0;
+      }
+      return 0;
     } catch (_) {
       return 0;
     }
@@ -611,7 +717,10 @@ window.QuizDB = (function () {
 
   return {
     ensureSeeded,
+    normalizeTypeFilter,
+    getTypeDisplayName,
     getAllSubjectsAndStats,
+    getFilteredScopeStats,
     queryQuestions,
     matchesAnswer,
     recordAnswer,

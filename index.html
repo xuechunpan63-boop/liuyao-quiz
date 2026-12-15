@@ -114,13 +114,15 @@
         </div>
       </div>
 
-      <!-- Choose Subject Pills -->
+      <!-- Choose Subject & Question Type Pills -->
       <section class="card">
         <div class="card-header">
-          <span class="card-title">选择科目</span>
+          <span class="card-title">选择科目与题型</span>
           <button class="link-btn" onclick="App.openManage('search')">🔍 全文秒搜</button>
         </div>
         <div class="pills-scroll" id="subjectPillsRow"></div>
+        <div class="type-divider"></div>
+        <div class="pills-scroll type-pills-row" id="typePillsRow"></div>
         <div class="stat-note" id="subjectSummaryLine">正在加载本地离线题库...</div>
       </section>
 
@@ -152,6 +154,7 @@
 
     <!-- VIEW 2: QUIZ & RECITE ENGINE -->
     <main class="scroll-body hidden" id="viewQuiz">
+      <div class="quiz-type-bar" id="quizTypeTabsBar"></div>
       <section class="card" style="margin-top:0;">
         <div class="q-meta-row">
           <div style="display:flex;align-items:center;gap:6px;min-width:0;">
@@ -170,7 +173,7 @@
         <div class="read-box hidden" id="quizReadOnlyBox">
           <div style="font-size:12px;font-weight:800;color:#7e22ce;">📖 仅作阅读 · 自评掌握模式（不计入客观题错误率）</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;">
-            <button class="b-pill" style="background:#f0fdf4;color:#16a34a;border:1px solid #86efac;height:36px;" onclick="App.markReadDone(false)">✓ 已阅读掌握</button>
+            <button class="b-pill" style="background:#f0fdf4;color:#16a34a;border:1px solid #86efac;height:36px;" id="btnQuizReadMastered" onclick="App.markReadDone(false)">✓ 已阅读掌握</button>
             <button class="b-pill fav-active" style="height:36px;" onclick="App.markReadDone(true)">⭐ 加入重点收藏</button>
           </div>
         </div>
@@ -189,7 +192,10 @@
             <input type="checkbox" id="chkAutoNextInline" onchange="App.toggleAutoNext(this.checked)" />
             答对自动下一题
           </label>
-          <button class="nav-pill-btn" style="height:30px;" onclick="App.openNoteModal()">✎ 个人笔记</button>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <button class="nav-pill-btn hidden" id="btnRedoQuizQuestion" style="height:30px;color:#475569;" onclick="App.redoCurrentQuestion()">🔄 重做本题</button>
+            <button class="nav-pill-btn" style="height:30px;" onclick="App.openNoteModal()">✎ 个人笔记</button>
+          </div>
         </div>
       </section>
     </main>

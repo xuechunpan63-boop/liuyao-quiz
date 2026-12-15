@@ -2,17 +2,24 @@
  * 刘瑶的App · 高校教师资格证 5 科本地离线 PWA 核心交互控制器
  */
 window.App = (function () {
+  const TYPE_KEYS = ['all', 'judge', 'multiple', 'single'];
+
   let subjects = [];
   let selectedSubjectId = 'all';
+  let selectedQuestionType = 'all'; // 'all' | 'judge' | 'multiple' | 'single'
+  let currentScopeStats = null;
 
   // Quiz state
   let currentView = 'home'; // home | quiz | exam | manage
   let quizMode = 'seq';
+  let quizQuestionType = 'all';
+  let quizTypeCounts = { all: 0, judge: 0, multiple: 0, single: 0 };
   let isReciteMode = false;
   let quizList = [];
   let quizIdx = 0;
   let multiDraft = new Set();
-  let sessionAttempts = new Map(); // qid -> { choice, ok, autoRemoved }
+  let sessionAttempts = new Map(); // qid -> { choice, ok, autoRemoved, fromHistory }
+  let reattemptSet = new Set();    // qids explicitly unlocked via "重做本题"
   let autoNextTimer = null;
 
   // Exam state
@@ -144,6 +151,10 @@ window.App = (function () {
         acc.correctCount += s.correctCount;
         acc.wrongBookCount += s.wrongBookCount;
         acc.favoriteCount += s.favoriteCount;
+        acc.judgeCount += s.judgeCount || 0;
+        acc.multipleCount += s.multipleCount || 0;
+        acc.singleCount += s.singleCount || 0;
+        acc.caseCount += s.caseCount || 0;
         return acc;
       },
       {
@@ -156,9 +167,25 @@ window.App = (function () {
         practicedCount: 0,
         correctCount: 0,
         wrongBookCount: 0,
-        favoriteCount: 0
+        favoriteCount: 0,
+        judgeCount: 0,
+        multipleCount: 0,
+        singleCount: 0,
+        caseCount: 0
       }
     );
+  }
+
+  function getCountForSubjectType(subjObj, typeKey) {
+    if (typeKey === 'judge') return subjObj.judgeCount || 0;
+    if (typeKey === 'multiple') return subjObj.multipleCount || 0;
+    if (typeKey === 'single') return subjObj.singleCount || 0;
+    return subjObj.totalCount || 0;
+  }
+
+  function getScopeShortTitle(subjShortName, typeKey) {
+    if (!typeKey || typeKey === 'all') return subjShortName;
+    return `${subjShortName}·${QuizDB.getTypeDisplayName(typeKey)}`;
   }
 
   async function refreshHomeDashboard() {
@@ -171,6 +198,10 @@ window.App = (function () {
       { total: 0, practiced: 0 }
     );
     const cur = getSelectedSubjectOverview();
+    if (selectedQuestionType !== 'all' && getCountForSubjectType(cur, selectedQuestionType) <= 0) {
+      selectedQuestionType = 'all';
+    }
+    currentScopeStats = await QuizDB.getFilteredScopeStats(selectedSubjectId, selectedQuestionType);
 
     document.getElementById('heroSubText').textContent =
       `全部 ${allStat.total} 题 · ${subjects.length}科切换 · 手机离线随手刷`;
@@ -185,14 +216,20 @@ window.App = (function () {
     document.getElementById('totalProgressText').textContent =
       `已刷 ${allStat.practiced}/${allStat.total} 题 (${pct}%)`;
 
-    document.getElementById('subjectSummaryLine').innerHTML =
-      `共 <b>${cur.totalCount}</b> 题 · 有答案 <b>${cur.answeredCount}</b> 题 · 仅阅读 <b>${cur.unansweredCount}</b> 题（案例分析与原文未标答案题仅作阅读自评）`;
+    const typeLabel = QuizDB.getTypeDisplayName(selectedQuestionType);
+    if (selectedQuestionType === 'all') {
+      document.getElementById('subjectSummaryLine').innerHTML =
+        `共 <b>${cur.totalCount}</b> 题（判断 <b>${cur.judgeCount}</b> · 多选 <b>${cur.multipleCount}</b> · 单选 <b>${cur.singleCount}</b> · 阅读 <b>${cur.caseCount}</b>）· 已刷 <b>${cur.practicedCount}</b> 题`;
+    } else {
+      document.getElementById('subjectSummaryLine').innerHTML =
+        `当前：<b>${cur.short_name} · ${typeLabel}</b> — 共 <b>${currentScopeStats.totalCount}</b> 题 · 已刷 <b>${currentScopeStats.practicedCount}</b> 题 · 错题 <b>${currentScopeStats.wrongBookCount}</b> · 收藏 <b>${currentScopeStats.favoriteCount}</b>`;
+    }
 
-    document.getElementById('practiceBoxTitle').textContent = `开始刷题（当前：${cur.short_name}）`;
-    document.getElementById('homeWrongBtn').textContent = `📕 错题(${cur.wrongBookCount})`;
-    document.getElementById('homeFavBtn').textContent = `⭐ 收藏(${cur.favoriteCount})`;
+    document.getElementById('practiceBoxTitle').textContent = `开始刷题（${cur.short_name} · ${typeLabel}）`;
+    document.getElementById('homeWrongBtn').textContent = `📕 错题(${currentScopeStats.wrongBookCount})`;
+    document.getElementById('homeFavBtn').textContent = `⭐ 收藏(${currentScopeStats.favoriteCount})`;
 
-    // Render pills
+    // Render subject pills
     const pillsHtml = [
       `<button class="subj-pill ${selectedSubjectId === 'all' ? 'active' : ''}" onclick="App.selectSubject('all')">全部 ${allStat.total}</button>`
     ].concat(
@@ -202,6 +239,14 @@ window.App = (function () {
       )
     );
     document.getElementById('subjectPillsRow').innerHTML = pillsHtml.join('');
+
+    // Render 4 question type pills: 所有题型 / 判断题 / 多选题 / 单选题
+    document.getElementById('typePillsRow').innerHTML = TYPE_KEYS.map((tKey) => {
+      const cnt = getCountForSubjectType(cur, tKey);
+      const tName = QuizDB.getTypeDisplayName(tKey);
+      const cls = `type-pill ${selectedQuestionType === tKey ? 'active' : ''} ${cnt <= 0 ? 'disabled' : ''}`;
+      return `<button class="${cls}" onclick="App.selectQuestionType('${tKey}')">${tName} ${cnt}</button>`;
+    }).join('');
 
     // Render 2+2+1 Grid
     document.getElementById('subjectCardsGrid').innerHTML = subjects
@@ -227,6 +272,20 @@ window.App = (function () {
     refreshHomeDashboard();
   }
 
+  function selectQuestionType(typeKey) {
+    const cur = getSelectedSubjectOverview();
+    const cnt = getCountForSubjectType(cur, typeKey);
+    const tName = QuizDB.getTypeDisplayName(typeKey);
+    if (cnt <= 0) {
+      showToast(`「${cur.short_name}」题库中暂无${tName}`);
+      return;
+    }
+    if (selectedQuestionType !== typeKey) {
+      selectedQuestionType = typeKey;
+      refreshHomeDashboard();
+    }
+  }
+
   function onSubjectCardTap(id) {
     if (selectedSubjectId === id) {
       startPractice('seq');
@@ -240,38 +299,101 @@ window.App = (function () {
     const rc = QuizDB.getResumeCheckpoint();
     if (rc && rc.subjectId) {
       selectedSubjectId = rc.subjectId;
+      selectedQuestionType = QuizDB.normalizeTypeFilter(rc.questionType || 'all');
     }
     await startPractice('seq', true);
   }
 
-  async function startPractice(mode, useSavedCheckpoint = true) {
-    const cur = getSelectedSubjectOverview();
-    if (mode === 'wrong' && cur.wrongBookCount <= 0) {
-      showToast('当前范围暂无错题，快去刷题吧！');
+  async function refreshQuizTypeCounts() {
+    const queryMode = quizMode === 'recite' ? 'seq' : quizMode;
+    const allInMode = await QuizDB.queryQuestions({
+      subjectId: selectedSubjectId,
+      questionType: 'all',
+      mode: queryMode
+    });
+    let j = 0, m = 0, s = 0;
+    allInMode.forEach((q) => {
+      if (q.type === 'judge') j++;
+      else if (q.type === 'multiple') m++;
+      else if (q.type === 'single') s++;
+    });
+    quizTypeCounts = { all: allInMode.length, judge: j, multiple: m, single: s };
+    renderQuizTypeTabsBar();
+  }
+
+  function renderQuizTypeTabsBar() {
+    const bar = document.getElementById('quizTypeTabsBar');
+    if (!bar) return;
+    bar.innerHTML = TYPE_KEYS.map((tKey) => {
+      const cnt = quizTypeCounts[tKey] || 0;
+      const tName = QuizDB.getTypeDisplayName(tKey);
+      const cls = `quiz-type-tab ${quizQuestionType === tKey ? 'active' : ''} ${cnt <= 0 ? 'disabled' : ''}`;
+      return `<button class="${cls}" onclick="App.switchQuizQuestionType('${tKey}')">${tName} ${cnt}</button>`;
+    }).join('');
+  }
+
+  async function switchQuizQuestionType(typeKey) {
+    const cnt = quizTypeCounts[typeKey] || 0;
+    const tName = QuizDB.getTypeDisplayName(typeKey);
+    if (cnt <= 0) {
+      showToast(`当前范围暂无${tName}`);
       return;
     }
-    if (mode === 'fav' && cur.favoriteCount <= 0) {
-      showToast('当前范围暂无收藏，可点击底部「⭐ 收藏」添加');
+    if (quizQuestionType === typeKey) return;
+    quizQuestionType = typeKey;
+    selectedQuestionType = typeKey;
+
+    const queryMode = quizMode === 'recite' ? 'seq' : quizMode;
+    quizList = await QuizDB.queryQuestions({
+      subjectId: selectedSubjectId,
+      questionType: quizQuestionType,
+      mode: queryMode
+    });
+    quizIdx = 0;
+    if (quizMode === 'seq' || quizMode === 'recite') {
+      const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId, quizQuestionType);
+      if (saved < quizList.length) quizIdx = saved;
+    }
+    multiDraft.clear();
+    renderQuizTypeTabsBar();
+    renderQuizQuestion();
+  }
+
+  async function startPractice(mode, useSavedCheckpoint = true) {
+    const scopeStats = currentScopeStats || (await QuizDB.getFilteredScopeStats(selectedSubjectId, selectedQuestionType));
+    if (mode === 'wrong' && scopeStats.wrongBookCount <= 0) {
+      showToast('当前科目与题型下暂无错题，快去刷题吧！');
+      return;
+    }
+    if (mode === 'fav' && scopeStats.favoriteCount <= 0) {
+      showToast('当前科目与题型下暂无收藏，可点击底部「⭐ 收藏」添加');
       return;
     }
 
     quizMode = mode;
+    quizQuestionType = selectedQuestionType;
     isReciteMode = mode === 'recite';
     const queryMode = mode === 'recite' ? 'seq' : mode;
-    quizList = await QuizDB.queryQuestions({ subjectId: selectedSubjectId, mode: queryMode });
+    await refreshQuizTypeCounts();
+    quizList = await QuizDB.queryQuestions({
+      subjectId: selectedSubjectId,
+      questionType: quizQuestionType,
+      mode: queryMode
+    });
     if (!quizList.length) {
-      showToast('当前条件下暂无题目');
+      showToast('当前分类条件下暂无题目');
       return;
     }
 
     quizIdx = 0;
     if (useSavedCheckpoint && (mode === 'seq' || mode === 'recite')) {
-      const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId);
+      const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId, quizQuestionType);
       if (saved < quizList.length) quizIdx = saved;
     }
 
     multiDraft.clear();
     sessionAttempts.clear();
+    reattemptSet.clear();
     switchViewLayout('quiz');
     renderQuizQuestion();
   }
@@ -281,6 +403,33 @@ window.App = (function () {
     renderQuizQuestion();
   }
 
+  function getEffectiveQuizAttempt(q) {
+    if (!q) return null;
+    const live = sessionAttempts.get(q.id);
+    if (live) return live;
+    if (reattemptSet.has(q.id)) return null;
+    if (
+      quizMode !== 'wrong' &&
+      !q.read_only &&
+      (q.isCorrect === 1 || q.isCorrect === 0) &&
+      q.lastChoice &&
+      String(q.lastChoice).trim()
+    ) {
+      return { choice: q.lastChoice, ok: q.isCorrect === 1, autoRemoved: false, fromHistory: true };
+    }
+    return null;
+  }
+
+  function redoCurrentQuestion() {
+    const q = quizList[quizIdx];
+    if (!q) return;
+    sessionAttempts.delete(q.id);
+    reattemptSet.add(q.id);
+    multiDraft.clear();
+    renderQuizQuestion();
+    showToast('已开启本题重做，请重新选择答案');
+  }
+
   function renderQuizQuestion() {
     clearTimeout(autoNextTimer);
     const q = quizList[quizIdx];
@@ -288,7 +437,8 @@ window.App = (function () {
 
     if (quizMode === 'seq' || quizMode === 'recite') {
       const cur = getSelectedSubjectOverview();
-      QuizDB.saveResumeCheckpoint(selectedSubjectId, cur.short_name, quizIdx, quizList.length);
+      const scopeTitle = getScopeShortTitle(cur.short_name, quizQuestionType);
+      QuizDB.saveResumeCheckpoint(selectedSubjectId, quizQuestionType, scopeTitle, quizIdx, quizList.length);
     }
 
     document.getElementById('segBtnAnswer').classList.toggle('active', !isReciteMode);
@@ -305,19 +455,24 @@ window.App = (function () {
       `${Math.max(1, ((quizIdx + 1) * 100) / quizList.length)}%`;
     document.getElementById('quizStemText').textContent = `${quizIdx + 1}. ${q.stem}`;
 
-    const attempt = sessionAttempts.get(q.id);
+    const attempt = getEffectiveQuizAttempt(q);
     const reveal = isReciteMode || Boolean(attempt) || q.read_only;
 
-    renderOptionsList('quizOptionsList', q, attempt ? attempt.choice : '', reveal, false);
+    renderOptionsList('quizOptionsList', q, attempt ? attempt.choice : '', reveal, false, Boolean(attempt));
 
     document.getElementById('btnConfirmMulti').classList.toggle(
       'hidden',
       !(q.type === 'multiple' && !q.read_only && !reveal)
     );
     document.getElementById('quizReadOnlyBox').classList.toggle('hidden', !q.read_only);
+    if (q.read_only) {
+      const readDone = sessionAttempts.has(q.id) || q.isCorrect === 1;
+      document.getElementById('btnQuizReadMastered').textContent = readDone ? '✓ 已标记阅读掌握' : '✓ 已阅读掌握';
+    }
 
     // Feedback box
     const fbCard = document.getElementById('quizFeedbackCard');
+    const redoBtn = document.getElementById('btnRedoQuizQuestion');
     if (reveal) {
       fbCard.classList.remove('hidden');
       const ansHeadline = document.getElementById('quizAnswerHeadline');
@@ -325,8 +480,9 @@ window.App = (function () {
 
       if (q.read_only) {
         ansHeadline.textContent = q.has_answer ? `📖 参考答案：${q.answer}` : '📖 原文未标客观答案（阅读自评）';
-        statusTag.textContent = '不计入错题率';
-        statusTag.style.color = '#7e22ce';
+        statusTag.textContent = q.isCorrect === 1 ? '✓ 已阅读掌握' : '不计入错题率';
+        statusTag.style.color = q.isCorrect === 1 ? '#16a34a' : '#7e22ce';
+        redoBtn.classList.add('hidden');
       } else {
         const dispAns =
           q.type === 'judge'
@@ -334,17 +490,34 @@ window.App = (function () {
               ? '正确（√ / A）'
               : '错误（× / B）'
             : q.answer;
-        ansHeadline.textContent = `💡 正确答案：${dispAns}`;
+        let userDisp = '';
+        if (attempt && attempt.choice) {
+          userDisp =
+            q.type === 'judge'
+              ? LocalScanner.normalizeJudge(attempt.choice) === '对'
+                ? 'A(正确)'
+                : 'B(错误)'
+              : LocalScanner.normalizeLetters(attempt.choice);
+        }
+        ansHeadline.textContent = userDisp
+          ? `💡 正确答案：${dispAns}   |   已选：${userDisp}`
+          : `💡 正确答案：${dispAns}`;
         if (attempt) {
           statusTag.textContent = attempt.ok
             ? attempt.autoRemoved
               ? '🎉 连对2次已移出错题本'
+              : attempt.fromHistory
+              ? '✓ 已作答 · 正确'
               : '✓ 回答正确'
+            : attempt.fromHistory
+            ? '✕ 已作答 · 错误'
             : '✕ 已自动加入错题本';
           statusTag.style.color = attempt.ok ? '#16a34a' : '#c92a2a';
+          redoBtn.classList.toggle('hidden', isReciteMode);
         } else {
           statusTag.textContent = '👁️ 背题速览';
           statusTag.style.color = '#2260a8';
+          redoBtn.classList.add('hidden');
         }
       }
 
@@ -382,7 +555,7 @@ window.App = (function () {
     document.getElementById('viewQuiz').scrollTop = 0;
   }
 
-  function renderOptionsList(containerId, q, submittedChoice, reveal, isExamContext) {
+  function renderOptionsList(containerId, q, submittedChoice, reveal, isExamContext, hasAttempt = false) {
     const el = document.getElementById(containerId);
     if (!q.options || !q.options.length) {
       el.innerHTML = '';
@@ -395,11 +568,21 @@ window.App = (function () {
           : 'B'
         : LocalScanner.normalizeLetters(q.answer);
 
+    let normPicked = '';
+    if (submittedChoice) {
+      if (q.type === 'judge') {
+        const nj = LocalScanner.normalizeJudge(submittedChoice);
+        normPicked = nj === '对' ? 'A' : nj === '错' ? 'B' : LocalScanner.normalizeLetters(submittedChoice);
+      } else {
+        normPicked = LocalScanner.normalizeLetters(submittedChoice);
+      }
+    }
+
     el.innerHTML = q.options
       .map((opt) => {
         const isStd = Boolean(stdAns) && stdAns.includes(opt.label);
         const isPicked = reveal
-          ? (submittedChoice || '').includes(opt.label)
+          ? normPicked.includes(opt.label)
           : isExamContext
           ? (examChoices.get(q.id) || new Set()).has(opt.label)
           : multiDraft.has(opt.label);
@@ -409,13 +592,14 @@ window.App = (function () {
         let tag = '';
 
         if (reveal && !q.read_only) {
-          if (isStd && (!submittedChoice && !isExamContext && isReciteMode ? true : isPicked)) {
+          if (isStd && (!hasAttempt && !isExamContext && isReciteMode ? true : isPicked)) {
             cls += ' correct';
             circle = '✓';
+            if ((hasAttempt || isExamContext) && isPicked) tag = '  [已选]';
           } else if (isStd) {
             cls += q.type === 'multiple' ? ' missed' : ' correct';
             circle = '✓';
-            if (q.type === 'multiple') tag = '  [漏选]';
+            tag = q.type === 'multiple' ? '  [漏选]' : '  [正确答案]';
           } else if (isPicked) {
             cls += ' wrong';
             circle = '✕';
@@ -440,7 +624,7 @@ window.App = (function () {
 
   async function onQuizOptionTap(label) {
     const q = quizList[quizIdx];
-    if (!q || isReciteMode || sessionAttempts.has(q.id)) return;
+    if (!q || isReciteMode || Boolean(getEffectiveQuizAttempt(q))) return;
 
     if (q.type === 'multiple') {
       if (multiDraft.has(label)) multiDraft.delete(label);
@@ -464,9 +648,10 @@ window.App = (function () {
   }
 
   async function evaluateQuizChoice(q, choice) {
+    reattemptSet.delete(q.id);
     const ok = QuizDB.matchesAnswer(q, choice);
     const autoRemoved = await QuizDB.recordAnswer(q, choice, ok);
-    sessionAttempts.set(q.id, { choice, ok, autoRemoved });
+    sessionAttempts.set(q.id, { choice, ok, autoRemoved, fromHistory: false });
     if (autoRemoved) {
       showToast('🎉 连续答对 2 次，已自动移出错题本！');
     }
@@ -536,19 +721,24 @@ window.App = (function () {
 
   async function openHomePicker() {
     const cur = getSelectedSubjectOverview();
-    const list = await QuizDB.queryQuestions({ subjectId: selectedSubjectId, mode: 'seq' });
+    const list = await QuizDB.queryQuestions({
+      subjectId: selectedSubjectId,
+      questionType: selectedQuestionType,
+      mode: 'seq'
+    });
     if (!list.length) {
-      showToast('当前科目暂无题目');
+      showToast('当前分类下暂无题目');
       return;
     }
     sheetContext = 'home';
     pickerList = list;
-    const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId);
+    const saved = QuizDB.getSavedSubjectIndex(selectedSubjectId, selectedQuestionType);
     pickerCurrentIdx = saved >= 0 && saved < list.length ? saved : -1;
     pickerFilter = 'all';
     pickerChunk = pickerCurrentIdx >= 0 ? Math.floor(pickerCurrentIdx / 100) : 0;
 
-    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${cur.short_name}`;
+    const scopeTitle = getScopeShortTitle(cur.short_name, selectedQuestionType);
+    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${scopeTitle}`;
     document.getElementById('sheetResetBtn').classList.remove('hidden');
     renderCircularPickerPanel(true);
     document.getElementById('answerSheetOverlay').classList.remove('hidden');
@@ -563,7 +753,8 @@ window.App = (function () {
     pickerFilter = 'all';
     pickerChunk = Math.floor(quizIdx / 100);
 
-    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${cur.short_name}`;
+    const scopeTitle = getScopeShortTitle(cur.short_name, quizQuestionType);
+    document.getElementById('sheetTitleText').textContent = `🔢 选题面板 · ${scopeTitle}`;
     document.getElementById('sheetResetBtn').classList.remove('hidden');
     renderCircularPickerPanel(true);
     document.getElementById('answerSheetOverlay').classList.remove('hidden');
@@ -701,18 +892,21 @@ window.App = (function () {
     document.getElementById('answerSheetOverlay').classList.add('hidden');
   }
 
-  function jumpFromSheet(idx) {
+  async function jumpFromSheet(idx) {
     closeAnswerSheet();
     if (sheetContext === 'exam') {
       examIdx = idx;
       renderExamQuestion();
     } else if (sheetContext === 'home') {
       quizMode = 'seq';
+      quizQuestionType = selectedQuestionType;
       isReciteMode = false;
+      await refreshQuizTypeCounts();
       quizList = pickerList;
       quizIdx = idx;
       multiDraft.clear();
       sessionAttempts.clear();
+      reattemptSet.clear();
       switchViewLayout('quiz');
       renderQuizQuestion();
     } else {
@@ -723,9 +917,11 @@ window.App = (function () {
   }
 
   async function resetCurrentGroup() {
-    if (!confirm('确认清空当前科目/题组的已作答标记，恢复为空白未做圆饼吗？（收藏与个人笔记保留）')) return;
-    await QuizDB.resetPracticeProgress(selectedSubjectId);
+    if (!confirm('确认清空当前科目/题型的已作答标记，恢复为空白未做圆饼吗？（收藏与个人笔记保留）')) return;
+    const activeType = sheetContext === 'home' ? selectedQuestionType : quizQuestionType;
+    await QuizDB.resetPracticeProgress(selectedSubjectId, activeType);
     sessionAttempts.clear();
+    reattemptSet.clear();
     if (sheetContext === 'home') {
       closeAnswerSheet();
       await refreshHomeDashboard();
@@ -734,6 +930,7 @@ window.App = (function () {
       quizList.forEach((q) => {
         q.isCorrect = -1;
         q.lastChoice = '';
+        q.attemptCount = 0;
       });
       closeAnswerSheet();
       renderQuizQuestion();
@@ -1044,9 +1241,12 @@ window.App = (function () {
 
   async function jumpToSearchedQuestion(subjId, qid) {
     selectedSubjectId = subjId;
+    selectedQuestionType = 'all';
+    quizQuestionType = 'all';
     quizMode = 'recite';
     isReciteMode = true;
-    quizList = await QuizDB.queryQuestions({ subjectId: subjId, mode: 'seq' });
+    await refreshQuizTypeCounts();
+    quizList = await QuizDB.queryQuestions({ subjectId: subjId, questionType: 'all', mode: 'seq' });
     const foundIdx = quizList.findIndex((q) => q.id === qid);
     quizIdx = foundIdx >= 0 ? foundIdx : 0;
     switchViewLayout('quiz');
@@ -1208,9 +1408,12 @@ window.App = (function () {
   return {
     showHome,
     selectSubject,
+    selectQuestionType,
     onSubjectCardTap,
     resumePractice,
     startPractice,
+    switchQuizQuestionType,
+    redoCurrentQuestion,
     setReciteMode,
     onQuizOptionTap,
     submitMultiChoice,
