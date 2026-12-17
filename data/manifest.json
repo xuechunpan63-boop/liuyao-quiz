@@ -4,8 +4,8 @@
   "source_directory": "E:\\Downloads\\redtealog\\picture\\题库",
   "total_raw_questions": 2097,
   "total_questions": 1795,
-  "total_answered": 1555,
-  "total_unanswered": 240,
+  "total_answered": 1653,
+  "total_unanswered": 142,
   "subjects": [
     {
       "id": "edu_psychology",
@@ -32,9 +32,9 @@
       "source_file": "职业道德修养总题库.docx",
       "raw_parsed_count": 796,
       "deduplicated_count": 738,
-      "answered_count": 646,
-      "unanswered_count": 92,
-      "objective_answered_count": 644,
+      "answered_count": 661,
+      "unanswered_count": 77,
+      "objective_answered_count": 659,
       "by_type": {
         "单选题": 278,
         "多选题": 138,
@@ -52,9 +52,9 @@
       "source_file": "高等教育学总的题库.docx",
       "raw_parsed_count": 708,
       "deduplicated_count": 628,
-      "answered_count": 501,
-      "unanswered_count": 127,
-      "objective_answered_count": 495,
+      "answered_count": 584,
+      "unanswered_count": 44,
+      "objective_answered_count": 578,
       "by_type": {
         "单选题": 215,
         "多选题": 129,

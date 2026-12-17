@@ -6,7 +6,7 @@
 window.QuizDB = (function () {
   const DB_NAME = 'LiuYaoQuizOfflineDB';
   const DB_VERSION = 1;
-  const DATA_REVISION = 'qb_v3_20261214';
+  const DATA_REVISION = 'qb_v4_20261217';
   const PREF_PREFIX = 'liuyao_quiz_pref_';
   const LS_PROG_KEY = 'liuyao_quiz_progress_v1';
   const LS_EXAMS_KEY = 'liuyao_quiz_exams_v1';
@@ -188,16 +188,39 @@ window.QuizDB = (function () {
             memSubjects = dbSubjs;
           }
         } else {
+          const seedById = new Map(memQuestions.map((q) => [q.id, q]));
+          (dbQs || []).forEach((old) => {
+            const fresh = seedById.get(old.id);
+            if (!fresh) {
+              memQuestions.push(old);
+            } else if (!fresh.answer && old.answer) {
+              fresh.answer = old.answer;
+              fresh.has_answer = true;
+              fresh.read_only = old.read_only;
+            }
+          });
+
+          const staleReads = [];
+          memProgress.forEach((p, qid) => {
+            const q = seedById.get(qid);
+            if (q && !q.read_only && p.last_choice === '阅') {
+              p.last_choice = '';
+              p.is_correct = -1;
+              p.attempt_count = 0;
+              staleReads.push(p);
+            }
+          });
+          if (staleReads.length) syncProgressBackupToLocalStorage();
+
           const txWrite = db.transaction(['subjects', 'questions', 'progress'], 'readwrite');
           const sStore = txWrite.objectStore('subjects');
           const qStore = txWrite.objectStore('questions');
+          const pStore = txWrite.objectStore('progress');
           sStore.clear();
           qStore.clear();
-          txWrite.objectStore('progress').clear();
-          memProgress.clear();
-          try { localStorage.removeItem(LS_PROG_KEY); } catch (_) {}
           memSubjects.forEach((s) => sStore.put(s));
           memQuestions.forEach((q) => qStore.put(q));
+          staleReads.forEach((p) => pStore.put(p));
           await txPromise(txWrite);
           try { localStorage.setItem(PREF_PREFIX + 'data_rev', DATA_REVISION); } catch (_) {}
           changed = true;

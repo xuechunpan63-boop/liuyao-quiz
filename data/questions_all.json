@@ -9648,10 +9648,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -9723,10 +9723,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -9923,10 +9923,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -9948,10 +9948,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -9973,10 +9973,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -9998,10 +9998,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -10048,10 +10048,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷（第四章试题）判断题只标出错误项，本题未标“错”，按“对”处理。",
     "chapter": "",
     "source_paper": "第四章《高校教师职业道德修养》试题"
   },
@@ -12019,10 +12019,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "答案取自原卷末尾答案汇总（第5题）。",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》试题"
   },
@@ -12069,10 +12069,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "答案取自原卷末尾答案汇总（第7题）。",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》试题"
   },
@@ -12119,10 +12119,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "答案取自原卷末尾答案汇总（第9题）。",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》试题"
   },
@@ -12219,10 +12219,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "答案取自原卷末尾答案汇总（第13题）。",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》试题"
   },
@@ -20260,7 +20260,7 @@
       },
       {
         "label": "D",
-        "text": "权威者    B"
+        "text": "权威者"
       }
     ],
     "answer": "B",
@@ -20293,7 +20293,7 @@
       },
       {
         "label": "D",
-        "text": "制度建设        C"
+        "text": "制度建设"
       }
     ],
     "answer": "C",
@@ -20326,7 +20326,7 @@
       },
       {
         "label": "D",
-        "text": "自我反省         C"
+        "text": "自我反省"
       }
     ],
     "answer": "C",
@@ -20359,12 +20359,12 @@
       },
       {
         "label": "D",
-        "text": "领导干部   D"
+        "text": "领导干部"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "D",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》第六章 试题"
@@ -20395,9 +20395,9 @@
         "text": "《宪法》"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "D",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》第六章 试题"
@@ -20425,12 +20425,12 @@
       },
       {
         "label": "D",
-        "text": "对人类精神生活的终极关怀              ABD"
+        "text": "对人类精神生活的终极关怀"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABD",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》第六章 试题"
@@ -20458,12 +20458,12 @@
       },
       {
         "label": "D",
-        "text": "把握师德教育的新特点   ABCD"
+        "text": "把握师德教育的新特点"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "《高校教师职业道德修养》第六章 试题"
@@ -20491,7 +20491,7 @@
       },
       {
         "label": "D",
-        "text": "心理疏导     CD"
+        "text": "心理疏导"
       }
     ],
     "answer": "CD",
@@ -20528,7 +20528,7 @@
       },
       {
         "label": "E",
-        "text": "民主               BCDE"
+        "text": "民主"
       }
     ],
     "answer": "BCDE",
@@ -30815,9 +30815,9 @@
         "text": "中小学教育"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第一章",
     "source_paper": "高等教育学考试卷"
@@ -30848,9 +30848,9 @@
         "text": "1782"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第一章",
     "source_paper": "高等教育学考试卷"
@@ -30881,9 +30881,9 @@
         "text": "范·海斯"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "D",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第一章",
     "source_paper": "高等教育学考试卷"
@@ -30914,9 +30914,9 @@
         "text": "大于15%"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "三",
     "source_paper": "高等教育学考试卷"
@@ -30947,9 +30947,9 @@
         "text": "职业教育"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "三",
     "source_paper": "高等教育学考试卷"
@@ -30980,9 +30980,9 @@
         "text": "1984"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第四章",
     "source_paper": "高等教育学考试卷"
@@ -31013,9 +31013,9 @@
         "text": "1986"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31046,9 +31046,9 @@
         "text": "独立性和协作性"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "五",
     "source_paper": "高等教育学考试卷"
@@ -31079,9 +31079,9 @@
         "text": "课程"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "D",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "六",
     "source_paper": "高等教育学考试卷"
@@ -31112,9 +31112,9 @@
         "text": "特郎普制"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "七",
     "source_paper": "高等教育学考试卷"
@@ -31145,9 +31145,9 @@
         "text": "教学原则      （七）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31178,9 +31178,9 @@
         "text": "马卡连柯"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "八",
     "source_paper": "高等教育学考试卷"
@@ -31211,9 +31211,9 @@
         "text": "以上都不是"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十",
     "source_paper": "高等教育学考试卷"
@@ -31244,9 +31244,9 @@
         "text": "实验室研究、田野研究、行动研究、文献研究"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十一",
     "source_paper": "高等教育学考试卷"
@@ -31277,9 +31277,9 @@
         "text": "教学方法和教学艺术"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十一",
     "source_paper": "高等教育学考试卷"
@@ -31310,9 +31310,9 @@
         "text": "路德"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31343,9 +31343,9 @@
         "text": "1999"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十二",
     "source_paper": "高等教育学考试卷"
@@ -31376,9 +31376,9 @@
         "text": "2000"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十二",
     "source_paper": "高等教育学考试卷"
@@ -31409,9 +31409,9 @@
         "text": "南京大学"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十二",
     "source_paper": "高等教育学考试卷"
@@ -31475,9 +31475,9 @@
         "text": "扩展"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第一章",
     "source_paper": "高等教育学考试卷"
@@ -31508,9 +31508,9 @@
         "text": "“四人帮”覆灭"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "第二章",
     "source_paper": "高等教育学考试卷"
@@ -31541,9 +31541,9 @@
         "text": "保护环境  （第二章）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "AC",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31673,9 +31673,9 @@
         "text": "重复性   （七）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31706,9 +31706,9 @@
         "text": "能寓思想教育于讲授之中，具有较强的感染力"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABD",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "八",
     "source_paper": "高等教育学考试卷"
@@ -31739,9 +31739,9 @@
         "text": "终结性评价"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "BCD",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "",
     "source_paper": "高等教育学考试卷"
@@ -31772,9 +31772,9 @@
         "text": "办学主体的国际化"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
     "explanation": "",
     "chapter": "十二",
     "source_paper": "高等教育学考试卷"
@@ -31947,10 +31947,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "四",
     "source_paper": "高等教育学考试卷"
   },
@@ -35644,10 +35644,10 @@
         "text": "哈佛学院"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35677,10 +35677,10 @@
         "text": "巴黎大学"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35710,10 +35710,10 @@
         "text": "太学"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35743,10 +35743,10 @@
         "text": "地方管理"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35776,10 +35776,10 @@
         "text": "明朝"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35809,10 +35809,10 @@
         "text": "亚当·斯密"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35842,10 +35842,10 @@
         "text": "自主"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35875,10 +35875,10 @@
         "text": "1995"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35908,10 +35908,10 @@
         "text": "统包统分"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35941,10 +35941,10 @@
         "text": "实用教育"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。按出题时（约2011年）为大众化阶段；我国2019年起高等教育毛入学率超过50%，已进入普及化阶段。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -35974,10 +35974,10 @@
         "text": "校长"
       }
     ],
-    "answer": "D",
+    "answer": "C",
     "has_answer": true,
     "read_only": false,
-    "explanation": "",
+    "explanation": "原题库此题答案与选项顺序错位（误标为“D 校长”），已按另一套试卷同题答案“课程”更正。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36007,10 +36007,10 @@
         "text": "赫尔巴特"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "C",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36040,10 +36040,10 @@
         "text": "布置和批改作业"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36073,10 +36073,10 @@
         "text": "共和联邦型"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36106,10 +36106,10 @@
         "text": "启发性原则"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "D",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36139,10 +36139,10 @@
         "text": "1993"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36172,10 +36172,10 @@
         "text": "美育"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "A",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36205,10 +36205,10 @@
         "text": "校企合作"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "B",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36238,10 +36238,10 @@
         "text": "灵活性差"
       }
     ],
-    "answer": "B",
+    "answer": "C",
     "has_answer": true,
     "read_only": false,
-    "explanation": "",
+    "explanation": "原卷未附答案，原题库误标为 B。按同类题（学分制的主要缺点：容易造成教学秩序混乱、知识结构散乱），参考答案为 C，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36271,10 +36271,10 @@
         "text": "纽约大学"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "AB",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。题干“1962年”应为1862年。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36304,10 +36304,10 @@
         "text": "服务社会。"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "BCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36337,10 +36337,10 @@
         "text": "协士"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36370,10 +36370,10 @@
         "text": "教授"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36403,10 +36403,10 @@
         "text": "教书育人"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36436,10 +36436,10 @@
         "text": "协作性"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36469,10 +36469,10 @@
         "text": "不举行考试，直接从中学招生"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36502,10 +36502,10 @@
         "text": "激励作用"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36535,10 +36535,10 @@
         "text": "教学工具"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36568,10 +36568,10 @@
         "text": "经济体制决定着高等教育体制"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36601,10 +36601,10 @@
         "text": "重视课程管理"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36634,10 +36634,10 @@
         "text": "双边性"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36667,10 +36667,10 @@
         "text": "培养学生良好的个性品德"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36700,10 +36700,10 @@
         "text": "实践性"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36733,10 +36733,10 @@
         "text": "研究教学方法"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36766,10 +36766,10 @@
         "text": "有利于发挥集体的教育作用"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36799,10 +36799,10 @@
         "text": "实验课教学"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36832,10 +36832,10 @@
         "text": "演示法"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABC",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36865,10 +36865,10 @@
         "text": "有较强的感染力"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "ABCD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36898,10 +36898,10 @@
         "text": "日本"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "CD",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36923,10 +36923,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36948,10 +36948,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36973,10 +36973,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -36998,10 +36998,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37023,10 +37023,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37048,10 +37048,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37073,10 +37073,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37098,10 +37098,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37123,10 +37123,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37148,10 +37148,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37173,10 +37173,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37198,10 +37198,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。本题说法有分歧，建议以所用教材为准。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37223,10 +37223,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37248,10 +37248,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37273,10 +37273,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37298,10 +37298,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37323,10 +37323,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37348,10 +37348,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "错",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },
@@ -37373,10 +37373,10 @@
         "text": "错误（×）"
       }
     ],
-    "answer": "",
-    "has_answer": false,
-    "read_only": true,
-    "explanation": "",
+    "answer": "对",
+    "has_answer": true,
+    "read_only": false,
+    "explanation": "原卷未附答案，此为按《高等教育学》教材整理的参考答案，仅供参考。",
     "chapter": "",
     "source_paper": "高校教师岗前培训《高等教育学》考试试卷（100分）"
   },

@@ -413,7 +413,8 @@ window.App = (function () {
       !q.read_only &&
       (q.isCorrect === 1 || q.isCorrect === 0) &&
       q.lastChoice &&
-      String(q.lastChoice).trim()
+      String(q.lastChoice).trim() &&
+      q.lastChoice !== '阅'
     ) {
       return { choice: q.lastChoice, ok: q.isCorrect === 1, autoRemoved: false, fromHistory: true };
     }
